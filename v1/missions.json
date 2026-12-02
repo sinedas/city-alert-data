@@ -71,7 +71,7 @@
         },
         "initialDiameter": 26000,
         "finalDiameter": 25950,
-        "duration": 75,
+        "duration": 60,
         "active": true,
         "level": "Lengvas",
         "locked": false,
@@ -105,8 +105,7 @@
                 "Užduočiai atlikti turite 4 minutes."
             ],
             "points": 2
-        },
-        "pointsPerLeftMinutes": 5
+        }
     },
     {
         "code": "london_en",
@@ -119,7 +118,7 @@
         },
         "initialDiameter": 26000,
         "finalDiameter": 25950,
-        "duration": 75,
+        "duration": 60,
         "active": true,
         "level": "Easy",
         "locked": false,
@@ -153,8 +152,103 @@
                 "You have 4 minutes to complete the task."
             ],
             "points": 2
+        }
+    },
+    {
+        "code": "london_pl",
+        "language": "pl",
+        "folder": "london",
+        "title": "Przygoda w Londynie",
+        "image": "bridgev7.webp",
+        "location": {
+            "lat": 51.506068356134726,
+            "lng": -0.12003858604762346
         },
-        "pointsPerLeftMinutes": 5
+        "initialDiameter": 26000,
+        "finalDiameter": 25950,
+        "duration": 60,
+        "active": false,
+        "activeFromBuild": 161,
+        "level": "Łatwy",
+        "locked": false,
+        "description": "Wyruszcie do Londynu. Rozwiązujcie zagadki, zgadujcie słowa i kuście los.",
+        "longDescription": [
+            "Wirtualna wycieczka po Londynie, w którą zagracie z dowolnego miejsca. Na mapie w aplikacji przejdziecie od Westminster Bridge do Tower Bridge, a przy każdym zabytku czeka zagadka, układanka albo gra słowna. W niektórych zadaniach przyda się też odrobina szczęścia.",
+            "Trasa.",
+            "- Westminster Bridge",
+            "- London Eye",
+            "- Pałac Buckingham",
+            "- Trafalgar Square",
+            "- Tower of London",
+            "- Tower Bridge"
+        ],
+        "city": "",
+        "start": "Westminster Bridge",
+        "finish": "Tower Bridge",
+        "hints": 2,
+        "checkLocation": false,
+        "teamName": {
+            "title": "Nazwa drużyny",
+            "time": 4,
+            "text": [
+                "Jesteście w Londynie, gdzie czekają na was przygody i zadania.",
+                "Po pierwszym zadaniu zobaczycie mapę Londynu.",
+                "Aktywne zadanie zaznaczy na niej znacznik:",
+                "[marker status=\"started\"/] albo [marker type=\"photo\" status=\"started\"/]",
+                "Dotknijcie znacznika, żeby otworzyć zadanie.",
+                "",
+                "Pierwsze zadanie: wymyślcie nazwę drużyny."
+            ],
+            "points": 2
+        }
+    },
+    {
+        "code": "london_ru",
+        "language": "ru",
+        "folder": "london",
+        "title": "Лондонский тур",
+        "image": "bridgev7.webp",
+        "location": {
+            "lat": 51.506068356134726,
+            "lng": -0.12003858604762346
+        },
+        "initialDiameter": 26000,
+        "finalDiameter": 25950,
+        "duration": 60,
+        "active": false,
+        "activeFromBuild": 161,
+        "level": "Лёгкий",
+        "locked": false,
+        "description": "Отправляйтесь в Лондон: задачки, пазлы и немного удачи.",
+        "longDescription": [
+            "Виртуальная прогулка по Лондону, в которую можно играть откуда угодно. По карте в приложении вы пройдёте от Вестминстерского моста до Тауэрского, и у каждой достопримечательности вас ждёт головоломка, пазл или игра в слова. А кое-где пригодится и удача.",
+            "Маршрут.",
+            "- Вестминстерский мост",
+            "- Лондонский глаз",
+            "- Букингемский дворец",
+            "- Трафальгарская площадь",
+            "- Лондонский Тауэр",
+            "- Тауэрский мост"
+        ],
+        "city": "",
+        "start": "Вестминстерский мост",
+        "finish": "Тауэрский мост",
+        "hints": 2,
+        "checkLocation": false,
+        "teamName": {
+            "title": "Название команды",
+            "time": 4,
+            "text": [
+                "Вы в Лондоне, и здесь вас ждёт множество приключений и заданий.",
+                "После первого задания откроется карта Лондона.",
+                "Активное задание отмечено на карте значком:",
+                "[marker status=\"started\"/] или [marker type=\"photo\" status=\"started\"/]",
+                "Нажмите на значок, чтобы открыть задание.",
+                "",
+                "Первое задание — придумайте название команды."
+            ],
+            "points": 2
+        }
     },
     {
         "code": "future",
@@ -1168,6 +1262,7 @@
     },
     {
         "code": "bernardinu_burtininkas",
+        "folder": "wizard",
         "title": "Bernardinų burtininkas",
         "image": "lagaminas.webp",
         "location": {
@@ -1239,7 +1334,7 @@
     },
     {
         "code": "bernardinai_wizard_en",
-        "folder": "bernardinu_burtininkas",
+        "folder": "wizard",
         "title": "The Bernardinai Wizard",
         "image": "lagaminas.webp",
         "location": {
@@ -1305,6 +1400,154 @@
                 "Now follow the map and complete the tasks one by one.",
                 "",
                 "Good luck!"
+            ],
+            "image": "atidarytasv2.webp"
+        }
+    },
+    {
+        "code": "bernardinai_wizard_pl",
+        "language": "pl",
+        "folder": "wizard",
+        "title": "Wileński czarodziej",
+        "image": "lagaminas.webp",
+        "location": {
+            "lat": 54.6837165738804,
+            "lng": 25.297270020588194
+        },
+        "initialDiameter": 1950,
+        "finalDiameter": 1945,
+        "duration": 120,
+        "active": false,
+        "activeFromBuild": 161,
+        "level": "Łatwy",
+        "circleMode": "fixed",
+        "locked": true,
+        "circle": false,
+        "description": "Walizka i różdżka wileńskiego czarodzieja.",
+        "longDescription": [
+            "Przy pomniku Mendoga dziwny mężczyzna zostawił walizkę i różdżkę, po czym odszedł w pośpiechu, coś mamrocząc pod nosem.",
+            "Otwórzcie walizkę czarodzieja i wyruszcie w magiczną przygodę po wileńskiej Starówce. Po drodze czekają baśniowe zagadki, układanki i zadania fotograficzne.",
+            "Trasa.",
+            "- Pomnik Mendoga",
+            "- Pałac Wielkich Książąt Litewskich",
+            "- Plac Katedralny",
+            "- Pomnik Giedymina",
+            "- Kościół św. Anny",
+            "- Ogród Bernardyński"
+        ],
+        "city": "Vilnius",
+        "start": "Pomnik Mendoga",
+        "finish": "Ogród Bernardyński",
+        "startLocation": {
+            "lat": 54.687636841936694,
+            "lng": 25.28850095091941
+        },
+        "routeImageUrl": "",
+        "hints": 20,
+        "beforeTeamName": {
+            "title": "Porzucona walizka",
+            "text": [
+                "Przy ławce obok pomnika Mendoga dziwny mężczyzna zostawił walizkę i różdżkę, po czym odszedł w pośpiechu, coś mamrocząc.",
+                "Co może być w środku i jak ją otworzyć?",
+                "",
+                "Jeśli jesteście gotowi na przygodę, dotknijcie „Dalej”."
+            ]
+        },
+        "checkLocation": true,
+        "details": "Plac Katedralny, Ogród Bernardyński, kościół św. Anny.",
+        "teamName": {
+            "title": "Nazwa drużyny",
+            "time": 4,
+            "text": [
+                "Walizka otworzy się dopiero wtedy, gdy wymyślicie nazwę drużyny, machniecie różdżką i wypowiecie tę nazwę na głos.",
+                "Wymyślcie nazwę drużyny i wpiszcie ją w pole.",
+                "",
+                "Zadanie jest warte 2 punkty."
+            ],
+            "points": 2
+        },
+        "afterTeamName": {
+            "title": "Co jest w walizce?",
+            "text": [
+                "Walizka się otworzyła. W środku znaleźliście księgę bez tytułu, pudełko zapałek, akwarele, mapę z zadaniami i mnóstwo innych tajemniczych przedmiotów.",
+                "Wasza drużyna jest gotowa na przygodę.",
+                "Teraz idźcie za mapą i wykonujcie zadania jedno po drugim.",
+                "",
+                "Powodzenia!"
+            ],
+            "image": "atidarytasv2.webp"
+        }
+    },
+    {
+        "code": "bernardinai_wizard_ru",
+        "language": "ru",
+        "folder": "wizard",
+        "title": "Вильнюсский чародей",
+        "image": "lagaminas.webp",
+        "location": {
+            "lat": 54.6837165738804,
+            "lng": 25.297270020588194
+        },
+        "initialDiameter": 1950,
+        "finalDiameter": 1945,
+        "duration": 120,
+        "active": false,
+        "activeFromBuild": 161,
+        "level": "Лёгкий",
+        "circleMode": "fixed",
+        "locked": true,
+        "circle": false,
+        "description": "Чемодан и волшебная палочка вильнюсского чародея.",
+        "longDescription": [
+            "У памятника Миндаугасу странный господин оставил чемодан и волшебную палочку, а сам поспешил прочь, что-то бормоча себе под нос.",
+            "Откройте чемодан чародея и отправляйтесь в волшебное путешествие по Старому городу Вильнюса: вас ждут сказочные головоломки, пазлы и фотозадания.",
+            "Маршрут.",
+            "- Памятник Миндаугасу",
+            "- Дворец великих князей литовских",
+            "- Кафедральная площадь",
+            "- Памятник Гедиминасу",
+            "- Костёл Святой Анны",
+            "- Бернардинский сад"
+        ],
+        "city": "Vilnius",
+        "start": "Памятник Миндаугасу",
+        "finish": "Бернардинский сад",
+        "startLocation": {
+            "lat": 54.687636841936694,
+            "lng": 25.28850095091941
+        },
+        "routeImageUrl": "",
+        "hints": 20,
+        "beforeTeamName": {
+            "title": "Забытый чемодан",
+            "text": [
+                "У скамейки возле памятника Миндаугасу странный господин оставил чемодан и волшебную палочку и поспешил прочь, что-то бормоча.",
+                "Интересно, что внутри и как его открыть?",
+                "",
+                "Если готовы к приключению, нажмите «Далее»."
+            ]
+        },
+        "checkLocation": true,
+        "details": "Памятник Миндаугасу, Дворец великих князей литовских, Кафедральная площадь, костёл Святой Анны, Бернардинский сад.",
+        "teamName": {
+            "title": "Название команды",
+            "time": 4,
+            "text": [
+                "Чемодан откроется, только когда вы придумаете название команды, взмахнёте палочкой и громко его произнесёте.",
+                "Придумайте название и впишите его в поле.",
+                "",
+                "Задание приносит 2 очка."
+            ],
+            "points": 2
+        },
+        "afterTeamName": {
+            "title": "Что в чемодане?",
+            "text": [
+                "Чемодан открылся. Внутри — книга без названия, спичечный коробок, акварельные краски, карта с заданиями и ещё много загадочных вещей.",
+                "Ваша команда готова к приключению.",
+                "Теперь следуйте по карте и выполняйте задания одно за другим.",
+                "",
+                "Удачи!"
             ],
             "image": "atidarytasv2.webp"
         }

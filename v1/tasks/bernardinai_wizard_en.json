@@ -51,7 +51,7 @@
                 "At a wave of the magic wand, the heads woke up and spoke to you, asking four questions."
             ],
             "images": [
-                "galvos.webp"
+                "bernardinu_burtininkas/galvos.webp"
             ]
         },
         "type": "chain",
@@ -141,7 +141,7 @@
             {
                 "name": "Dobuzhinsky",
                 "order": 4,
-                "image": "dobuzinskis.webp"
+                "image": "bernardinu_burtininkas/dobuzinskis.webp"
             }
         ],
         "points": 7,
@@ -814,5 +814,428 @@
         ],
         "points": 4,
         "time": 5
+    },
+    {
+        "id": "101",
+        "name": "Photo Album",
+        "lat": 54.684437425877135,
+        "lng": 25.29342368235432,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/zuikis.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/zuikis.webp"
+        }
+    },
+    {
+        "id": "102",
+        "name": "Photo Album",
+        "lat": 54.6866456268482,
+        "lng": 25.28884008198306,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/lvovas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/lvovas.webp"
+        }
+    },
+    {
+        "id": "103",
+        "name": "Photo Album",
+        "lat": 54.684898223560054,
+        "lng": 25.290054549755162,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/roze.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/roze.webp"
+        }
+    },
+    {
+        "id": "104",
+        "name": "Photo Album",
+        "lat": 54.68572989399783,
+        "lng": 25.288776785385817,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/vytis.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/vytis.webp"
+        }
+    },
+    {
+        "id": "105",
+        "name": "Photo Album",
+        "lat": 54.684745754225936,
+        "lng": 25.29584778410398,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/arkliukas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/arkliukas.webp"
+        }
+    },
+    {
+        "id": "106",
+        "name": "Photo Album",
+        "lat": 54.68576428390511,
+        "lng": 25.28692506166984,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/stebuklas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/stebuklas.webp"
+        }
+    },
+    {
+        "id": "107",
+        "name": "Photo Album",
+        "lat": 54.6837898411773,
+        "lng": 25.297178483546183,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/fontanas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/fontanas.webp"
+        }
+    },
+    {
+        "id": "108",
+        "name": "Photo Album",
+        "lat": 54.68207431914906,
+        "lng": 25.294533567442834,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/aviukas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/aviukas.webp"
+        }
+    },
+    {
+        "id": "109",
+        "name": "Photo Album",
+        "lat": 54.68264748615147,
+        "lng": 25.29371175371584,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "The magic book suddenly turned into a photo album.",
+                "The place captured in one of its photos is very close by. Find it!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Look around and choose the photo that was taken in this place.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/stebuklas.webp",
+                "bernardinu_burtininkas/aviukas.webp",
+                "bernardinu_burtininkas/ranka.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/ranka.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "bernardinu_burtininkas/ranka.webp"
+        }
     }
 ]
