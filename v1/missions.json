@@ -31,6 +31,7 @@
             "- Kolumbariumas"
         ],
         "city": "Vilnius",
+        "mapColor": "blue",
         "start": "Žirmūnų biblioteka",
         "finish": "Tuskulėnų dvaro parkas",
         "startLocation": {
@@ -87,6 +88,7 @@
             "- Tauerio tiltas"
         ],
         "city": "",
+        "mapColor": "blue",
         "start": "Westminster Bridge",
         "finish": "Tower Bridge",
         "hints": 2,
@@ -134,6 +136,7 @@
             "- Tower Bridge"
         ],
         "city": "",
+        "mapColor": "blue",
         "start": "Westminster Bridge",
         "finish": "Tower Bridge",
         "hints": 2,
@@ -183,6 +186,7 @@
             "- Tower Bridge"
         ],
         "city": "",
+        "mapColor": "blue",
         "start": "Westminster Bridge",
         "finish": "Tower Bridge",
         "hints": 2,
@@ -231,6 +235,7 @@
             "- Тауэрский мост"
         ],
         "city": "",
+        "mapColor": "blue",
         "start": "Вестминстерский мост",
         "finish": "Тауэрский мост",
         "hints": 2,
@@ -270,6 +275,7 @@
             "Išsiaiškinkite, kas nutiko, surinkite mokslinius duomenis ir grįžkite į dabartį. Tai virtuali misija su sudėtingais loginiais galvosūkiais, žaisti galite iš bet kur."
         ],
         "city": "",
+        "mapColor": "blue",
         "start": "Žirmūnų Iki",
         "finish": "Prezidentūra",
         "hints": 8,
@@ -323,6 +329,7 @@
             "- Užupis"
         ],
         "city": "Vilnius",
+        "mapColor": "blue",
         "start": "Katedros varpinė",
         "finish": "Užupio angelas",
         "startLocation": {
@@ -356,16 +363,17 @@
             "leninoaikstev2.webp"
         ],
         "location": {
-            "lat": 54.689519126507015,
-            "lng": 25.27091553917187
+            "lat": 54.689759041084415,
+            "lng": 25.282287597656254
         },
-        "initialDiameter": 4500,
-        "finalDiameter": 200,
+        "initialDiameter": 1800,
+        "finalDiameter": 1799,
         "duration": 150,
         "active": true,
         "level": "Sunkus",
+        "circleMode": "fixed",
         "locked": true,
-        "circle": true,
+        "circle": false,
         "description": "Laiko mašina grįžkite į sovietinį laiką.",
         "longDescription": [
             "Jūsų draugas, mokslininkas Izaokas Goldšteinas, pakvietė išbandyti savo išradimą – laiko mašiną. Turėjote persikelti vos penkiomis minutėmis atgal, tačiau įvyko klaida ir mašina perkėlė jus į sovietinį Vilnių.",
@@ -382,6 +390,7 @@
             "- Lukiškių aikštė (Lenino aikštė)"
         ],
         "city": "Vilnius",
+        "mapColor": "blue",
         "start": "Rinktinės 5",
         "finish": "Lukiškių aikštė",
         "startLocation": {
@@ -435,6 +444,7 @@
             "- Šnipiškių senosios žydų kapinės"
         ],
         "city": "",
+        "mapColor": "blue",
         "start": "Pirma užduotis- Vaikų pasaulis",
         "finish": "Žydų kapinės",
         "hints": 8,
@@ -470,6 +480,7 @@
             "- Užupis"
         ],
         "city": "Vilnius",
+        "mapColor": "blue",
         "start": "Cathedral Bell Tower",
         "finish": "Užupis Angel",
         "startLocation": {
@@ -507,6 +518,7 @@
         "locked": true,
         "description": "Laiko mašina grįžkite į sovietinį laiką.",
         "city": "",
+        "mapColor": "blue",
         "start": "Pirma užduotis- Vaikų pasaulis",
         "finish": "Žydų kapinės\nAtlikę užduotį gausite nurodymą kitai užduočiai. Užduotis atlikite nurodyta tvarka.",
         "hints": 7,
@@ -526,6 +538,7 @@
         "locked": false,
         "description": "Spėkite žodžius",
         "city": "",
+        "mapColor": "blue",
         "start": "Žirmūnų Iki",
         "finish": "Prezidentūra",
         "hints": 0,
@@ -546,6 +559,7 @@
         "locked": false,
         "description": "Testavimo misija - visi užduočių tipai be geo.",
         "city": "",
+        "mapColor": "blue",
         "start": "Bet kur",
         "finish": "Bet kur",
         "hints": 1,
@@ -565,6 +579,7 @@
         "locked": false,
         "description": "Testavimo misija - geo funkcionalumas.",
         "city": "",
+        "mapColor": "blue",
         "start": "Namai",
         "finish": "Balkonas",
         "hints": 0,
@@ -581,11 +596,11 @@
             "arena2.webp"
         ],
         "location": {
-            "lat": 54.89299768651124,
-            "lng": 23.905853229993056
+            "lat": 54.8967246995807,
+            "lng": 23.910884857177734
         },
-        "initialDiameter": 2500,
-        "finalDiameter": 2495,
+        "initialDiameter": 1800,
+        "finalDiameter": 1799,
         "duration": 150,
         "active": true,
         "level": "Vidutinis",
@@ -605,6 +620,7 @@
             "- Nemuno sala"
         ],
         "city": "Kaunas",
+        "mapColor": "blue",
         "start": "Čiurlionio dailės muziejus",
         "finish": "Mokslo sala",
         "startLocation": {
@@ -633,8 +649,8 @@
         "title": "Kauno fėja",
         "image": "kuprine.webp",
         "location": {
-            "lat": 54.89662958421843,
-            "lng": 23.895520710433082
+            "lat": 54.89693446675542,
+            "lng": 23.897774219512943
         },
         "initialDiameter": 800,
         "finalDiameter": 795,
@@ -652,6 +668,7 @@
             "- Senoji prezidentūra"
         ],
         "city": "Kaunas",
+        "mapColor": "violet",
         "start": "Vilniaus g. 1",
         "finish": "Perėja į senamiestį",
         "startLocation": {
@@ -714,8 +731,8 @@
         "title": "The Kaunas Fairy",
         "image": "kuprine.webp",
         "location": {
-            "lat": 54.89662958421843,
-            "lng": 23.895520710433082
+            "lat": 54.89693446675542,
+            "lng": 23.897774219512943
         },
         "initialDiameter": 800,
         "finalDiameter": 795,
@@ -734,6 +751,7 @@
             "- Old Presidential Palace"
         ],
         "city": "Kaunas",
+        "mapColor": "violet",
         "start": "Vilniaus g. 1",
         "finish": "Crossing into the Old Town",
         "startLocation": {
@@ -795,11 +813,11 @@
         "title": "Kauno burtininkas",
         "image": "kaunas.webp",
         "location": {
-            "lat": 54.89927128496517,
-            "lng": 23.885371688821536
+            "lat": 54.897831,
+            "lng": 23.888841
         },
-        "initialDiameter": 1900,
-        "finalDiameter": 1895,
+        "initialDiameter": 1300,
+        "finalDiameter": 1299,
         "duration": 120,
         "active": true,
         "level": "Lengvas",
@@ -819,6 +837,7 @@
             "- Kauno pilis"
         ],
         "city": "Kaunas",
+        "mapColor": "red",
         "start": "Perėja į senamiestį",
         "finish": "Kauno pilis",
         "startLocation": {
@@ -876,8 +895,8 @@
             "siena.wepb"
         ],
         "location": {
-            "lat": 55.70861885526675,
-            "lng": 21.134444220860903
+            "lat": 55.708138,
+            "lng": 21.133771
         },
         "initialDiameter": 1000,
         "finalDiameter": 999,
@@ -900,6 +919,7 @@
             "- Pilies gatvė"
         ],
         "city": "Klaipėda",
+        "mapColor": "red",
         "start": "Biržos tiltas",
         "finish": "",
         "startLocation": {
@@ -966,6 +986,7 @@
             "- Danės krantinė"
         ],
         "city": "Klaipėda",
+        "mapColor": "violet",
         "start": "Danės krantinė",
         "finish": "Biržos tiltas",
         "startLocation": {
@@ -1028,11 +1049,11 @@
         "title": "The Kaunas Wizard",
         "image": "kaunas.webp",
         "location": {
-            "lat": 54.89927128496517,
-            "lng": 23.885371688821536
+            "lat": 54.897831,
+            "lng": 23.888841
         },
-        "initialDiameter": 1900,
-        "finalDiameter": 1895,
+        "initialDiameter": 1300,
+        "finalDiameter": 1299,
         "duration": 120,
         "active": true,
         "level": "Easy",
@@ -1052,6 +1073,7 @@
             "- Kaunas Castle"
         ],
         "city": "Kaunas",
+        "mapColor": "red",
         "start": "Crossing into the Old Town",
         "finish": "Kaunas Castle",
         "startLocation": {
@@ -1099,8 +1121,8 @@
         "title": "Vilniaus fėja",
         "image": "kuprine.webp",
         "location": {
-            "lat": 54.68748589826468,
-            "lng": 25.28872933687652
+            "lat": 54.6879854291883,
+            "lng": 25.289819240570072
         },
         "initialDiameter": 800,
         "finalDiameter": 795,
@@ -1120,6 +1142,7 @@
             "- Mindaugo paminklas"
         ],
         "city": "Vilnius",
+        "mapColor": "violet",
         "start": "Taikomasis Dailės muziejus- Arsenalo g. 3А",
         "finish": "Mindaugo paminklas",
         "startLocation": {
@@ -1203,6 +1226,7 @@
             "- King Mindaugas Monument"
         ],
         "city": "Vilnius",
+        "mapColor": "violet",
         "start": "Museum of Applied Arts and Design — Arsenalo g. 3A",
         "finish": "King Mindaugas Monument",
         "startLocation": {
@@ -1266,11 +1290,11 @@
         "title": "Bernardinų burtininkas",
         "image": "lagaminas.webp",
         "location": {
-            "lat": 54.6837165738804,
-            "lng": 25.297270020588194
+            "lat": 54.684841,
+            "lng": 25.292662
         },
-        "initialDiameter": 1950,
-        "finalDiameter": 1945,
+        "initialDiameter": 1300,
+        "finalDiameter": 1299,
         "duration": 120,
         "active": true,
         "level": "Lengvas",
@@ -1290,6 +1314,7 @@
             "- Bernardinų sodas"
         ],
         "city": "Vilnius",
+        "mapColor": "red",
         "start": "Mindaugo paminklas",
         "finish": "Bernardinų sodas",
         "startLocation": {
@@ -1338,11 +1363,11 @@
         "title": "The Bernardinai Wizard",
         "image": "lagaminas.webp",
         "location": {
-            "lat": 54.6837165738804,
-            "lng": 25.297270020588194
+            "lat": 54.684841,
+            "lng": 25.292662
         },
-        "initialDiameter": 1950,
-        "finalDiameter": 1945,
+        "initialDiameter": 1300,
+        "finalDiameter": 1299,
         "duration": 120,
         "active": true,
         "level": "Easy",
@@ -1362,6 +1387,7 @@
             "- Bernardine Garden"
         ],
         "city": "Vilnius",
+        "mapColor": "red",
         "start": "King Mindaugas Monument",
         "finish": "Bernardinai Garden",
         "startLocation": {
@@ -1411,17 +1437,17 @@
         "title": "Wileński czarodziej",
         "image": "lagaminas.webp",
         "location": {
-            "lat": 54.6837165738804,
-            "lng": 25.297270020588194
+            "lat": 54.684841,
+            "lng": 25.292662
         },
-        "initialDiameter": 1950,
-        "finalDiameter": 1945,
+        "initialDiameter": 1300,
+        "finalDiameter": 1299,
         "duration": 120,
         "active": false,
         "activeFromBuild": 161,
         "level": "Łatwy",
         "circleMode": "fixed",
-        "locked": true,
+        "locked": false,
         "circle": false,
         "description": "Walizka i różdżka wileńskiego czarodzieja.",
         "longDescription": [
@@ -1436,6 +1462,7 @@
             "- Ogród Bernardyński"
         ],
         "city": "Vilnius",
+        "mapColor": "red",
         "start": "Pomnik Mendoga",
         "finish": "Ogród Bernardyński",
         "startLocation": {
@@ -1485,17 +1512,17 @@
         "title": "Вильнюсский чародей",
         "image": "lagaminas.webp",
         "location": {
-            "lat": 54.6837165738804,
-            "lng": 25.297270020588194
+            "lat": 54.684841,
+            "lng": 25.292662
         },
-        "initialDiameter": 1950,
-        "finalDiameter": 1945,
+        "initialDiameter": 1300,
+        "finalDiameter": 1299,
         "duration": 120,
         "active": false,
         "activeFromBuild": 161,
         "level": "Лёгкий",
         "circleMode": "fixed",
-        "locked": true,
+        "locked": false,
         "circle": false,
         "description": "Чемодан и волшебная палочка вильнюсского чародея.",
         "longDescription": [
@@ -1510,6 +1537,7 @@
             "- Бернардинский сад"
         ],
         "city": "Vilnius",
+        "mapColor": "red",
         "start": "Памятник Миндаугасу",
         "finish": "Бернардинский сад",
         "startLocation": {
@@ -1557,8 +1585,8 @@
         "title": "Trakų fėja",
         "image": "kuprine.webp",
         "location": {
-            "lat": 54.643806328772584,
-            "lng": 24.9345199799943
+            "lat": 54.642701089722635,
+            "lng": 24.9334716796875
         },
         "initialDiameter": 800,
         "finalDiameter": 795,
@@ -1578,6 +1606,7 @@
             "- Šokoladinė"
         ],
         "city": "Trakai",
+        "mapColor": "violet",
         "start": "Trakų Švč. Dievo Motinos Gimimo cerkvė",
         "finish": "Šokoladinė",
         "startLocation": {
@@ -1645,11 +1674,11 @@
             "pilis.webp"
         ],
         "location": {
-            "lat": 54.65183773072356,
-            "lng": 24.933352674435888
+            "lat": 54.647983,
+            "lng": 24.934608
         },
-        "initialDiameter": 2300,
-        "finalDiameter": 2295,
+        "initialDiameter": 1400,
+        "finalDiameter": 1399,
         "duration": 120,
         "active": true,
         "level": "Lengvas",
@@ -1669,6 +1698,7 @@
             "- Trakų salos pilis"
         ],
         "city": "Trakai",
+        "mapColor": "red",
         "start": "Šokoladinė",
         "finish": "Trakų pilis",
         "startLocation": {
@@ -1717,11 +1747,11 @@
         "title": "Biržų burtininkas",
         "image": "birzai.webp",
         "location": {
-            "lat": 56.20705605337813,
-            "lng": 24.7587525844574
+            "lat": 56.2052240465343,
+            "lng": 24.757218360900882
         },
-        "initialDiameter": 1610,
-        "finalDiameter": 1605,
+        "initialDiameter": 1300,
+        "finalDiameter": 1299,
         "duration": 120,
         "active": true,
         "level": "Lengvas",
@@ -1740,6 +1770,7 @@
             "- Meko skveras"
         ],
         "city": "Biržai",
+        "mapColor": "red",
         "start": "Evangelikų reformatų bažnyčia",
         "startLocation": {
             "lat": 56.20705605337813,
@@ -1786,11 +1817,11 @@
         "title": "Žvėryno burtininkas",
         "image": "zveryno_lagaminas2.webp",
         "location": {
-            "lat": 54.6915274079744,
-            "lng": 25.243318934252198
+            "lat": 54.694372549515165,
+            "lng": 25.247311592102054
         },
-        "initialDiameter": 2400,
-        "finalDiameter": 2395,
+        "initialDiameter": 1400,
+        "finalDiameter": 1399,
         "duration": 120,
         "active": true,
         "level": "Lengvas",
@@ -1810,6 +1841,7 @@
             "- Vingio parko tiltas"
         ],
         "city": "Vilnius",
+        "mapColor": "red",
         "start": "Mergelės Marijos bažnyčia",
         "finish": "Vingio parko tiltas",
         "startLocation": {
@@ -1881,6 +1913,7 @@
             "- Čertovka"
         ],
         "city": "Klaipėda",
+        "mapColor": "red",
         "start": "Tržiště Street",
         "finish": "Kampa Island (Čertovka)",
         "startLocation": {
