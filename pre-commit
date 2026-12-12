@@ -65,6 +65,13 @@ if [ -f "v1/challenges.json" ]; then
     fi
 fi
 
+# Mission hashes in url.json (city-mission-hub spec 028)
+echo ""
+if ! node scripts/mission-hashes.js --check; then
+    echo "${YELLOW}Run: node scripts/mission-hashes.js and add url.json to the commit.${NC}"
+    ERRORS=$((ERRORS + 1))
+fi
+
 echo ""
 if [ $ERRORS -gt 0 ]; then
     echo "${RED}âŒ Found $ERRORS JSON file(s) with errors (checked $FILES_CHECKED files)${NC}"

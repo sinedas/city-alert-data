@@ -5,37 +5,49 @@
     "apiUrl": "https://city-alert-backend-403536137676.europe-central2.run.app",
     "remoteCollections": [],
     "remoteMissions": [
-        "tuskulenai", 
-        "ona", "ona_en", 
-        "soviets3",         
-        "bernardinu_burtininkas", "vilnius_kuprine", 
-        "bernardinai_wizard_en", "vilnius_fairy_en",
-        "traku_burtininkas", "trakai_kuprine", 
+        "tuskulenai",
+        "ona",
+        "ona_en",
+        "soviets3",
+        "bernardinu_burtininkas",
+        "vilnius_kuprine",
+        "bernardinai_wizard_en",
+        "vilnius_fairy_en",
+        "traku_burtininkas",
+        "trakai_kuprine",
         "kaunas",
-        "kauno_burtininkas", "kaunas_kuprine", 
-        "kaunas_wizard_en", "kaunas_fairy_en",
-        "zveryno_burtininkas", 
-        "klaipedos_burtininkas", "klaipeda_kuprine",         
+        "kauno_burtininkas",
+        "kaunas_kuprine",
+        "kaunas_wizard_en",
+        "kaunas_fairy_en",
+        "zveryno_burtininkas",
+        "klaipedos_burtininkas",
+        "klaipeda_kuprine",
         "birzu_burtininkas"
     ],
     "remoteMissionList": true,
-    
     "tileProvider": "osm",
-
     "appUpdate": {
-
-        "ios": { "minBuild": 140, "recommendedBuild": 146 },
-
-        "android": { "minBuild": 140, "recommendedBuild": 146 },
-
-        "highlights": { 
-            "lt": ["Sumigruota į google maps", "Naujas dizainas"],
-            "en": ["Migrated to google maps", "New design"] 
+        "ios": {
+            "minBuild": 140,
+            "recommendedBuild": 146
+        },
+        "android": {
+            "minBuild": 140,
+            "recommendedBuild": 146
+        },
+        "highlights": {
+            "lt": [
+                "Sumigruota į google maps",
+                "Naujas dizainas"
+            ],
+            "en": [
+                "Migrated to google maps",
+                "New design"
+            ]
         }
-
     },
-
-    "remoteMissionVersions": {  
+    "remoteMissionVersions": {
         "tuskulenai": "1.0.17",
         "ona": "1.0.16",
         "soviets3": "1.0.15",
@@ -55,5 +67,101 @@
         "klaipedos_burtininkas": "1.0.26",
         "klaipeda_kuprine": "1.0.61",
         "birzu_burtininkas": "1.0.61"
-    }
+    },
+    "remoteMissionHashes": {
+        "bernardinai_wizard_en": {
+            "tasks": "5685361bd5982ad1"
+        },
+        "bernardinu_burtininkas": {
+            "tasks": "b4583d746b2ff5a1"
+        },
+        "birzu_burtininkas": {
+            "tasks": "f9e9d58afe9045ca"
+        },
+        "future": {
+            "tasks": "daf1c2eb5b567b1d"
+        },
+        "kaunas": {
+            "tasks": "5e028f0fe04ca24a",
+            "extended": "d45596faf63b5d4d"
+        },
+        "kaunas_fairy_en": {
+            "tasks": "e62e8f099f0e09e7",
+            "extended": "79fa1f825ed6f733"
+        },
+        "kaunas_kuprine": {
+            "tasks": "cf2276e8f3d3285c",
+            "extended": "6d5d903572bc985c"
+        },
+        "kaunas_wizard_en": {
+            "tasks": "7d5d428d1f2d01b4",
+            "extended": "6b233b889fe6475b"
+        },
+        "kauno_burtininkas": {
+            "tasks": "e40986b103a88fc9",
+            "extended": "1385ad920ceb1ab7"
+        },
+        "klaipeda_kuprine": {
+            "tasks": "35c446c223d4bff5"
+        },
+        "klaipedos_burtininkas": {
+            "tasks": "b9318e13fa4f4a83",
+            "extended": "e3798451368a7ecd"
+        },
+        "ona": {
+            "tasks": "72a83ff2cf060927",
+            "extended": "4e43fb425f3d3c4d"
+        },
+        "ona_en": {
+            "tasks": "a1236901ab176e63",
+            "extended": "bc27966e3fd04624"
+        },
+        "prague_wizard_en": {
+            "tasks": "496c237547c3bfd2",
+            "extended": "1e62bf884c45dbb9"
+        },
+        "soviets": {
+            "tasks": "64b39abeca9d8667"
+        },
+        "soviets2": {
+            "tasks": "48e59f6f30d6d5bd"
+        },
+        "soviets3": {
+            "tasks": "9b74e5bbe53c0dcb",
+            "extended": "ad002276b023ee50"
+        },
+        "test-geo": {
+            "tasks": "101cc1f244c9fb2c"
+        },
+        "test-virtual": {
+            "tasks": "44ffd1c140c3d32f"
+        },
+        "trakai_kuprine": {
+            "tasks": "897da1a3822794e8",
+            "extended": "7a8b501043fbe591"
+        },
+        "traku_burtininkas": {
+            "tasks": "9e476a65256fa696",
+            "extended": "a9162775e71dcee2"
+        },
+        "tuskulenai": {
+            "tasks": "d2c60f67de468a62"
+        },
+        "vilnius_fairy_en": {
+            "tasks": "f2b3f0388bd1b36b",
+            "extended": "5a58180f438aa132"
+        },
+        "vilnius_kuprine": {
+            "tasks": "cff8acc191c2d505",
+            "extended": "fb20ebfa67caeb59"
+        },
+        "worlde": {
+            "tasks": "cfe65afe8e360fbd"
+        },
+        "zveryno_burtininkas": {
+            "tasks": "1a889b2aadd000b3",
+            "extended": "edce1fb53151a596"
+        }
+    },
+    "missionListHash": "0cda978d02d2763e"
 }
