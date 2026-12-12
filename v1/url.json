@@ -1,5 +1,5 @@
 {
-    "baseUrl": "https://city-alert-data.pages.dev" ,
+    "baseUrl": "https://city-alert-data.pages.dev",
     "mediaBaseUrl": "https://city-alert-data.pages.dev",
     "apiEnabled": true,
     "apiUrl": "https://city-alert-backend-403536137676.europe-central2.run.app",
