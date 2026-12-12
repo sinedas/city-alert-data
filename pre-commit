@@ -65,10 +65,10 @@ if [ -f "v1/challenges.json" ]; then
     fi
 fi
 
-# Mission hashes in url.json (city-mission-hub spec 028)
+# Mission hashes in v1/url.json and its root copy (city-mission-hub specs 028, 029)
 echo ""
 if ! node scripts/mission-hashes.js --check; then
-    echo "${YELLOW}Run: node scripts/mission-hashes.js and add url.json to the commit.${NC}"
+    echo "${YELLOW}Run: node scripts/mission-hashes.js and add v1/url.json and url.json to the commit.${NC}"
     ERRORS=$((ERRORS + 1))
 fi
 

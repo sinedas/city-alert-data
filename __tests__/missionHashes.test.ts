@@ -1,5 +1,6 @@
 /**
- * Mission content hashes in url.json (scripts/lib/mission-hashes.js, spec 028).
+ * Mission content hashes in v1/url.json (scripts/lib/mission-hashes.js, spec 028)
+ * and its root copy url.json (scripts/mission-hashes.js, spec 029).
  *
  * The test vectors are shared with city-alert (bundledMissionHashes.test.ts and
  * contentHash.test.ts): if one side changes the hash, both sides must change.
@@ -10,6 +11,7 @@ import { createRequire } from 'module';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
+import { spawnSync } from 'child_process';
 
 const require = createRequire(import.meta.url);
 const {
@@ -150,9 +152,9 @@ describe('isUpToDate', () => {
 });
 
 describe('url.json in this repo', () => {
-  it('holds the current hashes of v1/tasks (run node scripts/mission-hashes.js)', () => {
+  it('v1/url.json holds the current hashes of v1/tasks (run node scripts/mission-hashes.js)', () => {
     const root = path.join(__dirname, '..');
-    const config = JSON.parse(fs.readFileSync(path.join(root, 'url.json'), 'utf8'));
+    const config = JSON.parse(fs.readFileSync(path.join(root, 'v1', 'url.json'), 'utf8'));
     expect(
       isUpToDate(
         config,
@@ -160,5 +162,72 @@ describe('url.json in this repo', () => {
         computeMissionListHash(path.join(root, 'v1', 'missions.json'))
       )
     ).toBe(true);
+  });
+
+  it('the root url.json is the same as v1/url.json (spec 029; edit v1/url.json, run node scripts/mission-hashes.js)', () => {
+    const root = path.join(__dirname, '..');
+    expect(fs.readFileSync(path.join(root, 'url.json'), 'utf8')).toBe(
+      fs.readFileSync(path.join(root, 'v1', 'url.json'), 'utf8')
+    );
+  });
+});
+
+describe('scripts/mission-hashes.js (spec 029: v1/url.json is the source, url.json its copy)', () => {
+  let dir: string;
+  const run = (...args: string[]) =>
+    spawnSync(process.execPath, [path.join(dir, 'scripts', 'mission-hashes.js'), ...args], { encoding: 'utf8' });
+  const read = (rel: string) => fs.readFileSync(path.join(dir, rel), 'utf8');
+  const write = (rel: string, text: string) => fs.writeFileSync(path.join(dir, rel), text);
+
+  beforeEach(() => {
+    dir = fs.mkdtempSync(path.join(os.tmpdir(), 'url-json-'));
+    const scripts = path.join(__dirname, '..', 'scripts');
+    fs.mkdirSync(path.join(dir, 'scripts', 'lib'), { recursive: true });
+    fs.copyFileSync(path.join(scripts, 'mission-hashes.js'), path.join(dir, 'scripts', 'mission-hashes.js'));
+    for (const f of fs.readdirSync(path.join(scripts, 'lib'))) {
+      fs.copyFileSync(path.join(scripts, 'lib', f), path.join(dir, 'scripts', 'lib', f));
+    }
+    fs.mkdirSync(path.join(dir, 'v1', 'tasks'), { recursive: true });
+    write('v1/tasks/ona.json', '[{"id": "t1"}]\n');
+    write('v1/missions.json', '[{"code": "ona"}]\n');
+    write('v1/url.json', '{"baseUrl": "https://example.test"}\n');
+  });
+
+  afterEach(() => fs.rmSync(dir, { recursive: true, force: true }));
+
+  it('writes v1/url.json and the same text to url.json; --check then passes', () => {
+    expect(run().status).toBe(0);
+    const v1 = read('v1/url.json');
+    expect(JSON.parse(v1).remoteMissionHashes.ona.tasks).toBeTruthy();
+    expect(JSON.parse(v1).baseUrl).toBe('https://example.test');
+    expect(read('url.json')).toBe(v1);
+    expect(run('--check').status).toBe(0);
+  });
+
+  it('--check fails when only the root url.json was edited, and the script restores it from v1', () => {
+    run();
+    const v1 = read('v1/url.json');
+    write('url.json', v1.replace('https://example.test', 'https://other.test'));
+    const check = run('--check');
+    expect(check.status).toBe(1);
+    expect(check.stderr).toContain('Edit v1/url.json only');
+    run();
+    expect(read('url.json')).toBe(v1);
+  });
+
+  it('--check fails when only v1/url.json was edited; the script copies it to the root', () => {
+    run();
+    const edited = read('v1/url.json').replace('https://example.test', 'https://other.test');
+    write('v1/url.json', edited);
+    expect(run('--check').status).toBe(1);
+    run();
+    expect(read('url.json')).toBe(edited);
+    expect(run('--check').status).toBe(0);
+  });
+
+  it('--check fails when the root url.json is missing', () => {
+    run();
+    fs.rmSync(path.join(dir, 'url.json'));
+    expect(run('--check').status).toBe(1);
   });
 });

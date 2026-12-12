@@ -167,7 +167,7 @@ if (APPLY && appVersion && !isAbove(NEW_VERSION, appVersion)) {
 const missionsText = fs.readFileSync(abs('v1/missions.json'), 'utf8');
 const missionsJson = JSON.parse(missionsText);
 const missionList = Array.isArray(missionsJson) ? missionsJson : missionsJson.missions || missionsJson.challenges;
-const urlText = fs.readFileSync(abs('url.json'), 'utf8');
+const urlText = fs.readFileSync(abs('v1/url.json'), 'utf8');
 const urlJson = JSON.parse(urlText);
 const remoteMissions = new Set(urlJson.remoteMissions || []);
 
@@ -524,6 +524,8 @@ const urlCheck = JSON.parse(urlOut);
 for (const code of drops) {
   if ((urlCheck.remoteMissions || []).includes(code)) fail(`url.json: ${code} still in remoteMissions`);
 }
+// v1/url.json is the source; the root url.json is its copy for old builds (spec 029)
+fs.writeFileSync(abs('v1/url.json'), urlOut);
 fs.writeFileSync(abs('url.json'), urlOut);
 
 // 5. Check the result the way the app will read it.
