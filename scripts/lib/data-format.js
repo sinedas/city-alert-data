@@ -36,6 +36,7 @@ const MISSION = {
     'active',
     'level',
     'circleMode',
+    'circleChoise',
     'locked',
     'demo',
     'circle',

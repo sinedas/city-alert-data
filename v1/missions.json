@@ -60,7 +60,7 @@
                 "Mūsų dirbtinis intelektas įvertins nuotrauką ir skirs nuo 1 iki 3 taškų."
             ]
         },
-        "circleChoise": {
+        "circleChoice": {
             "bonusPercent": 25
         },
         "mapColor": "blue"
