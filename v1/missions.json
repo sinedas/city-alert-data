@@ -31,7 +31,6 @@
             "- Kolumbariumas"
         ],
         "city": "Vilnius",
-        "mapColor": "blue",
         "start": "Žirmūnų biblioteka",
         "finish": "Tuskulėnų dvaro parkas",
         "startLocation": {
@@ -60,7 +59,11 @@
                 "",
                 "Mūsų dirbtinis intelektas įvertins nuotrauką ir skirs nuo 1 iki 3 taškų."
             ]
-        }
+        },
+        "circleChoise": {
+            "bonusPercent": 25
+        },
+        "mapColor": "blue"
     },
     {
         "code": "london",
@@ -88,7 +91,6 @@
             "- Tauerio tiltas"
         ],
         "city": "",
-        "mapColor": "blue",
         "start": "Westminster Bridge",
         "finish": "Tower Bridge",
         "hints": 2,
@@ -107,7 +109,8 @@
                 "Užduočiai atlikti turite 4 minutes."
             ],
             "points": 2
-        }
+        },
+        "mapColor": "blue"
     },
     {
         "code": "london_en",
@@ -136,7 +139,6 @@
             "- Tower Bridge"
         ],
         "city": "",
-        "mapColor": "blue",
         "start": "Westminster Bridge",
         "finish": "Tower Bridge",
         "hints": 2,
@@ -155,11 +157,11 @@
                 "You have 4 minutes to complete the task."
             ],
             "points": 2
-        }
+        },
+        "mapColor": "blue"
     },
     {
         "code": "london_pl",
-        "language": "pl",
         "folder": "london",
         "title": "Przygoda w Londynie",
         "image": "bridgev7.webp",
@@ -171,7 +173,6 @@
         "finalDiameter": 25950,
         "duration": 60,
         "active": false,
-        "activeFromBuild": 161,
         "level": "Łatwy",
         "locked": false,
         "description": "Wyruszcie do Londynu. Rozwiązujcie zagadki, zgadujcie słowa i kuście los.",
@@ -186,7 +187,6 @@
             "- Tower Bridge"
         ],
         "city": "",
-        "mapColor": "blue",
         "start": "Westminster Bridge",
         "finish": "Tower Bridge",
         "hints": 2,
@@ -204,11 +204,13 @@
                 "Pierwsze zadanie: wymyślcie nazwę drużyny."
             ],
             "points": 2
-        }
+        },
+        "language": "pl",
+        "activeFromBuild": 161,
+        "mapColor": "blue"
     },
     {
         "code": "london_ru",
-        "language": "ru",
         "folder": "london",
         "title": "Лондонский тур",
         "image": "bridgev7.webp",
@@ -220,7 +222,6 @@
         "finalDiameter": 25950,
         "duration": 60,
         "active": false,
-        "activeFromBuild": 161,
         "level": "Лёгкий",
         "locked": false,
         "description": "Отправляйтесь в Лондон: задачки, пазлы и немного удачи.",
@@ -235,7 +236,6 @@
             "- Тауэрский мост"
         ],
         "city": "",
-        "mapColor": "blue",
         "start": "Вестминстерский мост",
         "finish": "Тауэрский мост",
         "hints": 2,
@@ -253,7 +253,10 @@
                 "Первое задание — придумайте название команды."
             ],
             "points": 2
-        }
+        },
+        "language": "ru",
+        "activeFromBuild": 161,
+        "mapColor": "blue"
     },
     {
         "code": "future",
@@ -275,7 +278,6 @@
             "Išsiaiškinkite, kas nutiko, surinkite mokslinius duomenis ir grįžkite į dabartį. Tai virtuali misija su sudėtingais loginiais galvosūkiais, žaisti galite iš bet kur."
         ],
         "city": "",
-        "mapColor": "blue",
         "start": "Žirmūnų Iki",
         "finish": "Prezidentūra",
         "hints": 8,
@@ -293,7 +295,8 @@
             ],
             "points": 2
         },
-        "pointsPerLeftMinutes": 10
+        "pointsPerLeftMinutes": 10,
+        "mapColor": "blue"
     },
     {
         "code": "ona",
@@ -329,7 +332,6 @@
             "- Užupis"
         ],
         "city": "Vilnius",
-        "mapColor": "blue",
         "start": "Katedros varpinė",
         "finish": "Užupio angelas",
         "startLocation": {
@@ -349,7 +351,8 @@
                 "Užduočiai atlikti turite 4 minutes."
             ],
             "points": 2
-        }
+        },
+        "mapColor": "blue"
     },
     {
         "code": "soviets3",
@@ -390,7 +393,6 @@
             "- Lukiškių aikštė (Lenino aikštė)"
         ],
         "city": "Vilnius",
-        "mapColor": "blue",
         "start": "Rinktinės 5",
         "finish": "Lukiškių aikštė",
         "startLocation": {
@@ -414,7 +416,8 @@
             ],
             "points": 2
         },
-        "pointsPerLeftMinutes": 10
+        "pointsPerLeftMinutes": 10,
+        "mapColor": "blue"
     },
     {
         "code": "soviets2",
@@ -444,12 +447,12 @@
             "- Šnipiškių senosios žydų kapinės"
         ],
         "city": "",
-        "mapColor": "blue",
         "start": "Pirma užduotis- Vaikų pasaulis",
         "finish": "Žydų kapinės",
         "hints": 8,
         "checkLocation": false,
-        "pointsPerLeftMinutes": 10
+        "pointsPerLeftMinutes": 10,
+        "mapColor": "blue"
     },
     {
         "code": "ona_en",
@@ -480,7 +483,6 @@
             "- Užupis"
         ],
         "city": "Vilnius",
-        "mapColor": "blue",
         "start": "Cathedral Bell Tower",
         "finish": "Užupis Angel",
         "startLocation": {
@@ -502,7 +504,8 @@
                 "You have 4 minutes to complete the task."
             ],
             "points": 2
-        }
+        },
+        "mapColor": "blue"
     },
     {
         "code": "soviets",
@@ -518,11 +521,11 @@
         "locked": true,
         "description": "Laiko mašina grįžkite į sovietinį laiką.",
         "city": "",
-        "mapColor": "blue",
         "start": "Pirma užduotis- Vaikų pasaulis",
         "finish": "Žydų kapinės\nAtlikę užduotį gausite nurodymą kitai užduočiai. Užduotis atlikite nurodyta tvarka.",
         "hints": 7,
-        "checkLocation": false
+        "checkLocation": false,
+        "mapColor": "blue"
     },
     {
         "code": "worlde",
@@ -538,12 +541,12 @@
         "locked": false,
         "description": "Spėkite žodžius",
         "city": "",
-        "mapColor": "blue",
         "start": "Žirmūnų Iki",
         "finish": "Prezidentūra",
         "hints": 0,
         "checkLocation": false,
-        "pointsPerLeftMinutes": 3
+        "pointsPerLeftMinutes": 3,
+        "mapColor": "blue"
     },
     {
         "code": "test-virtual",
@@ -559,11 +562,11 @@
         "locked": false,
         "description": "Testavimo misija - visi užduočių tipai be geo.",
         "city": "",
-        "mapColor": "blue",
         "start": "Bet kur",
         "finish": "Bet kur",
         "hints": 1,
-        "checkLocation": false
+        "checkLocation": false,
+        "mapColor": "blue"
     },
     {
         "code": "test-geo",
@@ -579,11 +582,11 @@
         "locked": false,
         "description": "Testavimo misija - geo funkcionalumas.",
         "city": "",
-        "mapColor": "blue",
         "start": "Namai",
         "finish": "Balkonas",
         "hints": 0,
-        "checkLocation": true
+        "checkLocation": true,
+        "mapColor": "blue"
     },
     {
         "code": "kaunas",
@@ -620,7 +623,6 @@
             "- Nemuno sala"
         ],
         "city": "Kaunas",
-        "mapColor": "blue",
         "start": "Čiurlionio dailės muziejus",
         "finish": "Mokslo sala",
         "startLocation": {
@@ -642,7 +644,8 @@
                 "Užduočiai atlikti turite 4 minutes."
             ],
             "points": 2
-        }
+        },
+        "mapColor": "blue"
     },
     {
         "code": "kaunas_kuprine",
@@ -668,7 +671,6 @@
             "- Senoji prezidentūra"
         ],
         "city": "Kaunas",
-        "mapColor": "violet",
         "start": "Vilniaus g. 1",
         "finish": "Perėja į senamiestį",
         "startLocation": {
@@ -723,7 +725,8 @@
                 "O jei norite sužinoti, kas jame slypi, žaiskite misiją \"Kauno burtininkas\""
             ],
             "image": "kaunas.webp"
-        }
+        },
+        "mapColor": "violet"
     },
     {
         "code": "kaunas_fairy_en",
@@ -751,7 +754,6 @@
             "- Old Presidential Palace"
         ],
         "city": "Kaunas",
-        "mapColor": "violet",
         "start": "Vilniaus g. 1",
         "finish": "Crossing into the Old Town",
         "startLocation": {
@@ -806,7 +808,8 @@
                 "If you want to discover what is inside, play \"The Kaunas Wizard\"."
             ],
             "image": "kaunas.webp"
-        }
+        },
+        "mapColor": "violet"
     },
     {
         "code": "kauno_burtininkas",
@@ -837,7 +840,6 @@
             "- Kauno pilis"
         ],
         "city": "Kaunas",
-        "mapColor": "red",
         "start": "Perėja į senamiestį",
         "finish": "Kauno pilis",
         "startLocation": {
@@ -878,7 +880,8 @@
                 "Sėkmės!"
             ],
             "image": "kaunas2.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "klaipedos_burtininkas",
@@ -919,7 +922,6 @@
             "- Pilies gatvė"
         ],
         "city": "Klaipėda",
-        "mapColor": "red",
         "start": "Biržos tiltas",
         "finish": "",
         "startLocation": {
@@ -959,7 +961,8 @@
                 "Sėkmės!"
             ],
             "image": "klaipedos_burtininkas/klaipeda_atidarytas.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "klaipeda_kuprine",
@@ -986,7 +989,6 @@
             "- Danės krantinė"
         ],
         "city": "Klaipėda",
-        "mapColor": "violet",
         "start": "Danės krantinė",
         "finish": "Biržos tiltas",
         "startLocation": {
@@ -1041,7 +1043,8 @@
                 "O jei norite sužinoti, kas jame slypi, žaiskite misiją \"Klaipėdos burtininkas\""
             ],
             "image": "klaipeda.webp"
-        }
+        },
+        "mapColor": "violet"
     },
     {
         "code": "kaunas_wizard_en",
@@ -1073,7 +1076,6 @@
             "- Kaunas Castle"
         ],
         "city": "Kaunas",
-        "mapColor": "red",
         "start": "Crossing into the Old Town",
         "finish": "Kaunas Castle",
         "startLocation": {
@@ -1114,7 +1116,8 @@
                 "Good luck!"
             ],
             "image": "kaunas2.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "vilnius_kuprine",
@@ -1142,7 +1145,6 @@
             "- Mindaugo paminklas"
         ],
         "city": "Vilnius",
-        "mapColor": "violet",
         "start": "Taikomasis Dailės muziejus- Arsenalo g. 3А",
         "finish": "Mindaugo paminklas",
         "startLocation": {
@@ -1197,7 +1199,8 @@
                 "O jei norite sužinoti, kas jame slypi, žaiskite misiją \"Bernardinų burtininkas\""
             ],
             "image": "lagaminas.webp"
-        }
+        },
+        "mapColor": "violet"
     },
     {
         "code": "vilnius_fairy_en",
@@ -1226,7 +1229,6 @@
             "- King Mindaugas Monument"
         ],
         "city": "Vilnius",
-        "mapColor": "violet",
         "start": "Museum of Applied Arts and Design — Arsenalo g. 3A",
         "finish": "King Mindaugas Monument",
         "startLocation": {
@@ -1282,7 +1284,8 @@
                 "If you want to discover what is inside, play \"The Bernardinai Wizard\"."
             ],
             "image": "lagaminas.webp"
-        }
+        },
+        "mapColor": "violet"
     },
     {
         "code": "bernardinu_burtininkas",
@@ -1314,7 +1317,6 @@
             "- Bernardinų sodas"
         ],
         "city": "Vilnius",
-        "mapColor": "red",
         "start": "Mindaugo paminklas",
         "finish": "Bernardinų sodas",
         "startLocation": {
@@ -1355,7 +1357,8 @@
                 "Sėkmės!"
             ],
             "image": "atidarytasv2.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "bernardinai_wizard_en",
@@ -1387,7 +1390,6 @@
             "- Bernardine Garden"
         ],
         "city": "Vilnius",
-        "mapColor": "red",
         "start": "King Mindaugas Monument",
         "finish": "Bernardinai Garden",
         "startLocation": {
@@ -1428,11 +1430,11 @@
                 "Good luck!"
             ],
             "image": "atidarytasv2.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "bernardinai_wizard_pl",
-        "language": "pl",
         "folder": "wizard",
         "title": "Wileński czarodziej",
         "image": "lagaminas.webp",
@@ -1444,7 +1446,6 @@
         "finalDiameter": 1299,
         "duration": 120,
         "active": false,
-        "activeFromBuild": 161,
         "level": "Łatwy",
         "circleMode": "fixed",
         "locked": false,
@@ -1462,7 +1463,6 @@
             "- Ogród Bernardyński"
         ],
         "city": "Vilnius",
-        "mapColor": "red",
         "start": "Pomnik Mendoga",
         "finish": "Ogród Bernardyński",
         "startLocation": {
@@ -1503,11 +1503,13 @@
                 "Powodzenia!"
             ],
             "image": "atidarytasv2.webp"
-        }
+        },
+        "language": "pl",
+        "activeFromBuild": 161,
+        "mapColor": "red"
     },
     {
         "code": "bernardinai_wizard_ru",
-        "language": "ru",
         "folder": "wizard",
         "title": "Вильнюсский чародей",
         "image": "lagaminas.webp",
@@ -1519,7 +1521,6 @@
         "finalDiameter": 1299,
         "duration": 120,
         "active": false,
-        "activeFromBuild": 161,
         "level": "Лёгкий",
         "circleMode": "fixed",
         "locked": false,
@@ -1537,7 +1538,6 @@
             "- Бернардинский сад"
         ],
         "city": "Vilnius",
-        "mapColor": "red",
         "start": "Памятник Миндаугасу",
         "finish": "Бернардинский сад",
         "startLocation": {
@@ -1578,7 +1578,10 @@
                 "Удачи!"
             ],
             "image": "atidarytasv2.webp"
-        }
+        },
+        "language": "ru",
+        "activeFromBuild": 161,
+        "mapColor": "red"
     },
     {
         "code": "trakai_kuprine",
@@ -1606,7 +1609,6 @@
             "- Šokoladinė"
         ],
         "city": "Trakai",
-        "mapColor": "violet",
         "start": "Trakų Švč. Dievo Motinos Gimimo cerkvė",
         "finish": "Šokoladinė",
         "startLocation": {
@@ -1661,7 +1663,8 @@
                 "O jei norite sužinoti, kas jame slypi, žaiskite misiją \"Trakų burtininkas\""
             ],
             "image": "lagaminasv2.webp"
-        }
+        },
+        "mapColor": "violet"
     },
     {
         "code": "traku_burtininkas",
@@ -1698,7 +1701,6 @@
             "- Trakų salos pilis"
         ],
         "city": "Trakai",
-        "mapColor": "red",
         "start": "Šokoladinė",
         "finish": "Trakų pilis",
         "startLocation": {
@@ -1739,7 +1741,8 @@
                 "Sėkmės!"
             ],
             "image": "atidarytasv3.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "birzu_burtininkas",
@@ -1770,7 +1773,6 @@
             "- Meko skveras"
         ],
         "city": "Biržai",
-        "mapColor": "red",
         "start": "Evangelikų reformatų bažnyčia",
         "startLocation": {
             "lat": 56.20705605337813,
@@ -1810,7 +1812,8 @@
                 "Sėkmės!"
             ],
             "image": "atidarytasv2.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "zveryno_burtininkas",
@@ -1841,7 +1844,6 @@
             "- Vingio parko tiltas"
         ],
         "city": "Vilnius",
-        "mapColor": "red",
         "start": "Mergelės Marijos bažnyčia",
         "finish": "Vingio parko tiltas",
         "startLocation": {
@@ -1882,7 +1884,8 @@
                 "Sėkmės!"
             ],
             "image": "atidarytasv2.webp"
-        }
+        },
+        "mapColor": "red"
     },
     {
         "code": "prague_wizard_en",
@@ -1913,7 +1916,6 @@
             "- Čertovka"
         ],
         "city": "Klaipėda",
-        "mapColor": "red",
         "start": "Tržiště Street",
         "finish": "Kampa Island (Čertovka)",
         "startLocation": {
@@ -1968,6 +1970,7 @@
         "missingPhotosAlbumText": [
             "Found something interesting during the mission – a sculpture, graffiti or an old door? Take a photo!",
             "The album itself will decide how many points – from 1 to 3 – you get. No people in the photo."
-        ]
+        ],
+        "mapColor": "red"
     }
 ]
