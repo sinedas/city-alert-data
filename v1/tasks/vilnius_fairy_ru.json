@@ -1,0 +1,247 @@
+[
+    {
+        "id": "1",
+        "name": "Магия букв",
+        "lat": 54.68847474351601,
+        "lng": 25.292252436954136,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Тетрадь открылась на задании «Магия букв»."
+            ],
+            "images": [
+                "letters_question_ru.webp"
+            ]
+        },
+        "image": "letters_ru.webp",
+        "text": [
+            "В задаче появились новые строки:",
+            "Один — 4.",
+            "Два — 3.",
+            "Три — 3.",
+            "А тринадцать — сколько?",
+            "Введите ответ числом."
+        ],
+        "answer": [
+            "10"
+        ],
+        "points": 5,
+        "attempts": 5,
+        "time": 7,
+        "hint": {
+            "text": "Обратите внимание на слово «букв» в названии задания.",
+            "points": 2
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "В слове «тринадцать» 10 букв."
+            ],
+            "images": [
+                "letters_answer_ru.webp"
+            ]
+        }
+    },
+    {
+        "id": "2",
+        "name": "Волшебное существо",
+        "lat": 54.688066103256595,
+        "lng": 25.290295037996213,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Вдруг тетрадь открылась сама.",
+                "Сыграем в Wordle: угадайте волшебное существо. Буква на своём месте станет зелёной, буква, которая есть в слове, но стоит не там, — жёлтой, а лишняя — серой.",
+                "Например, загадано слово ЗАМОК, а вы ввели ЗАКОН:",
+                "[img source=\"wordle_ru.jpg\" width=\"300\" height=\"50\"/]",
+                "У вас 10 попыток (10 очков). Каждая неверная попытка — минус 1 очко."
+            ],
+            "images": [
+                "creature_ru.webp"
+            ]
+        },
+        "type": "wordle",
+        "text": [
+            "Угадайте волшебное существо, о котором написано в тетради юной феи."
+        ],
+        "answer": [
+            "ФЕНИКС"
+        ],
+        "points": 10,
+        "attempts": 10,
+        "minusPointsOnAttempt": 1,
+        "time": 5,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Волшебное существо — феникс."
+            ],
+            "images": [
+                "phoenix_ru.webp"
+            ]
+        }
+    },
+    {
+        "id": "3",
+        "name": "Проделки палочки",
+        "lat": 54.68771600487349,
+        "lng": 25.29008711971373,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Палочка феи начала шалить."
+            ],
+            "images": [
+                "lazdele.webp"
+            ]
+        },
+        "type": "photoValidation",
+        "iconType": "photo",
+        "photoValidation": {
+            "prompt": "Does the photo show a person or people.",
+            "transformationPrompt": "Transform the input photo into a non-photorealistic semi-cartoon illustration with a warm natural palette (beige, ochre, cream, earthy tones, soft greens), simplified shapes, reduced detail, flat shading, watercolor texture and thin-to-medium dark outlines. Keep the original environment, composition and perspective, avoiding photorealistic lighting and textures. Transform all people into naturally integrated retro comic-style illustrated characters with flat colors and clean outlines, preserving their original poses, positions, clothing, proportions and recognizable facial features. Place an upside-down cooking pot on each person’s head like a funny helmet, keeping faces visible. Give each person a different humorous object to hold, such as a magic wand, frying pan, broom or clothes iron. Keep everything cohesive, playful and naturally integrated into the illustrated scene."
+        },
+        "text": [
+            "Палочка феи начала шалить и перенесла вас в прошлое — во времена Витовта Великого.",
+            "В этот момент отряд крестоносцев штурмовал замок Гедиминаса.",
+            "Сделайте фото, будто вы обороняетесь от нападающих с мечами, копьями и щитами."
+        ],
+        "points": 4,
+        "time": 5
+    },
+    {
+        "id": "4",
+        "name": "Волшебные карандаши",
+        "lat": 54.687636841936694,
+        "lng": 25.28850095091941,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Возле памятника Миндаугасу рюкзак открылся, и из него высыпались карандаши."
+            ],
+            "images": [
+                "piestukai.webp"
+            ],
+            "changeInterval": 0
+        },
+        "image": "1945.webp",
+        "text": [
+            "Карандаши сложились в число.",
+            "Переложите два карандаша так, чтобы получилось наименьшее возможное положительное число.",
+            "Введите это число в ответ."
+        ],
+        "answer": [
+            "846"
+        ],
+        "points": 5,
+        "attempts": 6,
+        "time": 6,
+        "hint": {
+            "text": "Один карандаш мы уже переложили — куда положить второй?",
+            "image": "1945_hint.webp",
+            "points": 2
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Ответ — 846."
+            ],
+            "images": [
+                "846.webp"
+            ]
+        }
+    },
+    {
+        "id": "11",
+        "name": "Фотоальбом",
+        "lat": 54.68781614589866,
+        "lng": 25.289050321272775,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Тетрадь феи вдруг превратилась в волшебный фотоальбом.",
+                "Место на одной из фотографий совсем рядом. Найдите его!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Осмотритесь и выберите фото, сделанное на этом месте.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/tiltas.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/azuoliukas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "hint": {
+            "text": "Подойдите к дубу.",
+            "points": 1
+        },
+        "reward": {
+            "text": "Это фото сделано у дуба, посаженного в память о Германе Перельштейне.",
+            "image": "bernardinu_burtininkas/azuoliukas.webp"
+        }
+    },
+    {
+        "id": "12",
+        "name": "Фотоальбом",
+        "lat": 54.68863544745189,
+        "lng": 25.29267735697929,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Тетрадь феи вдруг превратилась в волшебный фотоальбом.",
+                "Место на одной из фотографий совсем рядом. Найдите его!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Осмотритесь и выберите фото, сделанное на этом месте.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/tiltas.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/tiltas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "image": "bernardinu_burtininkas/tiltas.webp"
+        }
+    }
+]

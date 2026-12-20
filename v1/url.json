@@ -23,7 +23,9 @@
         "zveryno_burtininkas",
         "klaipedos_burtininkas",
         "klaipeda_kuprine",
-        "birzu_burtininkas"
+        "birzu_burtininkas",
+        "birzai_kuprine",
+        "vilnius_fairy_ru"
     ],
     "remoteMissionList": true,
     "tileProvider": "osm",
@@ -54,7 +56,7 @@
         "ona_en": "1.0.15",
         "kaunas": "1.0.15",
         "bernardinu_burtininkas": "1.0.61",
-        "vilnius_kuprine": "1.0.20",
+        "vilnius_kuprine": "2.0.0",
         "trakai_kuprine": "1.0.20",
         "traku_burtininkas": "1.0.20",
         "kauno_burtininkas": "1.0.20",
@@ -66,7 +68,7 @@
         "kaunas_fairy_en": "1.0.20",
         "klaipedos_burtininkas": "1.0.26",
         "klaipeda_kuprine": "1.0.61",
-        "birzu_burtininkas": "1.0.61"
+        "birzu_burtininkas": "2.0.0"
     },
     "remoteMissionHashes": {
         "bernardinai_wizard_en": {
@@ -75,8 +77,11 @@
         "bernardinu_burtininkas": {
             "tasks": "b4583d746b2ff5a1"
         },
+        "birzai_kuprine": {
+            "tasks": "97d77bbf5307b09f"
+        },
         "birzu_burtininkas": {
-            "tasks": "f9e9d58afe9045ca"
+            "tasks": "619cf02d94b9f69e"
         },
         "future": {
             "tasks": "daf1c2eb5b567b1d"
@@ -151,9 +156,12 @@
             "tasks": "f2b3f0388bd1b36b",
             "extended": "5a58180f438aa132"
         },
+        "vilnius_fairy_ru": {
+            "tasks": "7155e7e335897496"
+        },
         "vilnius_kuprine": {
-            "tasks": "cff8acc191c2d505",
-            "extended": "fb20ebfa67caeb59"
+            "tasks": "311d03b65a0a0dad",
+            "extended": "a1726142cc26c27d"
         },
         "worlde": {
             "tasks": "cfe65afe8e360fbd"
@@ -163,5 +171,5 @@
             "extended": "edce1fb53151a596"
         }
     },
-    "missionListHash": "f6359837ce94efca"
+    "missionListHash": "3576a844009271d6"
 }

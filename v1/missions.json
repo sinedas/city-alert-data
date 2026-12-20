@@ -1288,6 +1288,94 @@
         "mapColor": "violet"
     },
     {
+        "code": "vilnius_fairy_ru",
+        "folder": "wizard",
+        "title": "Вильнюсская фея",
+        "image": "kuprine.webp",
+        "location": {
+            "lat": 54.68748589826468,
+            "lng": 25.28872933687652
+        },
+        "initialDiameter": 800,
+        "finalDiameter": 795,
+        "duration": 30,
+        "active": false,
+        "level": "Лёгкий",
+        "circleMode": "fixed",
+        "locked": false,
+        "circle": false,
+        "description": "Вводная миссия к «Вильнюсскому чародею»: волшебный рюкзак и палочка.",
+        "longDescription": [
+            "На улице Арсенало в Старом городе Вильнюса вы находите забытый рюкзак и волшебную палочку. На тетради написано «Основы магии» — она принадлежит Искорке Растеряше, ученице Школы фей.",
+            "Раскройте секреты рюкзака девочки. Короткая бесплатная миссия, с которой начинается история «Вильнюсского чародея».",
+            "Маршрут.",
+            "- Музей прикладного искусства и дизайна",
+            "- Улица Арсенало",
+            "- Памятник королю Миндаугасу"
+        ],
+        "city": "Vilnius",
+        "start": "Музей прикладного искусства и дизайна — ул. Арсенало, 3A",
+        "finish": "Памятник королю Миндаугасу",
+        "startLocation": {
+            "lat": 54.68847474351601,
+            "lng": 25.292252436954136
+        },
+        "routeImageUrl": "",
+        "hints": 20,
+        "beforeTeamName": {
+            "title": "Забытый рюкзак",
+            "text": [
+                "На улице Арсенало вы нашли забытый рюкзак, волшебную палочку и тетрадь.",
+                "На обложке тетради написано:",
+                "«Основы магии",
+                "Искорка Растеряша",
+                "Школа фей",
+                "ученица 3«А» класса»",
+                "Интересно, что внутри и как его открыть?",
+                "",
+                "Если готовы к приключению, нажмите «Далее»."
+            ]
+        },
+        "checkLocation": true,
+        "details": "Музей прикладного искусства и дизайна, памятник королю Миндаугасу.",
+        "teamName": {
+            "title": "Название команды",
+            "time": 4,
+            "text": [
+                "На улице Арсенало вы нашли рюкзак, который кто-то оставил, и волшебную палочку.",
+                "Рюкзак откроется, только когда вы придумаете название команды, взмахнёте палочкой и громко его произнесёте.",
+                "Придумайте название команды и впишите его в поле.",
+                "",
+                "Задание приносит 2 очка, на него у вас 4 минуты."
+            ],
+            "points": 2
+        },
+        "afterTeamName": {
+            "title": "Что в рюкзаке?",
+            "text": [
+                "Рюкзак открылся. Внутри — тетради, карандаши и другие вещи.",
+                "Ваша команда готова к приключению.",
+                "Теперь следуйте по карте и выполняйте задания одно за другим.",
+                "",
+                "Удачи!"
+            ],
+            "image": "atidaryta.webp"
+        },
+        "endPage": {
+            "title": "Конец игры",
+            "text": [
+                "Ваше волшебное приключение закончилось.",
+                "Но рядом с местом последнего задания вы нашли загадочный чемодан.",
+                "Хотите узнать, что в нём? Сыграйте в миссию «Вильнюсский чародей»."
+            ],
+            "image": "lagaminas.webp"
+        },
+        "language": "ru",
+        "activeFromBuild": 165,
+        "mapColor": "violet",
+        "inDevelop": true
+    },
+    {
         "code": "bernardinu_burtininkas",
         "folder": "wizard",
         "title": "Bernardinų burtininkas",
@@ -1814,6 +1902,92 @@
             "image": "atidarytasv2.webp"
         },
         "mapColor": "red"
+    },
+    {
+        "code": "birzai_kuprine",
+        "folder": "wizard",
+        "title": "Biržų fėja",
+        "image": "kuprine.webp",
+        "location": {
+            "lat": 56.2017,
+            "lng": 24.7505
+        },
+        "initialDiameter": 700,
+        "finalDiameter": 695,
+        "duration": 30,
+        "active": false,
+        "level": "Lengvas",
+        "circleMode": "fixed",
+        "locked": false,
+        "circle": false,
+        "description": "Įvadinė Biržų burtininko misija su stebuklinga kuprine ir lazdele.",
+        "longDescription": [
+            "Biržuose, prie siaurojo geležinkelio stoties, radote kažkieno paliktą kuprinę ir burtų lazdelę. Ant sąsiuvinio parašyta „Magijos pagrindai“ – kuprinė priklauso Fėjų mokyklos mokinei Vėtrunei Išsiblaškėlei.",
+            "Atskleiskite mergaitės kuprinės paslaptis. Tai trumpa nemokama misija – įžanga į didesnį nuotykį „Biržų burtininkas“.",
+            "Maršrutas.",
+            "- Siaurojo geležinkelio stotis (Siaurukas)",
+            "- Kęstučio gatvė",
+            "- Agluonos tiltas"
+        ],
+        "city": "Biržai",
+        "start": "Siauruko stotis",
+        "finish": "Agluonos tiltas",
+        "startLocation": {
+            "lat": 56.2005,
+            "lng": 24.74735
+        },
+        "routeImageUrl": "",
+        "hints": 20,
+        "beforeTeamName": {
+            "title": "Palikta kuprinė",
+            "text": [
+                "Biržuose, prie siaurojo geležinkelio stoties, radote paliktą kuprinę, burtų lazdelę ir sąsiuvinį.",
+                "Sąsiuvinio viršelyje parašyta:",
+                "\"Magijos pagrindai",
+                "Vėtrunės Išsiblaškėlės",
+                "Fėjų mokyklos",
+                "3a klasės mokinės\"",
+                "Įdomu, kas viduje ir kaip ją atidaryti?",
+                "",
+                "Jei esate pasiruošę nuotykiui, spauskite \"Toliau\"."
+            ]
+        },
+        "checkLocation": true,
+        "details": "Siaurojo geležinkelio stotis, Stoties g. 9A.",
+        "teamName": {
+            "title": "Komandos pavadinimas",
+            "time": 4,
+            "text": [
+                "Kuprinė atsidarys tik tada, kai sugalvosite komandos pavadinimą, mostelėsite lazdele ir garsiai jį ištarsite.",
+                "Sugalvokite komandos pavadinimą ir įrašykite jį į laukelį.",
+                "",
+                "Užduotis verta 2 taškų, o atlikti ją turite 4 minutes."
+            ],
+            "points": 2
+        },
+        "afterTeamName": {
+            "title": "Kas kuprinėje?",
+            "text": [
+                "Kuprinė atsidarė. Joje radote sąsiuvinius, pieštukus ir kitus daiktus.",
+                "Jūsų komanda pasiruošusi nuotykiui.",
+                "Dabar sekite žemėlapį ir atlikite užduotis bet kuria tvarka.",
+                "",
+                "Sėkmės!"
+            ],
+            "image": "atidaryta.webp"
+        },
+        "endPage": {
+            "title": "Žaidimo pabaiga",
+            "text": [
+                "Jūsų magiškas nuotykis pasibaigė.",
+                "Tačiau šalia paskutinės užduoties vietos, jūs radote paslaptingą lagaminą.",
+                "O jei norite sužinoti, kas jame slypi, žaiskite misiją \"Biržų burtininkas\""
+            ],
+            "image": "birzai.webp"
+        },
+        "activeFromBuild": 165,
+        "mapColor": "violet",
+        "inDevelop": true
     },
     {
         "code": "zveryno_burtininkas",

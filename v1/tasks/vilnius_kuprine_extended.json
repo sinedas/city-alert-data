@@ -28,7 +28,8 @@
                 "roze.webp",
                 "zuikis.webp",
                 "kubiliute.webp",
-                "mumis.webp"
+                "mumis.webp",
+                "tiltas.webp"
             ],
             "displayCount": 10
         },
@@ -45,6 +46,50 @@
         "reward": {
             "text": "Ši nuotrauka padaryta prie ąžuolo, pasodinto Hermano Perelšteino atminimui.",
             "image": "azuoliukas.webp"
+        }
+    },
+    {
+        "id": "12",
+        "name": "Fotoalbumas",
+        "lat": 54.68863544745189,
+        "lng": 25.29267735697929,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Fėjos sąsiuvinys staiga virto stebuklingu fotoalbumu.",
+                "Vienoje jo nuotraukų užfiksuota vieta yra visai netoliese. Suraskite ją!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Apžiūrėkite aplinką ir pasirinkite nuotrauką, padarytą šioje vietoje.",
+        "matchmaker": {
+            "images": [
+                "bona.webp",
+                "fontanas.webp",
+                "arkliukas.webp",
+                "azuoliukas.webp",
+                "lvovas.webp",
+                "vytis.webp",
+                "roze.webp",
+                "zuikis.webp",
+                "kubiliute.webp",
+                "mumis.webp",
+                "tiltas.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "tiltas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "image": "tiltas.webp"
         }
     }
 ]
