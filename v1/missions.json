@@ -1206,7 +1206,7 @@
         "code": "vilnius_fairy_en",
         "folder": "vilnius_kuprine",
         "title": "The Vilnius Fairy",
-        "image": "kuprine.webp",
+        "image": "bag_en.webp",
         "location": {
             "lat": 54.68748589826468,
             "lng": 25.28872933687652
@@ -1274,7 +1274,7 @@
                 "",
                 "Good luck!"
             ],
-            "image": "atidaryta.webp"
+            "image": "bag_opened_en.webp"
         },
         "endPage": {
             "title": "End of the game",
@@ -1291,7 +1291,7 @@
         "code": "vilnius_fairy_ru",
         "folder": "wizard",
         "title": "Вильнюсская фея",
-        "image": "kuprine.webp",
+        "image": "bag_ru.webp",
         "location": {
             "lat": 54.68748589826468,
             "lng": 25.28872933687652
@@ -1359,7 +1359,7 @@
                 "",
                 "Удачи!"
             ],
-            "image": "atidaryta.webp"
+            "image": "bag_opened_ru.webp"
         },
         "endPage": {
             "title": "Конец игры",
