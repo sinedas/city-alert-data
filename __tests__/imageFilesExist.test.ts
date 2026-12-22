@@ -8,7 +8,9 @@
  * Path rules (mirror city-alert image loading):
  *  - mission cover `image` → v1/img/{file}
  *  - task images → v1/img/{folder}/{file}
- *  - endPage.image → v1/img/{folder}/{file} (same as task images)
+ *  - page images (beforeTeamName, afterTeamName, missingPhotosIntro, endPage) →
+ *    v1/img/{folder}/{file} (same as task images); afterTeamName is also bundled into
+ *    the app by city-alert `npm run covers:sync`, which fails on a missing file too
  *  - `shared/...` → v1/img/shared/...
  *  - folder = missions.json `folder` ?? code; `*_extended` uses parent folder
  *  - http(s) URLs skipped; `[img source=…]` text tags are app assets (not checked)
@@ -28,6 +30,9 @@ interface ImageReference {
 }
 
 type MissingImage = Omit<ImageReference, 'absolute'>;
+
+/** Mission pages whose `image` is loaded from the mission's image folder. */
+const MISSION_PAGES = ['beforeTeamName', 'afterTeamName', 'missingPhotosIntro', 'endPage'] as const;
 
 function getTaskFiles(): string[] {
   if (!fs.existsSync(TASKS_DIR)) return [];
@@ -142,47 +147,40 @@ describe('Mission image files exist on disk', () => {
     expect(missing, formatMissing(missing)).toEqual([]);
   });
 
-  it('all missions.json endPage images exist under v1/img/{folder}/', () => {
+  it('all missions.json page images (before / after team name, missing photos intro, end page) exist under v1/img/{folder}/', () => {
     expect(fs.existsSync(MISSIONS_JSON)).toBe(true);
     const list = loadJson(MISSIONS_JSON);
     expect(Array.isArray(list)).toBe(true);
 
     const imageFolderByCode = getMissionImageFolderMap();
     const missing: MissingImage[] = [];
-    let checked = 0;
+    const checkedByPage: Record<string, number> = {};
 
     for (const m of list as any[]) {
-      const endPageImage = m?.endPage?.image;
-      if (
-        !endPageImage ||
-        typeof endPageImage !== 'string' ||
-        isRemoteUrl(endPageImage)
-      ) {
-        continue;
-      }
-
       const code = m?.code;
       if (typeof code !== 'string') continue;
-
       const imageFolder = resolveImageFolder(code, imageFolderByCode);
-      const absolute = resolveLocalImagePath(endPageImage, imageFolder);
-      if (!absolute) continue;
 
-      checked += 1;
-      if (!fs.existsSync(absolute)) {
-        missing.push({
-          source: `missions.json:${code}:endPage`,
-          image: endPageImage,
-          expectedPath: path.relative(path.join(IMG_DIR, '..', '..'), absolute),
-        });
+      for (const page of MISSION_PAGES) {
+        const image = m?.[page]?.image;
+        if (!image || typeof image !== 'string' || isRemoteUrl(image)) continue;
+        const absolute = resolveLocalImagePath(image, imageFolder);
+        if (!absolute) continue;
+
+        checkedByPage[page] = (checkedByPage[page] ?? 0) + 1;
+        if (!fs.existsSync(absolute)) {
+          missing.push({
+            source: `missions.json:${code}:${page}`,
+            image,
+            expectedPath: path.relative(path.join(IMG_DIR, '..', '..'), absolute),
+          });
+        }
       }
     }
 
-    expect(
-      checked,
-      'Expected at least one missions.json endPage.image to verify on disk'
-    ).toBeGreaterThan(0);
-    console.log(`🖼️ endPage images checked: ${checked}`);
+    expect(checkedByPage.endPage ?? 0, 'Expected at least one endPage.image to verify on disk').toBeGreaterThan(0);
+    expect(checkedByPage.afterTeamName ?? 0, 'Expected at least one afterTeamName.image to verify on disk').toBeGreaterThan(0);
+    console.log(`🖼️ Mission page images checked: ${JSON.stringify(checkedByPage)}`);
     expect(missing, formatMissing(missing)).toEqual([]);
   });
 

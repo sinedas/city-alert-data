@@ -1,0 +1,247 @@
+[
+    {
+        "id": "1",
+        "name": "Magia liter",
+        "lat": 54.68847474351601,
+        "lng": 25.292252436954136,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Zeszyt otworzył się na zadaniu „Magia liter”."
+            ],
+            "images": [
+                "letters_question_pl.webp"
+            ]
+        },
+        "image": "letters_pl.webp",
+        "text": [
+            "W zadaniu pojawiły się nowe linijki:",
+            "Jeden – 5.",
+            "Dwa – 3.",
+            "Trzy – 4.",
+            "A trzynaście – ile?",
+            "Wpiszcie odpowiedź liczbą."
+        ],
+        "answer": [
+            "10"
+        ],
+        "points": 5,
+        "attempts": 5,
+        "time": 7,
+        "hint": {
+            "text": "Zwróćcie uwagę na słowo „liter” w nazwie zadania.",
+            "points": 2
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Słowo „trzynaście” ma 10 liter."
+            ],
+            "images": [
+                "letters_answer.webp"
+            ]
+        }
+    },
+    {
+        "id": "2",
+        "name": "Magiczne stworzenie",
+        "lat": 54.688066103256595,
+        "lng": 25.290295037996213,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Nagle zeszyt sam się otworzył.",
+                "Zagrajmy w Wordle: zgadnijcie magiczne stworzenie. Litera na właściwym miejscu zaświeci się na zielono, litera, która jest w słowie, ale gdzie indziej – na żółto, a litery, których w słowie nie ma – na szaro.",
+                "Na przykład: ukryte słowo to ZAMEK, a wpisaliście ZAKON:",
+                "[img source=\"wordle_pl.jpg\" width=\"300\" height=\"50\"/]",
+                "Macie 10 prób (10 punktów). Każda nietrafiona próba to minus 1 punkt."
+            ],
+            "images": [
+                "creature_pl.webp"
+            ]
+        },
+        "type": "wordle",
+        "text": [
+            "Zgadnijcie magiczne stworzenie, o którym jest mowa w zeszycie młodej wróżki."
+        ],
+        "answer": [
+            "FENIKS"
+        ],
+        "points": 10,
+        "attempts": 10,
+        "minusPointsOnAttempt": 1,
+        "time": 5,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Magiczne stworzenie to feniks."
+            ],
+            "images": [
+                "phoenix_pl.webp"
+            ]
+        }
+    },
+    {
+        "id": "3",
+        "name": "Psoty różdżki",
+        "lat": 54.68771600487349,
+        "lng": 25.29008711971373,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Różdżka wróżki zaczęła psocić."
+            ],
+            "images": [
+                "lazdele.webp"
+            ]
+        },
+        "type": "photoValidation",
+        "iconType": "photo",
+        "photoValidation": {
+            "prompt": "Does the photo show a person or people.",
+            "transformationPrompt": "Transform the input photo into a non-photorealistic semi-cartoon illustration with a warm natural palette (beige, ochre, cream, earthy tones, soft greens), simplified shapes, reduced detail, flat shading, watercolor texture and thin-to-medium dark outlines. Keep the original environment, composition and perspective, avoiding photorealistic lighting and textures. Transform all people into naturally integrated retro comic-style illustrated characters with flat colors and clean outlines, preserving their original poses, positions, clothing, proportions and recognizable facial features. Place an upside-down cooking pot on each person’s head like a funny helmet, keeping faces visible. Give each person a different humorous object to hold, such as a magic wand, frying pan, broom or clothes iron. Keep everything cohesive, playful and naturally integrated into the illustrated scene."
+        },
+        "text": [
+            "Różdżka wróżki zaczęła psocić i przeniosła was w przeszłość – do czasów Witolda Wielkiego.",
+            "Właśnie wtedy oddział krzyżaków szturmował zamek Giedymina.",
+            "Zróbcie zdjęcie, na którym bronicie się przed napastnikami z mieczami, włóczniami i tarczami."
+        ],
+        "points": 4,
+        "time": 5
+    },
+    {
+        "id": "4",
+        "name": "Magiczne kredki",
+        "lat": 54.687636841936694,
+        "lng": 25.28850095091941,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Przy pomniku Mendoga plecak się otworzył i wysypały się z niego kredki."
+            ],
+            "images": [
+                "piestukai.webp"
+            ],
+            "changeInterval": 0
+        },
+        "image": "1945.webp",
+        "text": [
+            "Kredki ułożyły się w liczbę.",
+            "Przełóżcie dwie kredki tak, żeby powstała najmniejsza możliwa liczba dodatnia.",
+            "Wpiszcie tę liczbę jako odpowiedź."
+        ],
+        "answer": [
+            "846"
+        ],
+        "points": 5,
+        "attempts": 6,
+        "time": 6,
+        "hint": {
+            "text": "Jedną kredkę już przełożyliśmy – gdzie położyć drugą?",
+            "image": "1945_hint.webp",
+            "points": 2
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Odpowiedź to 846."
+            ],
+            "images": [
+                "846.webp"
+            ]
+        }
+    },
+    {
+        "id": "11",
+        "name": "Album ze zdjęciami",
+        "lat": 54.68781614589866,
+        "lng": 25.289050321272775,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Zeszyt wróżki nagle zamienił się w magiczny album ze zdjęciami.",
+                "Miejsce z jednego ze zdjęć jest całkiem blisko. Znajdźcie je!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Rozejrzyjcie się i wybierzcie zdjęcie zrobione w tym miejscu.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/tiltas.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/azuoliukas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "hint": {
+            "text": "Podejdźcie do dębu.",
+            "points": 1
+        },
+        "reward": {
+            "text": "To zdjęcie zrobiono przy dębie posadzonym na pamiątkę Hermana Perelsteina.",
+            "image": "bernardinu_burtininkas/azuoliukas.webp"
+        }
+    },
+    {
+        "id": "12",
+        "name": "Album ze zdjęciami",
+        "lat": 54.68863544745189,
+        "lng": 25.29267735697929,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Zeszyt wróżki nagle zamienił się w magiczny album ze zdjęciami.",
+                "Miejsce z jednego ze zdjęć jest całkiem blisko. Znajdźcie je!"
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Rozejrzyjcie się i wybierzcie zdjęcie zrobione w tym miejscu.",
+        "matchmaker": {
+            "images": [
+                "bernardinu_burtininkas/bona.webp",
+                "bernardinu_burtininkas/fontanas.webp",
+                "bernardinu_burtininkas/arkliukas.webp",
+                "bernardinu_burtininkas/azuoliukas.webp",
+                "bernardinu_burtininkas/lvovas.webp",
+                "bernardinu_burtininkas/vytis.webp",
+                "bernardinu_burtininkas/roze.webp",
+                "bernardinu_burtininkas/zuikis.webp",
+                "bernardinu_burtininkas/kubiliute.webp",
+                "bernardinu_burtininkas/mumis.webp",
+                "bernardinu_burtininkas/tiltas.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "bernardinu_burtininkas/tiltas.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "image": "bernardinu_burtininkas/tiltas.webp"
+        }
+    }
+]

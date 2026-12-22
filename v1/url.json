@@ -25,7 +25,8 @@
         "klaipeda_kuprine",
         "birzu_burtininkas",
         "birzai_kuprine",
-        "vilnius_fairy_ru"
+        "vilnius_fairy_ru",
+        "vilnius_fairy_pl"
     ],
     "remoteMissionList": true,
     "tileProvider": "osm",
@@ -156,6 +157,9 @@
             "tasks": "f2b3f0388bd1b36b",
             "extended": "5a58180f438aa132"
         },
+        "vilnius_fairy_pl": {
+            "tasks": "2a6b48815d0b2862"
+        },
         "vilnius_fairy_ru": {
             "tasks": "7155e7e335897496"
         },
@@ -171,5 +175,5 @@
             "extended": "edce1fb53151a596"
         }
     },
-    "missionListHash": "3e6c51f9c9dff082"
+    "missionListHash": "a57292d89bcc0a54"
 }

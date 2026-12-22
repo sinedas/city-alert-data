@@ -68,6 +68,7 @@ const MISSION = {
     'mapColor',
     'inDevelop',
     'private',
+    'notes',
   ],
   fields: {
     location: LAT_LNG,
