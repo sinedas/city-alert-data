@@ -15,7 +15,7 @@
         },
         "image": "letters_pl.webp",
         "text": [
-            "W zadaniu pojawiły się nowe linijki:",
+            "W zeszycie pojawiły się kolejne linijki:",
             "Jeden – 5.",
             "Dwa – 3.",
             "Trzy – 4.",
@@ -38,7 +38,7 @@
                 "Słowo „trzynaście” ma 10 liter."
             ],
             "images": [
-                "letters_answer.webp"
+                "letters_answer_pl.webp"
             ]
         }
     },
@@ -51,10 +51,10 @@
         "startCarousel": {
             "text": [
                 "Nagle zeszyt sam się otworzył.",
-                "Zagrajmy w Wordle: zgadnijcie magiczne stworzenie. Litera na właściwym miejscu zaświeci się na zielono, litera, która jest w słowie, ale gdzie indziej – na żółto, a litery, których w słowie nie ma – na szaro.",
-                "Na przykład: ukryte słowo to ZAMEK, a wpisaliście ZAKON:",
+                "Zagrajmy w Wordle! Odgadnijcie nazwę magicznego stworzenia. Litery na właściwych miejscach zostaną zaznaczone na zielono, litery znajdujące się w słowie, ale na innych miejscach – na żółto, a pozostałe – na szaro.",
+                "Na przykład: ukryte słowo to ZAMEK, a wy wpisaliście ZAKON:",
                 "[img source=\"wordle_pl.jpg\" width=\"300\" height=\"50\"/]",
-                "Macie 10 prób (10 punktów). Każda nietrafiona próba to minus 1 punkt."
+                "Macie 10 prób i 10 punktów. Za każdą nieudaną próbę tracicie 1 punkt."
             ],
             "images": [
                 "creature_pl.webp"
@@ -62,7 +62,7 @@
         },
         "type": "wordle",
         "text": [
-            "Zgadnijcie magiczne stworzenie, o którym jest mowa w zeszycie młodej wróżki."
+            "Odgadnijcie nazwę magicznego stworzenia opisanego w zeszycie młodej wróżki."
         ],
         "answer": [
             "FENIKS"
@@ -117,7 +117,7 @@
         "startType": "carousel",
         "startCarousel": {
             "text": [
-                "Przy pomniku Mendoga plecak się otworzył i wysypały się z niego kredki."
+                "Przy pomniku Mendoga plecak nagle się otworzył i wysypały się z niego kredki."
             ],
             "images": [
                 "piestukai.webp"
@@ -196,7 +196,7 @@
             "points": 1
         },
         "reward": {
-            "text": "To zdjęcie zrobiono przy dębie posadzonym na pamiątkę Hermana Perelsteina.",
+            "text": "To zdjęcie zrobiono przy dębie posadzonym ku pamięci Hermana Perelsteina.",
             "image": "bernardinu_burtininkas/azuoliukas.webp"
         }
     },

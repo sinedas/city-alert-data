@@ -1372,8 +1372,7 @@
         },
         "language": "ru",
         "activeFromBuild": 165,
-        "mapColor": "violet",
-        "inDevelop": true
+        "mapColor": "violet"
     },
     {
         "code": "vilnius_fairy_pl",
@@ -1460,8 +1459,7 @@
         },
         "language": "pl",
         "activeFromBuild": 165,
-        "mapColor": "violet",
-        "inDevelop": true
+        "mapColor": "violet"
     },
     {
         "code": "bernardinu_burtininkas",
@@ -2074,8 +2072,7 @@
             "image": "birzai_mission.webp"
         },
         "activeFromBuild": 165,
-        "mapColor": "violet",
-        "inDevelop": true
+        "mapColor": "violet"
     },
     {
         "code": "zveryno_burtininkas",
