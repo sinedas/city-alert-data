@@ -26,7 +26,8 @@
         "birzu_burtininkas",
         "birzai_kuprine",
         "vilnius_fairy_ru",
-        "vilnius_fairy_pl"
+        "vilnius_fairy_pl",
+        "vytauto_karuna"
     ],
     "remoteMissionList": true,
     "tileProvider": "osm",
@@ -69,7 +70,8 @@
         "kaunas_fairy_en": "1.0.20",
         "klaipedos_burtininkas": "1.0.26",
         "klaipeda_kuprine": "1.0.61",
-        "birzu_burtininkas": "2.0.0"
+        "birzu_burtininkas": "2.0.0",
+        "vytauto_karuna": "1.0.0"
     },
     "remoteMissionHashes": {
         "bernardinai_wizard_en": {
