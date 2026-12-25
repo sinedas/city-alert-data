@@ -1,0 +1,36 @@
+[
+    {
+        "id": "1",
+        "name": "Pirmoji užduotis",
+        "lat": 55.07195,
+        "lng": 24.27955,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Netoli starto vietos stebuklingos knygos viršelyje atsirado užrašas „Jonava“.",
+                "Atverskite knygą ir atlikite užduotį."
+            ],
+            "images": [
+                "pasaku_gyvunas.webp"
+            ]
+        },
+        "text": [
+            "Įrašykite miesto pavadinimą."
+        ],
+        "answer": [
+            "Jonava"
+        ],
+        "points": 5,
+        "attempts": 5,
+        "time": 5,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Teisingai. Tai Jonava."
+            ],
+            "images": [
+                "fotoalbumas.webp"
+            ]
+        }
+    }
+]

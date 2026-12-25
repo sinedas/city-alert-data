@@ -2231,5 +2231,173 @@
             "The album itself will decide how many points – from 1 to 3 – you get. No people in the photo."
         ],
         "mapColor": "red"
+    },
+    {
+        "code": "jonavos_burtininkas",
+        "folder": "wizard",
+        "title": "Jonavos burtininkas",
+        "image": "lagaminas.webp",
+        "location": {
+            "lat": 55.0726,
+            "lng": 24.2797
+        },
+        "initialDiameter": 2400,
+        "finalDiameter": 2399,
+        "duration": 120,
+        "active": false,
+        "level": "Lengvas",
+        "circleMode": "fixed",
+        "locked": false,
+        "circle": false,
+        "description": "Jonavos burtininko lagaminas ir burtų lazdelė.",
+        "longDescription": [
+            "Jonavoje, prie Šv. apaštalo Jokūbo bažnyčios, keistas vyriškis paliko lagaminą ir burtų lazdelę, o pats nuskubėjo kažką murmėdamas.",
+            "Atidarykite burtininko lagaminą ir leiskitės į magišką nuotykį po Jonavą: jūsų laukia pasakų įkvėpti galvosūkiai, dėlionės ir foto užduotys.",
+            "Maršrutas.",
+            "- Šv. apaštalo Jokūbo bažnyčia"
+        ],
+        "city": "Jonava",
+        "start": "Šv. apaštalo Jokūbo bažnyčia",
+        "startLocation": {
+            "lat": 55.07195,
+            "lng": 24.27955
+        },
+        "routeImageUrl": "",
+        "hints": 20,
+        "beforeTeamName": {
+            "title": "Paliktas lagaminas",
+            "text": [
+                "Jonavoje, prie Šv. apaštalo Jokūbo bažnyčios, keistas vyriškis paliko lagaminą ir burtų lazdelę, o pats nuskubėjo kažką murmėdamas.",
+                "Įdomu, kas viduje ir kaip jį atidaryti?",
+                "",
+                "Jei esate pasiruošę nuotykiui, spauskite \"Toliau\"."
+            ]
+        },
+        "checkLocation": true,
+        "details": "Šv. apaštalo Jokūbo bažnyčia.",
+        "teamName": {
+            "title": "Komandos pavadinimas",
+            "time": 4,
+            "text": [
+                "Lagaminas atsidarys tik tada, kai sugalvosite komandos pavadinimą, mostelėsite lazdele ir garsiai jį ištarsite.",
+                "Sugalvokite komandos pavadinimą ir įrašykite jį į laukelį.",
+                "",
+                "Užduotis verta 2 taškų, o atlikti ją turite 4 minutes."
+            ],
+            "points": 2
+        },
+        "afterTeamName": {
+            "title": "Kas lagamine?",
+            "text": [
+                "Lagaminas atsidarė. Jame radote knygą be pavadinimo, degtukų dėžutę, akvarelinius dažus, žemėlapį su užduotimis ir daug kitų paslaptingų daiktų.",
+                "Jūsų komanda pasiruošusi nuotykiui.",
+                "Dabar sekite žemėlapį ir atlikite užduotis bet kuria tvarka.",
+                "",
+                "Sėkmės!"
+            ],
+            "image": "atidarytasv2.webp"
+        },
+        "missingPhotosCount": 20,
+        "missingPhotosIntro": {
+            "title": "Tuščias fotoalbumas",
+            "text": [
+                "Paėmėte knygą be pavadinimo – ir vos ją atvertus, ji virto tuščiu fotoalbumu.",
+                "Burtininko albumas negali likti tuščias. Jūsų užduotis – užpildyti jį įdomiausių pakeliui rastų vietų nuotraukomis.",
+                "",
+                "Albumas pats nuspręs, kiek taškų – nuo 1 iki 3 – verta kiekviena nuotrauka."
+            ]
+        },
+        "missingPhotosAlbumText": [
+            "Radote ką nors įdomaus misijos metu – skulptūrą, grafitį ar senas duris? Nufotografuokite!",
+            "Albumas pats nuspręs, kiek taškų – nuo 1 iki 3 – gausite. Nuotraukoje neturi būti žmonių."
+        ],
+        "activeFromBuild": 169,
+        "mapColor": "red",
+        "inDevelop": true,
+        "notes": true
+    },
+    {
+        "code": "kedainiu_burtininkas",
+        "folder": "wizard",
+        "title": "Kėdainių burtininkas",
+        "image": "lagaminas.webp",
+        "location": {
+            "lat": 55.2878,
+            "lng": 23.9738
+        },
+        "initialDiameter": 2400,
+        "finalDiameter": 2399,
+        "duration": 120,
+        "active": false,
+        "level": "Lengvas",
+        "circleMode": "fixed",
+        "locked": false,
+        "circle": false,
+        "description": "Kėdainių burtininko lagaminas ir burtų lazdelė.",
+        "longDescription": [
+            "Kėdainiuose, Didžiojoje Rinkoje, keistas vyriškis paliko lagaminą ir burtų lazdelę, o pats nuskubėjo kažką murmėdamas.",
+            "Atidarykite burtininko lagaminą ir leiskitės į magišką nuotykį po Kėdainius: jūsų laukia pasakų įkvėpti galvosūkiai, dėlionės ir foto užduotys.",
+            "Maršrutas.",
+            "- Didžioji Rinka"
+        ],
+        "city": "Kėdainiai",
+        "start": "Didžioji Rinka",
+        "startLocation": {
+            "lat": 55.28805,
+            "lng": 23.97455
+        },
+        "routeImageUrl": "",
+        "hints": 20,
+        "beforeTeamName": {
+            "title": "Paliktas lagaminas",
+            "text": [
+                "Kėdainiuose, Didžiojoje Rinkoje, keistas vyriškis paliko lagaminą ir burtų lazdelę, o pats nuskubėjo kažką murmėdamas.",
+                "Įdomu, kas viduje ir kaip jį atidaryti?",
+                "",
+                "Jei esate pasiruošę nuotykiui, spauskite \"Toliau\"."
+            ]
+        },
+        "checkLocation": true,
+        "details": "Didžioji Rinka.",
+        "teamName": {
+            "title": "Komandos pavadinimas",
+            "time": 4,
+            "text": [
+                "Lagaminas atsidarys tik tada, kai sugalvosite komandos pavadinimą, mostelėsite lazdele ir garsiai jį ištarsite.",
+                "Sugalvokite komandos pavadinimą ir įrašykite jį į laukelį.",
+                "",
+                "Užduotis verta 2 taškų, o atlikti ją turite 4 minutes."
+            ],
+            "points": 2
+        },
+        "afterTeamName": {
+            "title": "Kas lagamine?",
+            "text": [
+                "Lagaminas atsidarė. Jame radote knygą be pavadinimo, degtukų dėžutę, akvarelinius dažus, žemėlapį su užduotimis ir daug kitų paslaptingų daiktų.",
+                "Jūsų komanda pasiruošusi nuotykiui.",
+                "Dabar sekite žemėlapį ir atlikite užduotis bet kuria tvarka.",
+                "",
+                "Sėkmės!"
+            ],
+            "image": "atidarytasv2.webp"
+        },
+        "missingPhotosCount": 20,
+        "missingPhotosIntro": {
+            "title": "Tuščias fotoalbumas",
+            "text": [
+                "Paėmėte knygą be pavadinimo – ir vos ją atvertus, ji virto tuščiu fotoalbumu.",
+                "Burtininko albumas negali likti tuščias. Jūsų užduotis – užpildyti jį įdomiausių pakeliui rastų vietų nuotraukomis.",
+                "",
+                "Albumas pats nuspręs, kiek taškų – nuo 1 iki 3 – verta kiekviena nuotrauka."
+            ]
+        },
+        "missingPhotosAlbumText": [
+            "Radote ką nors įdomaus misijos metu – skulptūrą, grafitį ar senas duris? Nufotografuokite!",
+            "Albumas pats nuspręs, kiek taškų – nuo 1 iki 3 – gausite. Nuotraukoje neturi būti žmonių."
+        ],
+        "activeFromBuild": 169,
+        "mapColor": "red",
+        "inDevelop": true,
+        "notes": true
     }
 ]

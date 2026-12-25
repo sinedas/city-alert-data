@@ -26,7 +26,9 @@
         "birzu_burtininkas",
         "birzai_kuprine",
         "vilnius_fairy_ru",
-        "vilnius_fairy_pl"
+        "vilnius_fairy_pl",
+        "jonavos_burtininkas",
+        "kedainiu_burtininkas"
     ],
     "remoteMissionList": true,
     "tileProvider": "osm",
@@ -87,6 +89,9 @@
         "future": {
             "tasks": "daf1c2eb5b567b1d"
         },
+        "jonavos_burtininkas": {
+            "tasks": "a2d0500588f1c821"
+        },
         "kaunas": {
             "tasks": "5e028f0fe04ca24a",
             "extended": "d45596faf63b5d4d"
@@ -106,6 +111,9 @@
         "kauno_burtininkas": {
             "tasks": "e40986b103a88fc9",
             "extended": "1385ad920ceb1ab7"
+        },
+        "kedainiu_burtininkas": {
+            "tasks": "3a13bba2c212b23a"
         },
         "klaipeda_kuprine": {
             "tasks": "35c446c223d4bff5"
@@ -175,5 +183,5 @@
             "extended": "edce1fb53151a596"
         }
     },
-    "missionListHash": "173833cdef193517"
+    "missionListHash": "dff32904a02e739b"
 }
