@@ -26,7 +26,8 @@
         "birzu_burtininkas",
         "birzai_kuprine",
         "vilnius_fairy_ru",
-        "vilnius_fairy_pl"
+        "vilnius_fairy_pl",
+        "vytauto_karuna"
     ],
     "remoteMissionList": true,
     "tileProvider": "osm",
@@ -167,6 +168,10 @@
             "tasks": "311d03b65a0a0dad",
             "extended": "a1726142cc26c27d"
         },
+        "vytauto_karuna": {
+            "tasks": "b94cab92a2c19050",
+            "extended": "4cd63edd0b665f78"
+        },
         "worlde": {
             "tasks": "cfe65afe8e360fbd"
         },
@@ -175,5 +180,5 @@
             "extended": "edce1fb53151a596"
         }
     },
-    "missionListHash": "173833cdef193517"
+    "missionListHash": "aa60d06a44941f00"
 }

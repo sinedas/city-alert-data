@@ -2243,12 +2243,12 @@
         "initialDiameter": 2800,
         "finalDiameter": 2795,
         "duration": 120,
+        "active": true,
         "level": "Vidutinis",
-        "active": false,
-        "locked": true,
         "circleMode": "fixed",
+        "locked": true,
         "circle": false,
-        "description": "1430-ieji. Padėkite nugabenti karūną Vytautui į Trakų salos pilį.",
+        "description": "Padėkite nugabenti karūną Vytautui į Trakų salos pilį.",
         "city": "Trakai",
         "start": "Cerkvė arba bažnyčia",
         "finish": "Trakų salos pilis",
@@ -2258,16 +2258,17 @@
         },
         "routeImageUrl": "",
         "hints": 20,
-        "checkLocation": true,
         "beforeTeamName": {
             "title": "Laiko mašina",
             "text": [
                 "Jūs dalyvaujate mokslininko Izaoko Goldšteino eksperimente.",
-                "Laiko mašina netrukus nukels jus į 1430-uosius, į tuometinę Lietuvos sostinę Trakus.",
+                "Laiko mašina netrukus nukels jus į viduramžius, į tuometinę Vytauto rezidenciją Trakus.",
                 "",
                 "Jei esate pasiruošę nuotykiui, spauskite \"Toliau\"."
             ]
         },
+        "checkLocation": true,
+        "details": "Švč. Dievo Motinos Gimimo cerkvė, Trakų Švč. Mergelės Marijos Apsilankymo bazilika, Nepomuko koplytstulpis, Trakų pusiasalio pilis, Karaimų gatvė, Trakų salos pilis.",
         "teamName": {
             "title": "Komandos pavadinimas",
             "time": 4,
@@ -2280,7 +2281,7 @@
             "points": 2
         },
         "afterTeamName": {
-            "title": "1430-ieji",
+            "title": "1430-ieji metai",
             "text": [
                 "Laiko mašina suveikė. Jūs esate Trakuose, 1430 metais.",
                 "Vytautas laukia karūnos, bet ne visi nori, kad ji atkeliautų.",
@@ -2290,6 +2291,7 @@
             ],
             "image": "vezimas.webp"
         },
-        "details": "Švč. Dievo Motinos Gimimo cerkvė, Trakų Švč. Mergelės Marijos Apsilankymo bazilika, Nepomuko koplytstulpis, Trakų pusiasalio pilis, Karaimų gatvė, Trakų salos pilis."
+        "inDevelop": true,
+        "notes": true
     }
 ]

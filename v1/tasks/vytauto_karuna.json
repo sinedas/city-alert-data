@@ -1,670 +1,730 @@
 [
-  {
-    "id": "1",
-    "name": "Kokie dabar metai?",
-    "lat": 54.64307152816677,
-    "lng": 24.93274694976127,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Jūs dalyvaujate mokslininko Izaoko Goldšteino eksperimente. Laiko mašina sužimba ir nukelia jus į viduramžius, į tuometinę Lietuvos sostinę Trakus.",
-        "Prie bažnyčios sutinkate vežimą su senoliu ir keliais ginkluotais vyrais. Senolis klausia, kas jūs tokie. Atsakote, kad esate paklydėliai iš ateities.",
-        "Senolis persižegnoja: neseniai jis susapnavo pranašingą sapną, ir jūs jame buvote. „Lipkite į vežimą.“",
-        "",
-        "Užduočiai atlikti turite 5 minutes."
-      ],
-      "images": [
-        "luckas.webp"
-      ]
+    {
+        "id": "1",
+        "name": "Kokie dabar metai?",
+        "lat": 54.642937995775,
+        "lng": 24.93253210256655,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Jūs dalyvaujate mokslininko Izaoko Goldšteino eksperimente. Laiko mašina sužimba ir nukelia jus į viduramžius, į tuometinę Lietuvos sostinę Trakus.",
+                "Prie bažnyčios sutinkate vežimą su senoliu ir keliais ginkluotais vyrais. Senolis klausia, kas jūs tokie. Atsakote, kad esate paklydėliai iš ateities.",
+                "Senolis persižegnoja: neseniai jis susapnavo pranašingą sapną, ir jūs jame buvote. „Žygiuokite su manimi.“",
+                "",
+                "Užduočiai atlikti turite 5 minutes."
+            ],
+            "images": [
+                "pradzia2.webp"
+            ]
+        },
+        "image": "luckas.webp",
+        "text": [
+            "Paklausiate senolio, kokie dabar metai. Senolis atsako:",
+            "„Pernai man teko su Vytautu keliauti į Lucką, į didįjį suvažiavimą. Ten buvo ir karalius Jogaila, ir pats imperatorius Zigmantas Liuksemburgietis.“",
+            "",
+            "Kokie dabar metai? Atsakymą įrašykite skaičiumi."
+        ],
+        "answer": [
+            "1430"
+        ],
+        "points": 4,
+        "attempts": 5,
+        "time": 5,
+        "hint": {
+            "text": [
+                "Senolis prisimena: „Prieš dvidešimt metų kovojau didžiajame mūšyje su kryžiuočiais tarp Tanenbergo ir Griunvaldo.“"
+            ],
+            "points": 2
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Teisingai, dabar 1430-ieji.",
+                "Lucko suvažiavimas vyko 1429 m. sausį. Jo iniciatorius buvo imperatorius Zigmantas, o dalyvavo Vytautas, Jogaila ir daugelio valstybių pasiuntiniai. Iš pradžių suvažiavimą buvo numatyta surengti Trakuose.",
+                "Suvažiavimo pabaigoje imperatorius pasiūlė vainikuoti Vytautą Lietuvos karaliumi. Lenkijos ponai tam griežtai priešinosi, ir klausimas taip ir liko neišspręstas.",
+                "Paveiksle – Jono Mackevičiaus kūrinys apie Lucko suvažiavimą.",
+                "",
+                "Mūšis tarp Tanenbergo ir Griunvaldo vyko 1410 metais. Šiandien jį vadiname Žalgirio mūšiu: Žalgiris yra lietuviškas Griunvaldo (Grünwald) kaimo pavadinimas."
+            ],
+            "images": [
+                "luckas.webp"
+            ]
+        }
     },
-    "image": "luckas.webp",
-    "text": [
-      "Paklausiate senolio, kokie dabar metai. Senolis atsako:",
-      "„Pernai man teko su Vytautu keliauti į Lucką, į didįjį suvažiavimą. Ten buvo ir karalius Jogaila, ir pats imperatorius Zigmantas Liuksemburgietis.“",
-      "",
-      "Kokie dabar metai? Atsakymą įrašykite skaičiumi."
-    ],
-    "answer": [
-      "1430"
-    ],
-    "points": 4,
-    "attempts": 5,
-    "time": 5,
-    "hint": {
-      "text": [
-        "Senolis prisimena: „Prieš dvidešimt metų kovojau didžiajame mūšyje su kryžiuočiais tarp Tanenbergo ir Griunvaldo.“"
-      ],
-      "points": 2
+    {
+        "id": "2",
+        "name": "Persirengimas",
+        "lat": 54.64307152816677,
+        "lng": 24.93274694976127,
+        "startCarousel": {
+            "text": [
+                "Senolis nužvelgia jus nuo galvos iki kojų ir suraukia antakius.",
+                "– Keistai jūs atrodote. Taip apsirengę tuoj pat patrauksite visų dėmesį!",
+                "Senolis praskleidžia vežimo uždangalą, ištraukia kelis ryšulius su drabužiais ir įteikia juos jums.",
+                "– Štai, persirenkite. Pažiūrėsime, kokie iš jūsų didikai!",
+                "",
+                "Užduočiai atlikti turite 5 minutes."
+            ],
+            "images": [
+                "zvilgsnis.webp"
+            ]
+        },
+        "type": "photoValidation",
+        "iconType": "photo",
+        "photoValidation": {
+            "prompt": "Ar nuotraukoje yra žmogus ar žmonės?",
+            "transformationPrompt": "Transform the input photo into a clearly stylized non-photorealistic semi-cartoon illustration using a warm natural palette (beige, light ochre, warm cream, earthy tones) with subtle muted greens and reduced contrast; simplify shapes, reduce fine detail, use flatter shading, subtle watercolor texture and consistent thin-to-medium dark outlines so the image looks illustrated, not photographic; redraw each person as a character in a bold retro comic-inspired style, preserving their poses and positions, and dress them in early 15th-century Lithuanian and Eastern European medieval clothing: linen tunics, wool cloaks, leather belts, simple caps or hoods, leather boots; avoid realistic lighting and textures and maintain a cohesive semi-cartoon watercolor + vector hybrid look."
+        },
+        "text": [
+            "Nusifotografuokite visa komanda bažnyčios fone, įsivaizduodami, kad esate XV amžiaus Lietuvos Didžiosios Kunigaikštystės didikai.",
+            "",
+            "Ištieskite nugaras, iškelkite galvas ir nutaisykite didikams derančias veido išraiškas!"
+        ],
+        "points": 4,
+        "time": 5
     },
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "Teisingai, dabar 1430-ieji.",
-        "Lucko suvažiavimas vyko 1429 m. sausį. Jo iniciatorius buvo imperatorius Zigmantas, o dalyvavo Vytautas, Jogaila ir daugelio valstybių pasiuntiniai. Iš pradžių suvažiavimą buvo numatyta surengti Trakuose.",
-        "Suvažiavimo pabaigoje imperatorius pasiūlė vainikuoti Vytautą Lietuvos karaliumi. Lenkijos ponai tam griežtai priešinosi, ir klausimas taip ir liko neišspręstas.",
-        "Paveiksle – Jono Mackevičiaus kūrinys apie Lucko suvažiavimą.",
-        "",
-        "Mūšis tarp Tanenbergo ir Griunvaldo vyko 1410 metais. Šiandien jį vadiname Žalgirio mūšiu: Žalgiris yra lietuviškas Griunvaldo (Grünwald) kaimo pavadinimas."
-      ],
-      "images": [
-        "luckas.webp"
-      ]
+    {
+        "id": "3",
+        "name": "Senolio palyda",
+        "lat": 54.64334457411814,
+        "lng": 24.93463889738052,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Bandote susipažinti su senolio palyda. Keturi kariai prisistato: Jonas, Ivanas, Janas ir Timuras.",
+                "Kuris yra kuris, jie nesako. Tik šypsosi: „Pažiūrėkite į mūsų skydus ir atspėsite patys.“",
+                "",
+                "Užduočiai atlikti turite 6 minutes."
+            ],
+            "images": [
+                "palyda.webp"
+            ]
+        },
+        "type": "timepointer",
+        "image": "skydai.webp",
+        "text": [
+            "Kiekvienas senolio palydovas turi savo skydą. Pagal palydovų skydus atspėkite, kas yra kas.",
+            "Surikiuokite palydovų vardus pagal skydų numerius."
+        ],
+        "events": [
+            {
+                "name": "Jonas",
+                "order": 1
+            },
+            {
+                "name": "Janas",
+                "order": 2
+            },
+            {
+                "name": "Ivanas",
+                "order": 3
+            },
+            {
+                "name": "Izaokas",
+                "order": 4
+            }
+        ],
+        "points": 6,
+        "attempts": 5,
+        "minusPointsOnAttempt": 1,
+        "time": 6,
+        "hint": {
+            "text": [
+                "Vardai rodo, iš kokio krašto karys: Jonas – lietuviškas vardas, Janas – lenkiškas, Ivanas – rusėniškas, Izaokas – karaimiškas."
+            ],
+            "points": 2
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "1. Jonas – lietuvis. Jo skyde Gediminaičių stulpai, Vytauto ženklas.",
+                "2. Janas – lenkas. Jo skyde baltasis erelis, Lenkijos herbas.",
+                "3. Ivanas – rusėnas. Jo skyde šventasis Jurgis, ypač gerbiamas stačiatikių kraštuose.",
+                "4. Izaokas – karaimas. Pintas apvalus skydas buvo būdingas stepių raiteliams.",
+                "",
+                "Vytauto kariuomenėje ir dvare tarnavo įvairių tautų žmonės."
+            ],
+            "images": [
+                "skydai.webp"
+            ]
+        }
+    },
+    {
+        "id": "4",
+        "name": "Vežimo skrynia",
+        "lat": 54.6444704718074,
+        "lng": 24.936231672763828,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Paklausiate senolio, ką jis veža.",
+                "Senolis paslaptingai šypteli, praskleidžia vežimo uždangalą ir parodo didžiulę medinę skrynią su devyniais užraktais. Šalia kiekvieno jų išraižyta raidė ir metai.",
+                "Senolis ištiesia jums keturis raktus.",
+                "– Jei pavyks ją atrakinti, sužinosite, ką vežu.",
+                "",
+                "Užduočiai atlikti turite 7 minutes."
+            ],
+            "images": [
+                "skrynia.webp"
+            ]
+        },
+        "image": "skrynia.webp",
+        "text": [
+            "Skrynia atsivers tik tuomet, jei atrakinsite keturis iš devynių užraktų tam tikra tvarka.",
+            "",
+            "Senolis sufleruoja, kad išsirinkti tinkamus užraktus ir nustatyti jų atrakinimo tvarką padės šių istorinių įvykių datos:",
+            "",
+            "Vorsklos mūšis",
+            "Torunės taika",
+            "Lietuvos krikštas",
+            "Krėvos sutartis",
+            "",
+            "Išrikiuokite įvykius nuo seniausio iki naujausio ir suraskite jų metus atitinkančius užraktus.",
+            "",
+            "Įrašykite keturias užraktų raides reikiama tvarka."
+        ],
+        "answer": [
+            "ABEH"
+        ],
+        "points": 8,
+        "attempts": 5,
+        "time": 7,
+        "hint": {
+            "text": [
+                "Senolis paglosto barzdą ir panyra į prisiminimus.",
+                "",
+                "– Dar buvau jaunas vyras, kai 1385 metais Krėvoje buvo sudaryta sutartis su lenkais. Po dvejų metų kartu su kitais lietuviais buvau pakrikštytas.",
+                "",
+                "Praėjus dar dvylikai metų, kartu su Vytautu koviausi su totoriais prie Vorsklos upės. Sunkus tai buvo mūšis... Vos gyvas ištrūkau.",
+                "",
+                "O praėjus metams po mūsų didžiosios pergalės Tanenbergo ir Griunvaldo mūšyje, lydėjau Vytauto pasiuntinius į Torunę sudaryti taikos su kryžiuočiais."
+            ],
+            "points": 3
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Krėvos sutartis – 1385 m.",
+                "Lietuvos krikštas – 1387 m.",
+                "Vorsklos mūšis – 1399 m.",
+                "Torunės taika – 1411 m.",
+                "",
+                "Pasukate paskutinį raktą. Pasigirsta spragtelėjimas ir sunkus skrynios dangtis lėtai pakyla.",
+                "Prieš jūsų akis suspindi Vytauto karūna!",
+                "– Štai ką turime nugabenti į pilį, – tyliai ištaria senolis."
+            ],
+            "images": [
+                "karuna.webp"
+            ]
+        }
+    },
+    {
+        "id": "5",
+        "name": "Žalgirio mūšis",
+        "lat": 54.645333874228996,
+        "lng": 24.93594280699373,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Šalia Pusiasalio pilies senolis prisimena didįjį mūšį tarp Tanenbergo ir Griunvaldo:",
+                "„Ten kovojau ir aš. Kirtausi visai šalia narsiojo Žižkos, o netoliese grūmėsi pats Zaviša Juodasis. Savo akimis mačiau, kaip krito kryžiuočių didysis magistras Ulrichas fon Jungingenas.“",
+                "",
+                "Užduočiai atlikti turite 6 minutes."
+            ],
+            "images": [
+                "zalgiris.webp"
+            ]
+        },
+        "type": "timepointer",
+        "text": "Surikiuokite asmenybes Jano Mateikos paveiksle \"Žalgirio mūšis\".",
+        "events": [
+            {
+                "name": "Zaviša Juodasis",
+                "order": 1,
+                "image": "zavisa.webp"
+            },
+            {
+                "name": "Janas Žižka",
+                "order": 2,
+                "image": "zicka.webp"
+            },
+            {
+                "name": "Ulrichas fon Jungingenas",
+                "order": 3,
+                "image": "ulrichas.webp"
+            },
+            {
+                "name": "Vytautas",
+                "order": 4,
+                "image": "vytautas.webp"
+            }
+        ],
+        "points": 6,
+        "attempts": 3,
+        "time": 6,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "J. Mateika buvo lenkų dailininkas. Pagalvokite, kaip jis pavaizdavo Vytautą ir Jogailą. Apie tai pakalbėsite pabaigoje su mokytoju."
+            ],
+            "images": [
+                "mateika_zalgiris.webp"
+            ]
+        }
+    },
+    {
+        "id": "6",
+        "name": "Vytauto protėviai",
+        "lat": 54.64502182476459,
+        "lng": 24.937113204178534,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Paklausiate senolio, kiek jam metų. Jis pasakoja:",
+                "„Gimiau dar valdant Vytauto seneliui Gediminui, o tarnavau jo dėdei Algirdui ir tėvui Kęstučiui.“"
+            ],
+            "images": [
+                "siena.webp"
+            ]
+        },
+        "type": "timepointer",
+        "image": "geneologija.webp",
+        "text": [
+            "Surikiuokite Lietuvos valdovus valdymo tvarka."
+        ],
+        "events": [
+            {
+                "name": "Vytenis",
+                "order": 1,
+                "text": "apie 1295–1316"
+            },
+            {
+                "name": "Gediminas",
+                "order": 2,
+                "text": "1316–1341"
+            },
+            {
+                "name": "Jaunutis",
+                "order": 3,
+                "text": "1342–1345"
+            },
+            {
+                "name": "Algirdas ir Kęstutis",
+                "order": 4,
+                "text": "nuo 1345"
+            },
+            {
+                "name": "Jogaila",
+                "order": 5,
+                "text": "1377-1401"
+            }
+        ],
+        "points": 7,
+        "attempts": 7,
+        "minusPointsOnAttempt": 1,
+        "time": 4
+    },
+    {
+        "id": "7",
+        "name": "Senolio sapnas",
+        "lat": 54.64665646022343,
+        "lng": 24.939240453334996,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Senolis užsnūsta vežime. Pabudęs jis pasakoja keistą sapną apie ateities Lietuvą.",
+                "Sapne jis matė keturis vaizdus, bet nežino, ką tie vaizdai reiškia."
+            ],
+            "images": [
+                "mateika.webp"
+            ]
+        },
+        "type": "timepointer",
+        "text": [
+            "Padėkite senoliui sudėlioti sapną.",
+            "Senolio sapno vaizdai – tai XIX a. dailininko Jano Mateikos paveikslai. Surikiuokite juos pagal tai, kada vyko juose pavaizduoti įvykiai."
+        ],
+        "events": [
+            {
+                "name": "Prūsų priesaika (1525 m.)",
+                "order": 1,
+                "image": "prusai.webp"
+            },
+            {
+                "name": "Liublino unija (1569 m.)",
+                "order": 2,
+                "image": "liublin.webp"
+            },
+            {
+                "name": "Steponas Batoras prie Pskovo (1582)",
+                "order": 3,
+                "image": "steponas.webp"
+            },
+            {
+                "name": "Gegužės 3-iosios konstitucija (1791)",
+                "order": 4,
+                "image": "konstitucija.webp"
+            }
+        ],
+        "points": 7,
+        "attempts": 7,
+        "minusPointsOnAttempt": 1,
+        "time": 5
+    },
+    {
+        "id": "8",
+        "name": "Šachmatai",
+        "lat": 54.646468090217645,
+        "lng": 24.93591277481526,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Prie Pusiasalio pilies senolis išsitraukia šachmatų lentą ir sudėlioja figuras į nebaigtą partiją.",
+                "",
+                "Ne kartą teko žaisti šį žaidimą su Vytautu. Paskutinio žaidimo nespėjome užbaigti, bet jaučiu kad galėčiau laimėti.",
+                "Užduočiai atlikti turite 6 minutes."
+            ],
+            "images": [
+                "sachmatai.webp"
+            ]
+        },
+        "image": "chess.webp",
+        "text": [
+            "Pergalingas baltųjų ėjimas bokštu. Tik kuriuo ir į kurią vietą reikia eiti?",
+            "Atsakyme įrašykite kur reikia perkelti baltųjų bokštą kad laimėti."
+        ],
+        "answer": [
+            "h4"
+        ],
+        "points": 6,
+        "attempts": 4,
+        "time": 6,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Matas! Senolis patenkintas."
+            ],
+            "images": [
+                "sachmatai_sprendimas.webp"
+            ]
+        }
+    },
+    {
+        "id": "9",
+        "name": "Sunykusios pilys",
+        "lat": 54.64622930249905,
+        "lng": 24.934090936795613,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Vežime senolis vėl prisnūdo ir ėmė kalbėti per miegus:",
+                "„Regiu: prabėgs amžiai, ir sunyks Vytauto ir jo bočių pilys. Sugrius Kauno pilis, kurią taip įnirtingai puolė kryžiuočiai. Apleista stovės Krėvos pilis, kur buvo nužudytas Vytauto tėvas Kęstutis. Žolėmis užžels Medininkai. O nuo Trakų pilies teliks sienų griuvėsiai, kurie boluos prieš miestiečių akis.“"
+            ],
+            "images": [
+                "pilys.webp"
+            ]
+        },
+        "type": "timepointer",
+        "text": [
+            "XIX amžiuje pilių griuvėsius akvarelėse ir piešiniuose užfiksavo dailininkas Napoleonas Orda.",
+            "Atpažinkite pilis meninko akvarelėse."
+        ],
+        "events": [
+            {
+                "name": "Kauno pilis",
+                "order": 1,
+                "image": "kaunas.webp"
+            },
+            {
+                "name": "Krėvos pilis",
+                "order": 2,
+                "image": "kreva.webp"
+            },
+            {
+                "name": "Medininkų pilis",
+                "order": 3,
+                "image": "medininkai.webp"
+            },
+            {
+                "name": "Trakų pilis",
+                "order": 4,
+                "image": "trakai.webp"
+            }
+        ],
+        "points": 5,
+        "attempts": 5,
+        "minusPointsOnAttempt": 1,
+        "time": 4
+    },
+    {
+        "id": " 14",
+        "name": "Trys langai",
+        "lat": 54.64687373836886,
+        "lng": 24.939315420284682,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Karaimų gatvėje stovi mediniai karaimų namai. Senolis sako, kad karaimus į Trakus atvedė pats Vytautas.",
+                "",
+                "Užduočiai atlikti turite 5 minutes."
+            ],
+            "images": [
+                "karaimu_namas.webp"
+            ]
+        },
+        "text": [
+            "Suraskite karaimų namą, kuris į gatvę atgręžtas trimis langais.",
+            "Legenda pasakoja, kad vienas langas skirtas Dievui, kitas – šeimai.",
+            "Kam skirtas trečias langas?"
+        ],
+        "answer": [
+            "Vytautui",
+            "Vytautas",
+            "Vytautui Didžiajam"
+        ],
+        "points": 6,
+        "attempts": 3,
+        "time": 5,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Pagal legendą trečias langas skirtas Vytautui. Pagalvokite: ar tai faktas, ar legenda? Kuo jie skiriasi?"
+            ],
+            "images": [
+                "karaimu_langai.webp"
+            ]
+        }
+    },
+    {
+        "id": "10",
+        "name": "Paslaptinga žinutė",
+        "lat": 54.65047451777183,
+        "lng": 24.933476105169966,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Prie jūsų pribėga berniukas, įspraudžia į rankas lapelį ir dingsta minioje. Lapelyje parašyta: „Jis jus stebi.“",
+                "",
+                "Tą pačią akimirką ima pypsėti jūsų laiko telegrafas: atėjo žinutė Morzės kodu. Gal ji atsakys, kas tas „jis“?",
+                "",
+                "Užduočiai atlikti turite 8 minutes."
+            ],
+            "images": [
+                "zinute.webp"
+            ]
+        },
+        "type": "audio",
+        "audio": "jogaila.wav",
+        "image": "zinute.webp",
+        "text": [
+            "Iššifruokite telegrafo žinutę. Kas jus stebi?",
+            "",
+            "Morzės kodas jums padės:",
+            "A  ·−        G  −−·       M  −−        T  −    ",
+            "B  −···      H  ····         N  −·          U  ··−  ",
+            "C  −·−·     I  ··            O  −−−       V  ···− ",
+            "D  −··       J  ·−−−      P  ·−−·       Z  −−·· ",
+            "E  ·           K  −·−        R  ·−·",
+            "F  ··−·       L  ·−··        S  ··· "
+        ],
+        "answer": [
+            "JOGAILA"
+        ],
+        "points": 10,
+        "attempts": 5,
+        "time": 8,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "JOGAILA. Tai jis jus stebi. Bet kodėl? Ar Jogaila – Vytauto draugas, ar priešas? Tai aptarsite pabaigoje su mokytoju."
+            ],
+            "images": [
+                "jogaila.webp"
+            ]
+        }
+    },
+    {
+        "id": "11",
+        "name": "Karaimų žodžiai",
+        "lat": 54.64946623232961,
+        "lng": 24.934354126453403,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Senolio palydos karaimas kviečia pasivaišinti ir pasakoja apie savo tautos papročius. Jo kalboje skamba nepažįstami žodžiai.",
+                "",
+                "Užduočiai atlikti turite 6 minutes."
+            ],
+            "images": [
+                "kryziazodis_pradzia.webp"
+            ]
+        },
+        "image": "karaimai.png",
+        "text": [
+            "Į kryžiažodį įrašykite karaimiškus žodžius. Atsakyme įrašykite pilkame stulpelyje gautą žodį.",
+            "Visus žodžius rasite Visuotinės lietuvių enciklopedijos straipsnyje [href=\"https://www.vle.lt/straipsnis/lietuvos-karaimai/\"]„Lietuvos karaimai“[/href].",
+            "1. Tiršta mėsiška naminių makaronų sriuba su pupelėmis",
+            "2. Aukso siūlais siuvinėtas aksominis moterų švarkelis",
+            "3. Miltų kukuliai su mėsos įdaru",
+            "4. Pusmėnulio formos pyragėliai su avienos įdaru",
+            "5. Septynių sluoksnių varškės pyragas",
+            "6. Poeto S. Kobeckio eilėraščių rinkinys „Dainos“ (1904)"
+        ],
+        "answer": [
+            "TRAKAI"
+        ],
+        "points": 8,
+        "attempts": 5,
+        "time": 6,
+        "hint": {
+            "text": [
+                "Straipsnyje ieškokite pastraipų apie tradicinius drabužius, valgius ir tautosaką. Pirmas žodis: TUTMAČ."
+            ],
+            "points": 2
+        },
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "TUTMAČ, KYRCHA, KOPTA, KYBYN, KATLAMA, IRLAR.",
+                "Karaimai Lietuvoje gyvena nuo 1397 metų. Vytautas juos apgyvendino Trakuose tarp dviejų pilių. Karaimų kalba šiandien nyksta: ja kalba vos keliasdešimt žmonių, ir tik Lietuvoje."
+            ],
+            "images": [
+                "kryziazodis_atsakymas.webp"
+            ]
+        }
+    },
+    {
+        "id": "12",
+        "name": "Salos pilis",
+        "lat": 54.651966209998385,
+        "lng": 24.932467192411423,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Pagaliau pasiekiate Salos pilį. Prie vartų jūsų laukia dėlionė.",
+                "",
+                "Užduočiai atlikti turite 5 minutes."
+            ],
+            "images": [
+                "salos_pilis.webp"
+            ]
+        },
+        "image": "delione.webp",
+        "text": [
+            "Sudėkite dėlionės dalis ir perskaitykite, kam turite įteikti karūną."
+        ],
+        "answer": [
+            "Žygimantas Kęstutaitis",
+            "Žygimantui Kęstutaičiui",
+            "Zygimantas Kestutaitis"
+        ],
+        "points": 7,
+        "attempts": 5,
+        "time": 5,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Jūs įteikiate karūną Žygimantui Kęstutaičiui, Vytauto broliui.",
+                "Tai žaidimo fikcija: istorijoje Žygimantas tapo didžiuoju kunigaikščiu tik po Vytauto mirties, o karūnos negavo. Apie tai pakalbėsite su mokytoju."
+            ],
+            "images": [
+                "zygimantas.webp"
+            ]
+        }
+    },
+    {
+        "id": "13",
+        "name": "Karūnacija",
+        "lat": 54.65311189000591,
+        "lng": 24.93421041427952,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Karūnacija, kurios istorijoje taip ir nebuvo, gali įvykti dabar.",
+                "Suraskite suoliuką prie pilies ir surežisuokite karūnacijos sceną.",
+                "",
+                "Užduočiai atlikti turite 7 minutes."
+            ],
+            "images": [
+                "karunacija.webp"
+            ]
+        },
+        "type": "photoValidation",
+        "iconType": "photo",
+        "photoValidation": {
+            "prompt": "Ar nuotraukoje matomi keli žmonės, kurių vienas sėdi arba stovi centre, o kiti yra priklaupę ar susibūrę aplink jį?",
+            "transformationPrompt": "Transform the input photo into a clearly stylized non-photorealistic semi-cartoon illustration using a warm natural palette (beige, light ochre, warm cream, gold accents, earthy tones) with reduced contrast; simplify shapes, use flatter shading, subtle watercolor texture and consistent thin-to-medium dark outlines so the image looks illustrated, not photographic; turn the scene into a medieval coronation in early 15th-century Lithuania: the central person wears a golden royal crown and a red ermine-trimmed mantle, the other people wear medieval noble and knight clothing, keep everyone's poses and positions, add a hint of castle walls in the background; avoid realistic lighting and textures and keep a cohesive semi-cartoon watercolor + vector look."
+        },
+        "text": [
+            "Vienam komandos nariui uždėkite karūną (ar ką nors, kas ją primintų), o kiti tegul priklaupia aplink.",
+            "Sugalvokite, kas yra kas: kunigaikštis, didikai, pasiuntiniai. Padarykite nuotrauką."
+        ],
+        "points": 8,
+        "time": 7,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "Vytautas taip ir nespėjo karūnuotis. 1430 metų spalį jis mirė Trakuose, o karūna į Lietuvą taip ir neatkeliavo.",
+                "Kaip būtų pakrypusi Lietuvos istorija, jei jam būtų pavykę? Apie tai pakalbėkite su mokytoju."
+            ],
+            "images": [
+                "pabaiga.webp"
+            ]
+        }
+    },
+    {
+        "id": "15",
+        "name": "Ką rašė Dlugošas?",
+        "lat": 54.645933874228994,
+        "lng": 24.93634280699373,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Netyčia iš kelionmaišio iškrenta knyga iš ateities – lenkų kronikininko Jano Dlugošo kronika. Jūs paklausiate senolio: „Ar tiesa, kad Žalgirio mūšyje lietuviai bėgo iš mūšio lauko?“",
+                "Senolis supyksta: „Bėgo? Aš ten buvau! Ką dar tas kronikininkas apie mus prirašė?“"
+            ],
+            "images": [
+                "kronika.webp"
+            ]
+        },
+        "type": "truefalse",
+        "text": [
+            "Ar tiesa, kad Janas Dlugošas savo kronikoje rašė…"
+        ],
+        "statements": [
+            {
+                "text": "…kad Žalgirio mūšyje lietuviai pabėgo iš mūšio lauko, o pergalę iškovojo lenkai?",
+                "answer": true
+            },
+            {
+                "text": "…kad lietuviai kilę iš vikingų?",
+                "answer": false
+            },
+            {
+                "text": "…kad iš visos Lietuvos kariuomenės pagyrimo už drąsą Žalgirio mūšyje verti tik Vytautas ir trys Smolensko pulkai?",
+                "answer": true
+            },
+            {
+                "text": "…kad Lietuvos ir Lenkijos kariuomenė Žalgirio mūšyje turėjo tik 10 vėliavų (pulkų)?",
+                "answer": false
+            }
+        ],
+        "points": 6,
+        "attempts": 6,
+        "minusPointsOnAttempt": 1,
+        "time": 5,
+        "rewardType": "carousel",
+        "rewardCarousel": {
+            "text": [
+                "1. TAIP. Dlugošas rašė, kad po valandos kovos lietuviai pabėgo iš mūšio lauko, jų nesustabdė net pats Vytautas, o pergalę iškovojo lenkai. Tačiau 1962 metais rastame ir 1963 metais paskelbtame to meto laiške Vokiečių ordino didžiajam magistrui įspėjama, kad priešai gali tyčia leisti vienai ar dviem vėliavoms trauktis ar bėgti, kad suardytų kryžiuočių rikiuotę, „kaip atsitiko Didžiajame mūšyje“. Daugelis istorikų mano, kad lietuviai traukėsi tyčia, o paskui grįžo į mūšį.",
+                "2. NE. Dlugošas vienas pirmųjų rašė, kad lietuviai kilę iš senovės romėnų.",
+                "3. TAIP. Iš visos Lietuvos kariuomenės Dlugošas pagyrė tik Vytautą ir tris Smolensko pulkus.",
+                "4. NE. Pasak Dlugošo, Lietuvos ir Lenkijos kariuomenė turėjo apie 90 vėliavų (pulkų): Lietuvos apie 40, Lenkijos apie 50.",
+                "Dlugošas gimė 1415 metais ir Žalgirio mūšio nematė – kroniką pradėjo rašyti tik 1455 metais. Ji yra vienas svarbiausių Lietuvos istorijos šaltinių, bet joje yra tendencingų, lietuvius menkinančių vertinimų."
+            ],
+            "images": [
+                "dlugosas.webp"
+            ]
+        }
     }
-  },
-  {
-    "id": "2",
-    "name": "Persirengimas",
-    "lat": 54.64307152816677,
-    "lng": 24.93274694976127,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Senolis nužvelgia jus: „Keistai jūs atrodote. Reikėtų persirengti, kad žmonės neišsigąstų.“",
-        "",
-        "Užduočiai atlikti turite 5 minutes."
-      ],
-      "images": [
-        "persirengimas.webp"
-      ]
-    },
-    "type": "photoValidation",
-    "iconType": "photo",
-    "photoValidation": {
-      "prompt": "Ar nuotraukoje yra žmogus ar žmonės?",
-      "transformationPrompt": "Transform the input photo into a clearly stylized non-photorealistic semi-cartoon illustration using a warm natural palette (beige, light ochre, warm cream, earthy tones) with subtle muted greens and reduced contrast; simplify shapes, reduce fine detail, use flatter shading, subtle watercolor texture and consistent thin-to-medium dark outlines so the image looks illustrated, not photographic; redraw each person as a character in a bold retro comic-inspired style, preserving their poses and positions, and dress them in early 15th-century Lithuanian and Eastern European medieval clothing: linen tunics, wool cloaks, leather belts, simple caps or hoods, leather boots; avoid realistic lighting and textures and maintain a cohesive semi-cartoon watercolor + vector hybrid look."
-    },
-    "text": [
-      "Padarykite komandos nuotrauką prie bažnyčios. Laiko mašina pasirūpins, kad atrodytumėte kaip tikri XV amžiaus trakiečiai."
-    ],
-    "points": 4,
-    "time": 5
-  },
-  {
-    "id": "3",
-    "name": "Senolio palyda",
-    "lat": 54.643806914327286,
-    "lng": 24.9361478106685,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Bandote susipažinti su senolio palyda. Keturi kariai prisistato: Jonas, Ivanas, Janas ir Timuras.",
-        "Kuris yra kuris, jie nesako. Tik šypsosi: „Pažiūrėkite į mūsų skydus ir atspėsite patys.“",
-        "",
-        "Užduočiai atlikti turite 6 minutes."
-      ],
-      "images": [
-        "palyda.webp"
-      ]
-    },
-    "type": "timepointer",
-    "text": [
-      "Kiekvienas senolio palydovas turi savo skydą. Pagal palydovų skydus atspėkite, kas yra kas.",
-      "Sudėliokite vardus pagal skydų numerius."
-    ],
-    "image": "skydai.webp",
-    "events": [
-      {
-        "name": "Jonas",
-        "order": 1
-      },
-      {
-        "name": "Janas",
-        "order": 2
-      },
-      {
-        "name": "Ivanas",
-        "order": 3
-      },
-      {
-        "name": "Timuras",
-        "order": 4
-      }
-    ],
-    "points": 6,
-    "attempts": 5,
-    "minusPointsOnAttempt": 1,
-    "time": 6,
-    "hint": {
-      "text": [
-        "Vardai rodo, iš kokio krašto karys: Jonas – lietuviškas vardas, Janas – lenkiškas, Ivanas – rusėniškas, Timuras – totoriškas."
-      ],
-      "points": 2
-    },
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "1. Jonas – lietuvis. Jo skyde Gediminaičių stulpai, Vytauto ženklas.",
-        "2. Janas – lenkas. Jo skyde baltasis erelis, Lenkijos herbas.",
-        "3. Ivanas – rusėnas. Jo skyde šventasis Jurgis, ypač gerbiamas stačiatikių kraštuose.",
-        "4. Timuras – totorius. Pintas apvalus skydas buvo būdingas stepių raiteliams.",
-        "",
-        "Vytauto kariuomenėje ir dvare tarnavo įvairių tautų žmonės."
-      ],
-      "images": [
-        "skydai.webp"
-      ]
-    }
-  },
-  {
-    "id": "4",
-    "name": "Vežimo skrynia",
-    "lat": 54.6444704718074,
-    "lng": 24.936231672763828,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Vežime stovi skrynia su keistu užraktu: devyni mygtukai su metais ir raidėmis. Senolis duoda jums lapelį su keturiais įvykiais.",
-        "",
-        "Užduočiai atlikti turite 7 minutes."
-      ],
-      "images": [
-        "skrynia.webp"
-      ]
-    },
-    "image": "skrynia_lentele.webp",
-    "text": [
-      "Lapelyje surašyti keturi įvykiai:",
-      "Vorsklos mūšis",
-      "Torunės taika",
-      "Lietuvos krikštas",
-      "Krėvos sutartis",
-      "",
-      "Ir užrašas: „Spausk įvykius nuo seniausio iki naujausio.“",
-      "Kokius mygtukus ir kokia tvarka reikia paspausti? Įrašykite raides."
-    ],
-    "answer": [
-      "ABEH"
-    ],
-    "points": 8,
-    "attempts": 5,
-    "time": 7,
-    "hint": {
-      "text": [
-        "Seniausias įvykis – Krėvos sutartis (1385). Pradėkite nuo jo."
-      ],
-      "points": 2
-    },
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "Krėvos sutartis – 1385, Lietuvos krikštas – 1387, Vorsklos mūšis – 1399 (Vytautas pralaimėjo Aukso ordai), Torunės taika – 1411 (Lietuva atgavo Žemaitiją).",
-        "Skrynia atsidarė. Joje – Vytauto karūna! Senolis sako, kad ją reikia nugabenti į pilį."
-      ],
-      "images": [
-        "karuna.webp"
-      ]
-    }
-  },
-  {
-    "id": "5",
-    "name": "Žalgirio mūšis",
-    "lat": 54.645333874228996,
-    "lng": 24.93594280699373,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Šalia Pusiasalio pilies senolis prisimena didįjį mūšį tarp Tanenbergo ir Griunvaldo:",
-        "„Ten kovojau ir aš. Kirtausi visai šalia narsiojo Žižkos, o netoliese grūmėsi pats Zaviša Juodasis. Savo akimis mačiau, kaip krito kryžiuočių didysis magistras Ulrichas fon Jungingenas.“",
-        "",
-        "Užduočiai atlikti turite 6 minutes."
-      ],
-      "images": [
-        "matejka_zalgiris.webp"
-      ]
-    },
-    "type": "timepointer",
-    "text": "Surikiuokite asmenybes Jano Mateikos paveiksle \"Žalgirio mūšis\".",
-    "events": [
-        { "name": "Zaviša Juodasis", "order": 1, "image": "zavisa.webp"},
-        { "name": "Janas Žižka", "order": 2, "image": "zicka.webp"},
-        { "name": "Ulrichas fon Jungingenas", "order": 3, "image": "ulrichas.webp"},
-        { "name": "Vytautas", "order": 4, "image": "vytautas.webp"}
-    ],
-    "points": 6,
-    "attempts": 3,
-    "time": 6,
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "J. Mateika buvo lenkų dailininkas. Pagalvokite, kaip jis pavaizdavo Vytautą ir Jogailą. Apie tai pakalbėsite pabaigoje su mokytoju."
-      ],
-      "images": [
-        "matejka_zalgiris.webp"
-      ]
-    }
-  },
-  {
-    "id": "15",
-    "name": "Ką rašė Dlugošas?",
-    "lat": 54.645933874228994,
-    "lng": 24.93634280699373,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Netyčia iš kelionmaišio iškrenta knyga iš ateities – lenkų kronikininko Jano Dlugošo kronika. Jūs paklausiate senolio: „Ar tiesa, kad Žalgirio mūšyje lietuviai bėgo iš mūšio lauko?“",
-        "Senolis supyksta: „Bėgo? Aš ten buvau! Ką dar tas kronikininkas apie mus prirašė?“"
-      ],
-      "images": [
-        "kronika.webp"
-      ]
-    },
-    "type": "truefalse",
-    "text": [
-      "Ar tiesa, kad Janas Dlugošas savo kronikoje rašė…"
-    ],
-    "statements": [
-      {
-        "text": "…kad Žalgirio mūšyje lietuviai pabėgo iš mūšio lauko, o pergalę iškovojo lenkai?",
-        "answer": true
-      },
-      {
-        "text": "…kad lietuviai kilę iš vikingų?",
-        "answer": false
-      },
-      {
-        "text": "…kad iš visos Lietuvos kariuomenės pagyrimo už drąsą Žalgirio mūšyje verti tik Vytautas ir trys Smolensko pulkai?",
-        "answer": true
-      },
-      {
-        "text": "…kad Lietuvos ir Lenkijos kariuomenė Žalgirio mūšyje turėjo tik 10 vėliavų (pulkų)?",
-        "answer": false
-      }
-    ],
-    "points": 6,
-    "attempts": 6,
-    "minusPointsOnAttempt": 1,
-    "time": 5,
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "1. TAIP. Dlugošas rašė, kad po valandos kovos lietuviai pabėgo iš mūšio lauko, jų nesustabdė net pats Vytautas, o pergalę iškovojo lenkai. Tačiau 1962 metais rastame ir 1963 metais paskelbtame to meto laiške Vokiečių ordino didžiajam magistrui įspėjama, kad priešai gali tyčia leisti vienai ar dviem vėliavoms trauktis ar bėgti, kad suardytų kryžiuočių rikiuotę, „kaip atsitiko Didžiajame mūšyje“. Daugelis istorikų mano, kad lietuviai traukėsi tyčia, o paskui grįžo į mūšį.",
-        "2. NE. Dlugošas vienas pirmųjų rašė, kad lietuviai kilę iš senovės romėnų.",
-        "3. TAIP. Iš visos Lietuvos kariuomenės Dlugošas pagyrė tik Vytautą ir tris Smolensko pulkus.",
-        "4. NE. Pasak Dlugošo, Lietuvos ir Lenkijos kariuomenė turėjo apie 90 vėliavų (pulkų): Lietuvos apie 40, Lenkijos apie 50.",
-        "Dlugošas gimė 1415 metais ir Žalgirio mūšio nematė – kroniką pradėjo rašyti tik 1455 metais. Ji yra vienas svarbiausių Lietuvos istorijos šaltinių, bet joje yra tendencingų, lietuvius menkinančių vertinimų."
-      ],
-      "images": [
-        "dlugosas.webp"
-      ]
-    }
-  },
-  {
-    "id": "6",
-    "name": "Senolio sapnas",
-    "lat": 54.64717452316563,
-    "lng": 24.935604976606818,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Senolis užsnūsta vežime. Pabudęs jis pasakoja keistą sapną apie ateities Lietuvą.",
-        "Sapne jis matė keturis vaizdus, bet nebeprisimena, kuris buvo pirmas."
-      ],
-      "images": [
-        "sapnas.webp"
-      ]
-    },
-    "type": "timepointer",
-    "text": [
-      "Padėkite senoliui sudėlioti sapną.",
-      "Senolio sapno vaizdai – tai XIX a. dailininko Jano Mateikos paveikslai. Surikiuokite juos pagal tai, kada vyko juose pavaizduoti įvykiai."
-    ],
-    "image": "sapnas_vaizdai.webp",
-    "events": [
-      {
-        "name": "Prūsų priesaika",
-        "order": 1,
-        "text": "1525"
-      },
-      {
-        "name": "Liublino unija",
-        "order": 2,
-        "text": "1569"
-      },
-      {
-        "name": "Steponas Batoras prie Pskovo",
-        "order": 3,
-        "text": "1582"
-      },
-      {
-        "name": "Gegužės 3-iosios konstitucija",
-        "order": 4,
-        "text": "1791"
-      }
-    ],
-    "points": 7,
-    "attempts": 7,
-    "minusPointsOnAttempt": 1,
-    "time": 5
-  },
-  {
-    "id": "7",
-    "name": "Vytauto protėviai",
-    "lat": 54.648049354863346,
-    "lng": 24.934091269969944,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Paklausiate senolio, kiek jam metų. Jis pasakoja:",
-        "„Gimiau dar valdant Vytauto seneliui Gediminui, o tarnavau jo dėdei Algirdui ir tėvui Kęstučiui.“"
-      ],
-      "images": [
-        "senolis.webp"
-      ]
-    },
-    "type": "timepointer",
-    "text": [
-      "Surikiuokite Lietuvos valdovus valdymo tvarka."
-    ],
-    "image": "proteviai.webp",
-    "events": [
-      {
-        "name": "Vytenis",
-        "order": 1,
-        "text": "apie 1295–1316"
-      },
-      {
-        "name": "Gediminas",
-        "order": 2,
-        "text": "1316–1341"
-      },
-      {
-        "name": "Jaunutis",
-        "order": 3,
-        "text": "1342–1345"
-      },
-      {
-        "name": "Algirdas ir Kęstutis",
-        "order": 4,
-        "text": "nuo 1345"
-      }
-    ],
-    "points": 7,
-    "attempts": 7,
-    "minusPointsOnAttempt": 1,
-    "time": 4
-  },
-  {
-    "id": "14",
-    "name": "Sunykusios pilys",
-    "lat": 54.6468,
-    "lng": 24.9367,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Vežime senolis vėl prisnūdo ir ėmė kalbėti per miegus:",
-        "„Regiu: prabėgs amžiai, ir sunyks Vytauto ir jo bočių pilys. Sugrius Kauno pilis, kurią taip įnirtingai puolė kryžiuočiai. Apleista stovės Krėvos pilis, kur buvo nužudytas Vytauto tėvas Kęstutis. Žolėmis užžels Medininkai. O nuo Trakų pilies teliks sienų griuvėsiai, kurie boluos prieš miestiečių akis.“"
-      ],
-      "images": [
-        "sapnas.webp"
-      ]
-    },
-    "type": "timepointer",
-    "text": [
-      "XIX amžiuje pilių griuvėsius akvarelėse užfiksavo dailininkas Napoleonas Orda.",
-      "Atpažinkite pilis meninko akvarelėse."
-    ],
-    "events": [
-        { "name": "Kauno pilis", "order": 1, "image": "kaunas.webp"},
-        { "name": "Krėvos pilis", "order": 2, "image": "kreva.webp"},
-        { "name": "Medininkų pilis", "order": 3, "image": "medininkai.webp"},
-        { "name": "Trakų pilis", "order": 4, "image": "trakai.webp"}
-    ],
-    "points": 5,
-    "attempts": 5,
-    "minusPointsOnAttempt": 1,
-    "time": 4
-  },
-  {
-    "id": "8",
-    "name": "Trys langai",
-    "lat": 54.6486608064,
-    "lng": 24.932326051930843,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Karaimų gatvėje stovi mediniai karaimų namai. Senolis sako, kad karaimus į Trakus atvedė pats Vytautas.",
-        "",
-        "Užduočiai atlikti turite 5 minutes."
-      ],
-      "images": [
-        "karaimu_namas.webp"
-      ]
-    },
-    "text": [
-      "Suraskite karaimų namą, kuris į gatvę atgręžtas trimis langais.",
-      "Legenda pasakoja, kad vienas langas skirtas Dievui, kitas – šeimai.",
-      "Kam skirtas trečias langas?"
-    ],
-    "answer": [
-      "Vytautui",
-      "Vytautas",
-      "Vytautui Didžiajam"
-    ],
-    "points": 6,
-    "attempts": 3,
-    "time": 5,
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "Pagal legendą trečias langas skirtas Vytautui. Pagalvokite: ar tai faktas, ar legenda? Kuo jie skiriasi?"
-      ],
-      "images": [
-        "karaimu_langai.webp"
-      ]
-    }
-  },
-  {
-    "id": "9",
-    "name": "Šachmatai",
-    "lat": 54.646743092074495,
-    "lng": 24.939301800508222,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Prie Pusiasalio pilies senolis išsitraukia šachmatų lentą su nebaigta partija.",
-        "",
-        "Užduočiai atlikti turite 6 minutes."
-      ],
-      "images": [
-        "sachmatai.webp"
-      ]
-    },
-    "image": "sachmatai_uzdavinys.webp",
-    "text": [
-      "Baltieji paskelbia matą vienu ėjimu. Koks tai ėjimas?",
-      "Atsakymą įrašykite šachmatų žymėjimu, pvz., Vh5."
-    ],
-    "answer": [
-      "NUSTATYTI"
-    ],
-    "points": 6,
-    "attempts": 4,
-    "time": 6,
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "Matas! Senolis patenkintas."
-      ],
-      "images": [
-        "sachmatai_sprendimas.webp"
-      ]
-    }
-  },
-  {
-    "id": "10",
-    "name": "Paslaptinga žinutė",
-    "lat": 54.65047451777183,
-    "lng": 24.933476105169966,
-    "type": "audio",
-    "audio": "jogaila.wav",
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Prie jūsų pribėga berniukas, įspraudžia į rankas lapelį ir dingsta minioje. Lapelyje parašyta: „Jis jus stebi.“",
-        "",
-        "Tą pačią akimirką ima pypsėti jūsų laiko telegrafas: atėjo žinutė Morzės kodu. Gal ji atsakys, kas tas „jis“?",
-        "",
-        "Užduočiai atlikti turite 8 minutes."
-      ],
-      "images": [
-        "zinute.webp"
-      ]
-    },
-    "image": "zinute.webp",
-    "text": [
-      "Iššifruokite telegrafo žinutę. Kas jus stebi?",
-      "",
-      "Morzės kodas jums padės:",
-      "A  ·−        G  −−·       M  −−        T  −    ",
-      "B  −···      H  ····         N  −·          U  ··−  ",
-      "C  −·−·     I  ··            O  −−−       V  ···− ",
-      "D  −··       J  ·−−−      P  ·−−·       Z  −−·· ",
-      "E  ·           K  −·−        R  ·−·",
-      "F  ··−·       L  ·−··        S  ··· "
-    ],
-    "answer": [
-      "JOGAILA"
-    ],
-    "points": 10,
-    "attempts": 5,
-    "time": 8,
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "JOGAILA. Tai jis jus stebi. Bet kodėl? Ar Jogaila – Vytauto draugas, ar priešas? Tai aptarsite pabaigoje su mokytoju."
-      ],
-      "images": [
-        "jogaila.webp"
-      ]
-    }
-  },
-  {
-    "id": "11",
-    "name": "Karaimų žodžiai",
-    "lat": 54.64946623232961,
-    "lng": 24.934354126453403,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Senolio palydos karaimas kviečia pasivaišinti ir pasakoja apie savo tautos papročius. Jo kalboje skamba nepažįstami žodžiai.",
-        "",
-        "Užduočiai atlikti turite 6 minutes."
-      ],
-      "images": [
-        "kryziazodis_pradzia.webp"
-      ]
-    },
-    "image": "karaimai.png",
-    "text": [
-      "Į kryžiažodį įrašykite karaimiškus žodžius. Atsakyme įrašykite pilkame stulpelyje gautą žodį.",
-   "Visus žodžius rasite Visuotinės lietuvių enciklopedijos straipsnyje [href=\"https://www.vle.lt/straipsnis/lietuvos-karaimai/\"]„Lietuvos karaimai“[/href].",
-      "1. Tiršta mėsiška naminių makaronų sriuba su pupelėmis",
-      "2. Aukso siūlais siuvinėtas aksominis moterų švarkelis",
-      "3. Miltų kukuliai su mėsos įdaru",
-      "4. Pusmėnulio formos pyragėliai su avienos įdaru",
-      "5. Septynių sluoksnių varškės pyragas",
-      "6. Poeto S. Kobeckio eilėraščių rinkinys „Dainos“ (1904)"
-    ],
-    "answer": [
-      "TRAKAI"
-    ],
-    "points": 8,
-    "attempts": 5,
-    "time": 6,
-    "hint": {
-      "text": [
-        "Straipsnyje ieškokite pastraipų apie tradicinius drabužius, valgius ir tautosaką. Pirmas žodis: TUTMAČ."
-      ],
-      "points": 2
-    },
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "TUTMAČ, KYRCHA, KOPTA, KYBYN, KATLAMA, IRLAR.",
-        "Karaimai Lietuvoje gyvena nuo 1397 metų. Vytautas juos apgyvendino Trakuose tarp dviejų pilių. Karaimų kalba šiandien nyksta: ja kalba vos keliasdešimt žmonių, ir tik Lietuvoje."
-      ],
-      "images": [
-        "kryziazodis_atsakymas.webp"
-      ]
-    }
-  },
-  {
-    "id": "12",
-    "name": "Salos pilis",
-    "lat": 54.651966209998385,
-    "lng": 24.932467192411423,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Pagaliau pasiekiate Salos pilį. Prie vartų jūsų laukia dėlionė.",
-        "",
-        "Užduočiai atlikti turite 5 minutes."
-      ],
-      "images": [
-        "salos_pilis.webp"
-      ]
-    },
-    "image": "delione.webp",
-    "text": [
-      "Sudėkite dėlionės dalis ir perskaitykite, kam turite įteikti karūną."
-    ],
-    "answer": [
-      "Žygimantas Kęstutaitis",
-      "Žygimantui Kęstutaičiui",
-      "Zygimantas Kestutaitis"
-    ],
-    "points": 7,
-    "attempts": 5,
-    "time": 5,
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "Jūs įteikiate karūną Žygimantui Kęstutaičiui, Vytauto broliui.",
-        "Tai žaidimo fikcija: istorijoje Žygimantas tapo didžiuoju kunigaikščiu tik po Vytauto mirties, o karūnos negavo. Apie tai pakalbėsite su mokytoju."
-      ],
-      "images": [
-        "zygimantas.webp"
-      ]
-    }
-  },
-  {
-    "id": "13",
-    "name": "Karūnacija",
-    "lat": 54.65311189000591,
-    "lng": 24.93421041427952,
-    "startType": "carousel",
-    "startCarousel": {
-      "text": [
-        "Karūnacija, kurios istorijoje taip ir nebuvo, gali įvykti dabar.",
-        "Suraskite suoliuką prie pilies ir surežisuokite karūnacijos sceną.",
-        "",
-        "Užduočiai atlikti turite 7 minutes."
-      ],
-      "images": [
-        "karunacija.webp"
-      ]
-    },
-    "type": "photoValidation",
-    "iconType": "photo",
-    "photoValidation": {
-      "prompt": "Ar nuotraukoje matomi keli žmonės, kurių vienas sėdi arba stovi centre, o kiti yra priklaupę ar susibūrę aplink jį?",
-      "transformationPrompt": "Transform the input photo into a clearly stylized non-photorealistic semi-cartoon illustration using a warm natural palette (beige, light ochre, warm cream, gold accents, earthy tones) with reduced contrast; simplify shapes, use flatter shading, subtle watercolor texture and consistent thin-to-medium dark outlines so the image looks illustrated, not photographic; turn the scene into a medieval coronation in early 15th-century Lithuania: the central person wears a golden royal crown and a red ermine-trimmed mantle, the other people wear medieval noble and knight clothing, keep everyone's poses and positions, add a hint of castle walls in the background; avoid realistic lighting and textures and keep a cohesive semi-cartoon watercolor + vector look."
-    },
-    "text": [
-      "Vienam komandos nariui uždėkite karūną (ar ką nors, kas ją primintų), o kiti tegul priklaupia aplink.",
-      "Sugalvokite, kas yra kas: kunigaikštis, didikai, pasiuntiniai. Padarykite nuotrauką."
-    ],
-    "points": 8,
-    "time": 7,
-    "rewardType": "carousel",
-    "rewardCarousel": {
-      "text": [
-        "Vytautas taip ir nespėjo karūnuotis. 1430 metų spalį jis mirė Trakuose, o karūna į Lietuvą taip ir neatkeliavo.",
-        "Kaip būtų pakrypusi Lietuvos istorija, jei jam būtų pavykę? Apie tai pakalbėkite su mokytoju."
-      ],
-      "images": [
-        "pabaiga.webp"
-      ]
-    }
-  }
 ]
