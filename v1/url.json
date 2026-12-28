@@ -73,7 +73,7 @@
         "klaipedos_burtininkas": "1.0.26",
         "klaipeda_kuprine": "1.0.61",
         "birzu_burtininkas": "2.0.0",
-        "vytauto_karuna": "1.0.0"
+        "vytauto_karuna": "2.0.0"
     },
     "remoteMissionHashes": {
         "bernardinai_wizard_en": {
@@ -178,7 +178,7 @@
             "extended": "a1726142cc26c27d"
         },
         "vytauto_karuna": {
-            "tasks": "522aac2d390179fe",
+            "tasks": "512d9792a36ae2ad",
             "extended": "4cd63edd0b665f78"
         },
         "worlde": {
@@ -189,5 +189,5 @@
             "extended": "edce1fb53151a596"
         }
     },
-    "missionListHash": "5096cba70dd1db9d"
+    "missionListHash": "fe4f2d028a489b5b"
 }

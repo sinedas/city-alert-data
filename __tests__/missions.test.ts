@@ -21,7 +21,8 @@ const VALID_TASK_TYPES = [
   'audio',
   'chain',
   'bomb',
-  'matchmaker'
+  'matchmaker',
+  'truefalse'
 ];
 
 const REQUIRED_FIELDS = ['id', 'name', 'lat', 'lng'];
@@ -138,6 +139,22 @@ describe('Bundled Missions Validation', () => {
             VALID_TASK_TYPES.includes(taskType),
             `Task [${index}] "${task.id}" has invalid type "${taskType}". Valid types: ${VALID_TASK_TYPES.join(', ')}`
           ).toBe(true);
+        });
+      });
+
+      it('truefalse tasks have 2-8 statements with text and a boolean answer', () => {
+        tasks.filter((task) => task.type === 'truefalse').forEach((task) => {
+          const where = `Task "${task.id}"`;
+          expect(Array.isArray(task.statements), `${where}: statements must be an array`).toBe(true);
+          expect(task.statements.length, `${where}: at least 2 statements`).toBeGreaterThanOrEqual(2);
+          expect(task.statements.length, `${where}: at most 8 statements`).toBeLessThanOrEqual(8);
+          task.statements.forEach((s: { text?: unknown; answer?: unknown; comment?: unknown }, i: number) => {
+            expect(typeof s?.text === 'string' && s.text.trim() !== '', `${where}: statements[${i}].text`).toBe(true);
+            expect(typeof s?.answer, `${where}: statements[${i}].answer must be boolean`).toBe('boolean');
+            if (s?.comment !== undefined) {
+              expect(typeof s.comment === 'string' && s.comment.trim() !== '', `${where}: statements[${i}].comment`).toBe(true);
+            }
+          });
         });
       });
     });

@@ -32,7 +32,11 @@ const VALID_TASK_TYPES = [
   'timeline',
   'team_name',
   'roulette',
-  'audio'
+  'audio',
+  'chain',
+  'bomb',
+  'matchmaker',
+  'truefalse'
 ];
 
 // Required fields for all tasks

@@ -507,7 +507,7 @@
                 "Karaimai Lietuvoje gyvena nuo 1397 metų. Vytautas juos apgyvendino Trakuose tarp dviejų pilių. Karaimų kalba šiandien nyksta: ja kalba vos keliasdešimt žmonių, ir tik Lietuvoje."
             ],
             "images": [
-                "kryziazodis_atsakymas.webp"
+                "karaimai_answer.png"
             ]
         }
     },
@@ -624,7 +624,7 @@
         "iconType": "photo",
         "photoValidation": {
             "prompt": "Ar nuotraukoje yra žmogus ar žmonės?",
-            "transformationPrompt": "Transform the input photo into a clearly stylized non-photorealistic semi-cartoon illustration using a warm natural palette (beige, light ochre, warm cream, earthy tones) with subtle muted greens and reduced contrast; simplify shapes, reduce fine detail, use flatter shading, subtle watercolor texture and consistent thin-to-medium dark outlines. Redraw every person as a brave early 15th-century warrior of the Grand Duchy of Lithuania, preserving their recognizable facial features, age, body proportions, poses and positions. Equip each person with historically inspired medieval steel armor, chainmail, leather belts, armored gloves, medieval boots and open-faced steel helmets that keep their faces clearly visible. Place a medieval straight double-edged sword naturally in each person's right hand and a medieval wooden shield with metal edging in their left hand, adapting the weapons to their actual hand positions and gestures. Decorate some shields with the white Columns of Gediminas on a red background. Preserve Trakai Island Castle, the lake and the surrounding landscape from the original photograph, transforming them into a medieval setting and removing modern objects. Create a heroic, adventurous and dynamic atmosphere suitable for a children's historical adventure game. No blood, injuries, gore or visible enemies. Maintain a cohesive semi-cartoon watercolor and vector hybrid look."
+            "transformationPrompt": "Transform the photo into a non-photorealistic semi-cartoon illustration with warm earthy colors, muted greens, simplified shapes, flat shading, subtle watercolor texture and dark outlines. Redraw every person as an early 15th-century warrior of the Grand Duchy of Lithuania, preserving recognizable faces, age, body proportions, poses and positions. Equip each with steel armor, chainmail, leather belts, armored gloves, medieval boots and open-faced helmets. Place a straight medieval sword in each person's right hand and a wooden shield with metal edging in their left, adapting to their gestures. Decorate some shields with white Columns of Gediminas on red. Preserve Trakai Island Castle, the lake and surrounding landscape, removing modern objects. Create a heroic, adventurous atmosphere suitable for children. No blood, injuries or enemies. Maintain a consistent semi-cartoon watercolor style."
         },
         "text": [
             "Tarp jūsų palydos ir lenkų riterių užverda kova!",
