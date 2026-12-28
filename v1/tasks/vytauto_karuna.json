@@ -574,7 +574,6 @@
         },
         "type": "audio",
         "audio": "jogaila.wav",
-        "image": "zinute.webp",
         "text": [
             "Iššifruokite telegrafo žinutę. Kas jus stebi?",
             "",
@@ -598,7 +597,7 @@
                 "JOGAILA. Tai jis jus stebi. Bet kodėl? Ar Jogaila – Vytauto draugas, ar priešas? Tai aptarsite pabaigoje su mokytoju."
             ],
             "images": [
-                "jogaila.webp"
+                "berzas.webp"
             ]
         }
     },
@@ -617,7 +616,7 @@
                 "Užduočiai atlikti turite 5 minutes."
             ],
             "images": [
-                "kova.webp"
+                "dlugosas.webp"
             ]
         },
         "type": "photoValidation",
@@ -647,7 +646,7 @@
                 "Senolis supyksta: „Bėgo? Aš ten buvau! Ką dar tas kronikininkas apie mus prirašė?“"
             ],
             "images": [
-                "kronika.webp"
+                "dlugosas.webp"
             ]
         },
         "type": "truefalse",
@@ -703,10 +702,10 @@
                 "Užduočiai atlikti turite 5 minutes."
             ],
             "images": [
-                "salos_pilis.webp"
+                "dlugosas.webp"
             ]
         },
-        "image": "delione.webp",
+        "image": "dlugosas.webp",
         "text": [
             "Sudėkite dėlionės dalis ir perskaitykite, kam turite įteikti karūną."
         ],
@@ -725,7 +724,7 @@
                 "Tai žaidimo fikcija: istorijoje Žygimantas tapo didžiuoju kunigaikščiu tik po Vytauto mirties, o karūnos negavo. Apie tai pakalbėsite su mokytoju."
             ],
             "images": [
-                "zygimantas.webp"
+                "dlugosas.webp"
             ]
         }
     },
@@ -743,7 +742,7 @@
                 "Užduočiai atlikti turite 7 minutes."
             ],
             "images": [
-                "karunacija.webp"
+                "dlugosas.webp"
             ]
         },
         "type": "photoValidation",
@@ -765,7 +764,7 @@
                 "Kaip būtų pakrypusi Lietuvos istorija, jei jam būtų pavykę? Apie tai pakalbėkite su mokytoju."
             ],
             "images": [
-                "pabaiga.webp"
+                "dlugosas.webp"
             ]
         }
     }
