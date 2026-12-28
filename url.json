@@ -28,7 +28,8 @@
         "vilnius_fairy_ru",
         "vilnius_fairy_pl",
         "jonavos_burtininkas",
-        "kedainiu_burtininkas"
+        "kedainiu_burtininkas",
+        "vytauto_karuna"
     ],
     "remoteMissionList": true,
     "tileProvider": "osm",
@@ -71,7 +72,8 @@
         "kaunas_fairy_en": "1.0.20",
         "klaipedos_burtininkas": "1.0.26",
         "klaipeda_kuprine": "1.0.61",
-        "birzu_burtininkas": "2.0.0"
+        "birzu_burtininkas": "2.0.0",
+        "vytauto_karuna": "1.0.0"
     },
     "remoteMissionHashes": {
         "bernardinai_wizard_en": {
@@ -175,6 +177,10 @@
             "tasks": "311d03b65a0a0dad",
             "extended": "a1726142cc26c27d"
         },
+        "vytauto_karuna": {
+            "tasks": "522aac2d390179fe",
+            "extended": "4cd63edd0b665f78"
+        },
         "worlde": {
             "tasks": "cfe65afe8e360fbd"
         },
@@ -183,5 +189,5 @@
             "extended": "edce1fb53151a596"
         }
     },
-    "missionListHash": "13d19556057a88c6"
+    "missionListHash": "5096cba70dd1db9d"
 }

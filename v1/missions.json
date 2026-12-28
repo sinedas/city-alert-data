@@ -2399,5 +2399,67 @@
         "mapColor": "red",
         "inDevelop": true,
         "notes": true
+    },
+    {
+        "code": "vytauto_karuna",
+        "title": "Vytauto karūna",
+        "image": "trakai.webp",
+        "location": {
+            "lat": 54.65183773072356,
+            "lng": 24.933352674435888
+        },
+        "initialDiameter": 2800,
+        "finalDiameter": 2795,
+        "duration": 120,
+        "active": true,
+        "level": "Vidutinis",
+        "circleMode": "fixed",
+        "locked": true,
+        "circle": false,
+        "description": "Padėkite nugabenti karūną Vytautui į Trakų salos pilį.",
+        "city": "Trakai",
+        "start": "Cerkvė arba bažnyčia",
+        "finish": "Trakų salos pilis",
+        "startLocation": {
+            "lat": 54.64091151679769,
+            "lng": 24.933009679990125
+        },
+        "routeImageUrl": "",
+        "hints": 20,
+        "beforeTeamName": {
+            "title": "Laiko mašina",
+            "text": [
+                "Jūs dalyvaujate mokslininko Izaoko Goldšteino eksperimente.",
+                "Laiko mašina netrukus nukels jus į viduramžius, į tuometinę Vytauto rezidenciją Trakus.",
+                "",
+                "Jei esate pasiruošę nuotykiui, spauskite \"Toliau\"."
+            ]
+        },
+        "checkLocation": true,
+        "details": "Švč. Dievo Motinos Gimimo cerkvė, Trakų Švč. Mergelės Marijos Apsilankymo bazilika, Nepomuko koplytstulpis, Trakų pusiasalio pilis, Karaimų gatvė, Trakų salos pilis.",
+        "teamName": {
+            "title": "Komandos pavadinimas",
+            "time": 4,
+            "text": [
+                "Laiko mašina įsijungs tik tada, kai sugalvosite komandos pavadinimą.",
+                "Sugalvokite komandos pavadinimą ir įrašykite jį į laukelį.",
+                "",
+                "Užduotis verta 2 taškų, o atlikti ją turite 4 minutes."
+            ],
+            "points": 2
+        },
+        "afterTeamName": {
+            "title": "1430-ieji metai",
+            "text": [
+                "Laiko mašina suveikė. Jūs esate Trakuose, 1430 metais.",
+                "Vytautas laukia karūnos, bet ne visi nori, kad ji atkeliautų.",
+                "Sekite žemėlapį ir atlikite užduotis. Rekomenduojame pradėti prie cerkvės arba bažnyčios ir baigti prie Salos pilies.",
+                "",
+                "Sėkmės!"
+            ],
+            "image": "vezimas.webp"
+        },
+        "inDevelop": true,
+        "notes": true
     }
 ]
