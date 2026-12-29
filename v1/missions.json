@@ -2403,22 +2403,22 @@
     {
         "code": "vytauto_karuna",
         "title": "Vytauto karūna",
-        "image": "trakai.webp",
+        "image": "vytauto_karuna.webp",
         "location": {
-            "lat": 54.65183773072356,
-            "lng": 24.933352674435888
+            "lat": 54.647633586430814,
+            "lng": 24.934917203519177
         },
-        "initialDiameter": 2800,
-        "finalDiameter": 2795,
+        "initialDiameter": 1800,
+        "finalDiameter": 1795,
         "duration": 120,
         "active": true,
         "level": "Vidutinis",
         "circleMode": "fixed",
         "locked": true,
         "circle": false,
-        "description": "Padėkite nugabenti karūną Vytautui į Trakų salos pilį.",
+        "description": "Padėkite nugabenti Vytauto karūną į Trakų salos pilį.",
         "city": "Trakai",
-        "start": "Cerkvė arba bažnyčia",
+        "start": "Vytauto g. 33",
         "finish": "Trakų salos pilis",
         "startLocation": {
             "lat": 54.64091151679769,
@@ -2433,10 +2433,11 @@
                 "Laiko mašina netrukus nukels jus į viduramžius, į tuometinę Vytauto rezidenciją Trakus.",
                 "",
                 "Jei esate pasiruošę nuotykiui, spauskite \"Toliau\"."
-            ]
+            ],
+            "image": "laboratorija.webp"
         },
         "checkLocation": true,
-        "details": "Švč. Dievo Motinos Gimimo cerkvė, Trakų Švč. Mergelės Marijos Apsilankymo bazilika, Nepomuko koplytstulpis, Trakų pusiasalio pilis, Karaimų gatvė, Trakų salos pilis.",
+        "details": "Trakų Švč. Mergelės Marijos Apsilankymo bazilika, Nepomuko koplytstulpis, Trakų pusiasalio pilis, Kenesa, Karaimų gatvė, Trakų salos pilis.",
         "teamName": {
             "title": "Komandos pavadinimas",
             "time": 4,
@@ -2449,13 +2450,13 @@
             "points": 2
         },
         "afterTeamName": {
-            "title": "1430-ieji metai",
+            "title": "Senolis su palyda",
             "text": [
-                "Laiko mašina suveikė. Jūs esate Trakuose, 1430 metais.",
-                "Vytautas laukia karūnos, bet ne visi nori, kad ji atkeliautų.",
-                "Sekite žemėlapį ir atlikite užduotis. Rekomenduojame pradėti prie cerkvės arba bažnyčios ir baigti prie Salos pilies.",
-                "",
-                "Sėkmės!"
+                "Laiko mašina suveikė. Jūs atsidūrėte viduramžių Trakuose.",
+                "Netoli nuo bažnyčios sutinkate senolį, važiuojantį vežimu. Jį lydi keli ginkluoti vyrai.",
+                "Senolis klausia, kas jūs tokie. Atsakote, kad esate keliautojai iš ateities.",
+                "Senolis persižegnoja. Jis pasakoja neseniai susapnavęs pranašingą sapną, kuriame regėjo keliautojus iš tolimų laikų.",
+                "„Junkitės prie manęs!“"
             ],
             "image": "senolio_sutikimas.webp"
         },
