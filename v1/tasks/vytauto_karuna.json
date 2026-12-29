@@ -8,9 +8,7 @@
         "startCarousel": {
             "text": [
                 "Keliaujate kartu su senoliu ir jo palyda.",
-                "Įdomu, į kokį laikmetį patekote?",
-                "",
-                "Užduočiai atlikti turite 5 minutes."
+                "Įdomu, į kokį laikmetį patekote?"
             ],
             "images": [
                 "pradzia2.webp"
@@ -31,7 +29,8 @@
         "time": 5,
         "hint": {
             "text": [
-                "Senolis prisimena: „Prieš dvidešimt metų kovojau didžiajame mūšyje su kryžiuočiais tarp Tanenbergo ir Griunvaldo.“"
+                "Senolis prisimena: „Prieš dvidešimt metų kovojau didžiajame mūšyje su kryžiuočiais tarp Tanenbergo ir Griunvaldo.“",
+                "Taip pat jums gali būti naudinga ši nuoroda: [href=\"https://www.vle.lt/straipsnis/lucko-suvaziavimas/\"] Lucko suvažiavimas[/href]."
             ],
             "points": 2
         },
@@ -42,7 +41,6 @@
                 "Lucko suvažiavimas vyko 1429 m. sausį. Jo iniciatorius buvo imperatorius Zigmantas, o dalyvavo Vytautas, Jogaila ir daugelio valstybių pasiuntiniai. Iš pradžių suvažiavimą buvo numatyta surengti Trakuose.",
                 "Suvažiavimo pabaigoje imperatorius pasiūlė vainikuoti Vytautą Lietuvos karaliumi. Lenkijos ponai tam griežtai priešinosi, ir klausimas taip ir liko neišspręstas.",
                 "Paveiksle – Jono Mackevičiaus kūrinys apie Lucko suvažiavimą.",
-                "",
                 "Mūšis tarp Tanenbergo ir Griunvaldo vyko 1410 metais. Šiandien jį vadiname Žalgirio mūšiu: Žalgiris yra lietuviškas Griunvaldo (Grünwald) kaimo pavadinimas."
             ],
             "images": [
@@ -60,9 +58,7 @@
                 "Senolis nužvelgia jus nuo galvos iki kojų ir suraukia antakius.",
                 "– Keistai jūs atrodote. Taip apsirengę tuoj pat patrauksite visų dėmesį!",
                 "Senolis praskleidžia vežimo uždangalą, ištraukia kelis ryšulius su drabužiais ir įteikia juos jums.",
-                "– Štai, persirenkite. Pažiūrėsime, kokie iš jūsų didikai!",
-                "",
-                "Užduočiai atlikti turite 5 minutes."
+                "– Štai, persirenkite. Pažiūrėsime, kokie iš jūsų didikai!"
             ],
             "images": [
                 "zvilgsnis.webp"
@@ -90,10 +86,8 @@
         "startType": "carousel",
         "startCarousel": {
             "text": [
-                "Bandote susipažinti su senolio palyda. Keturi kariai prisistato: Jonas, Ivanas, Janas ir Timuras.",
-                "Kuris yra kuris, jie nesako. Tik šypsosi: „Pažiūrėkite į mūsų skydus ir atspėsite patys.“",
-                "",
-                "Užduočiai atlikti turite 6 minutes."
+                "Bandote susipažinti su senolio palyda. Keturi kariai prisistato: Jonas, Ivanas, Janas ir Izaokas.",
+                "Kuris yra kuris, jie nesako. Tik šypsosi: „Pažiūrėkite į mūsų skydus ir atspėkite patys.“"
             ],
             "images": [
                 "palyda.webp"
@@ -140,7 +134,6 @@
                 "2. Janas – lenkas. Jo skyde baltasis erelis, Lenkijos herbas.",
                 "3. Ivanas – rusėnas. Jo skyde šventasis Jurgis, ypač gerbiamas stačiatikių kraštuose.",
                 "4. Izaokas – karaimas. Pintas apvalus skydas buvo būdingas stepių raiteliams.",
-                "",
                 "Vytauto kariuomenėje ir dvare tarnavo įvairių tautų žmonės."
             ],
             "images": [
@@ -170,20 +163,15 @@
         "image": "skrynia.webp",
         "text": [
             "Skrynia atsivers tik tuomet, jei atrakinsite keturis iš devynių užraktų tam tikra tvarka.",
-            "",
             "Senolis sufleruoja, kad išsirinkti tinkamus užraktus ir nustatyti jų atrakinimo tvarką padės šių istorinių įvykių datos:",
-            "",
             "Vorsklos mūšis",
             "Torunės taika",
             "Lietuvos krikštas",
             "Krėvos sutartis",
-            "",
-            "Išrikiuokite įvykius nuo seniausio iki naujausio ir suraskite jų metus atitinkančius užraktus.",
-            "",
             "Įrašykite keturias užraktų raides reikiama tvarka."
         ],
         "answer": [
-            "ABEH"
+            "EHBA"
         ],
         "points": 8,
         "attempts": 5,
@@ -191,11 +179,8 @@
         "hint": {
             "text": [
                 "Senolis paglosto barzdą ir panyra į prisiminimus.",
-                "",
                 "– Dar buvau jaunas vyras, kai 1385 metais Krėvoje buvo sudaryta sutartis su lenkais. Po dvejų metų kartu su kitais lietuviais buvau pakrikštytas.",
-                "",
                 "Praėjus dar dvylikai metų, kartu su Vytautu koviausi su totoriais prie Vorsklos upės. Sunkus tai buvo mūšis... Vos gyvas ištrūkau.",
-                "",
                 "O praėjus metams po mūsų didžiosios pergalės Tanenbergo ir Griunvaldo mūšyje, lydėjau Vytauto pasiuntinius į Torunę sudaryti taikos su kryžiuočiais."
             ],
             "points": 3
@@ -207,7 +192,6 @@
                 "Lietuvos krikštas – 1387 m.",
                 "Vorsklos mūšis – 1399 m.",
                 "Torunės taika – 1411 m.",
-                "",
                 "Pasukate paskutinį raktą. Pasigirsta spragtelėjimas ir sunkus skrynios dangtis lėtai pakyla.",
                 "Prieš jūsų akis suspindi Vytauto karūna!",
                 "– Štai ką turime nugabenti į pilį, – tyliai ištaria senolis."
@@ -226,9 +210,7 @@
         "startCarousel": {
             "text": [
                 "Šalia Pusiasalio pilies senolis prisimena didįjį mūšį tarp Tanenbergo ir Griunvaldo:",
-                "„Ten kovojau ir aš. Kirtausi visai šalia narsiojo Žižkos, o netoliese grūmėsi pats Zaviša Juodasis. Savo akimis mačiau, kaip krito kryžiuočių didysis magistras Ulrichas fon Jungingenas.“",
-                "",
-                "Užduočiai atlikti turite 6 minutes."
+                "„Ten kovojau ir aš. Kirtausi visai šalia narsiojo Žižkos, o netoliese grūmėsi pats Zaviša Juodasis. Savo akimis mačiau, kaip krito kryžiuočių didysis magistras Ulrichas fon Jungingenas.“"
             ],
             "images": [
                 "zalgiris.webp"
@@ -340,7 +322,7 @@
         },
         "type": "timepointer",
         "text": [
-            "Padėkite senoliui sudėlioti sapną.",
+            "Padėkite senoliui išsiaiškinti, ką jis regėjo sapne.",
             "Senolio sapno vaizdai – tai XIX a. dailininko Jano Mateikos paveikslai. Surikiuokite juos pagal tai, kada vyko juose pavaizduoti įvykiai."
         ],
         "events": [
@@ -379,9 +361,7 @@
         "startCarousel": {
             "text": [
                 "Prie Pusiasalio pilies senolis išsitraukia šachmatų lentą ir sudėlioja figuras į nebaigtą partiją.",
-                "",
-                "Ne kartą teko žaisti šį žaidimą su Vytautu. Paskutinio žaidimo nespėjome užbaigti, bet jaučiu kad galėčiau laimėti.",
-                "Užduočiai atlikti turite 6 minutes."
+                "Ne kartą teko žaisti šį žaidimą su Vytautu. Paskutinio žaidimo nespėjome užbaigti, bet jaučiu kad galėčiau laimėti."
             ],
             "images": [
                 "sachmatai.webp"
@@ -468,9 +448,8 @@
         "startType": "carousel",
         "startCarousel": {
             "text": [
-                "Senolio palydos karaimas pasakoja apie savo tautos papročius. Jo kalboje skamba nepažįstami žodžiai. Paskui jis paduoda jums pergamentą.",
-                "",
-                "Užduočiai atlikti turite 6 minutes."
+                "Senolio palydos karaimas pasakoja apie savo tautos papročius. Jo kalboje skamba nepažįstami žodžiai.",
+                "Paskui jis paduoda jums pergamentą su kryžiažodžiu."
             ],
             "images": [
                 "pergamentas.webp"
@@ -478,15 +457,14 @@
         },
         "image": "karaimai.png",
         "text": [
-            "Izaokas paduoda jums pergamentą su kryžiažodžiu.",
             "Į kryžiažodį įrašykite karaimiškus žodžius. Atsakyme įrašykite pilkame stulpelyje gautą žodį.",
-            "Visus žodžius rasite Visuotinės lietuvių enciklopedijos straipsnyje [href=\"https://www.vle.lt/straipsnis/lietuvos-karaimai/\"]„Lietuvos karaimai“[/href].",
             "1. Tiršta mėsiška naminių makaronų sriuba su pupelėmis",
             "2. Aukso siūlais siuvinėtas aksominis moterų švarkelis",
             "3. Miltų kukuliai su mėsos įdaru",
             "4. Pusmėnulio formos pyragėliai su avienos įdaru",
             "5. Septynių sluoksnių varškės pyragas",
-            "6. Poeto S. Kobeckio eilėraščių rinkinys „Dainos“ (1904)"
+            "6. Poeto S. Kobeckio eilėraščių rinkinys „Dainos“ (1904)",
+            "Visus žodžius rasite Visuotinės lietuvių enciklopedijos straipsnyje [href=\"https://www.vle.lt/straipsnis/lietuvos-karaimai/\"]„Lietuvos karaimai“[/href]."
         ],
         "answer": [
             "TRAKAI"
@@ -562,10 +540,7 @@
         "startCarousel": {
             "text": [
                 "Prie jūsų pribėga berniukas, įspraudžia į rankas medžio tošę su užrašu ir dingsta minioje. Tošėje parašyta: „Jis jus stebi.“",
-                "",
-                "Tą pačią akimirką ima pypsėti jūsų laiko telegrafas: atėjo žinutė Morzės kodu. Gal ji atsakys, kas tas „jis“?",
-                "",
-                "Užduočiai atlikti turite 8 minutes."
+                "Tą pačią akimirką ima pypsėti jūsų laiko telegrafas: atėjo žinutė Morzės kodu. Gal ji atsakys, kas tas „jis“?"
             ],
             "images": [
                 "berzas.webp"
@@ -574,7 +549,7 @@
         "type": "audio",
         "audio": "jogaila.wav",
         "text": [
-            "Iššifruokite telegrafo žinutę. Kas jus stebi?",
+            "Iššifruokite laiko telegrafo žinutę. Kas jus stebi?",
             "",
             "Morzės kodas jums padės:",
             "A  ·−        G  −−·       M  −−        T  −    ",
@@ -593,12 +568,14 @@
         "rewardType": "carousel",
         "rewardCarousel": {
             "text": [
-                "JOGAILA. Tai jis jus stebi. Bet kodėl? Ar Jogaila – Vytauto draugas, ar priešas? Tai aptarsite pabaigoje su mokytoju."
+                "JOGAILA. Tai jis jus stebi. Bet kodėl? Ar Jogaila – Vytauto draugas, ar priešas? Tai aptarsite pabaigoje su mokytoju.",
+                "Nuotraukoje Jogailos sarkofagas Vavelyje."
             ],
             "images": [
-                "berzas.webp"
+                "jogaila.webp"
             ]
-        }
+        },
+        "img": "telegrafas.webp"
     },
     {
         "id": "13",
