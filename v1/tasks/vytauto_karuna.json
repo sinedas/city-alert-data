@@ -548,6 +548,7 @@
         },
         "type": "audio",
         "audio": "jogaila.wav",
+        "image": "telegrafas.webp",
         "text": [
             "Iššifruokite laiko telegrafo žinutę. Kas jus stebi?",
             "",
@@ -568,14 +569,13 @@
         "rewardType": "carousel",
         "rewardCarousel": {
             "text": [
-                "JOGAILA. Tai jis jus stebi. Bet kodėl? Ar Jogaila – Vytauto draugas, ar priešas? Tai aptarsite pabaigoje su mokytoju.",
+                "Jogaila. Tai jis jus stebi. Bet kodėl? Ar Jogaila – Vytauto draugas, ar priešas?",
                 "Nuotraukoje Jogailos sarkofagas Vavelyje."
             ],
             "images": [
                 "jogaila.webp"
             ]
-        },
-        "img": "telegrafas.webp"
+        }
     },
     {
         "id": "13",
@@ -584,15 +584,16 @@
         "lng": 24.931172665334575,
         "startCarousel": {
             "text": [
+                "Tolumoje jau matyti Trakų salos pilies bokštai. Atrodo, kelionės tikslas visai čia pat.",
+                "Tačiau staiga jums kelią pastoja būrys ginkluotų raitelių.",
+                "– Lenkų didžiūnai... – tyliai sumurma senolis.",
                 "– Kas jūs tokie? Kas tas senolis? Ką jis veža savo vežime? – ima klausinėti didžiūnai.",
                 "– Na, parodykite, ką ten slepiate! – sušunka vienas jų ir griebia už vežimo uždangalo.",
                 "Jums užstojus kelią, didžiūnai išsitraukia kalavijus.",
-                "– Prie ginklų! – sušunka senolis.",
-                "",
-                "Užduočiai atlikti turite 5 minutes."
+                "– Prie ginklų! – sušunka senolis."
             ],
             "images": [
-                "dlugosas.webp"
+                "lenkai.webp"
             ]
         },
         "type": "photoValidation",
@@ -603,8 +604,7 @@
         },
         "text": [
             "Tarp jūsų palydos ir lenkų riterių užverda kova!",
-            "Privalote apginti senolį ir jo paslaptingąjį krovinį.",
-            "",
+            "Jūs apginate senolį ir jo paslaptingąjį krovinį.",
             "Nusifotografuokite visa komanda Trakų salos pilies fone, vaizduodami karius, rankose laikančius kalavijus ir skydus."
         ],
         "points": 4,
@@ -618,7 +618,7 @@
         "startType": "carousel",
         "startCarousel": {
             "text": [
-                "Karaimų saloje iš kelionmaišio išsitraukiate knygą iš ateities – lenkų kronikininko Jano Dlugošo kronika. Jūs paklausiate senolio: „Ar tiesa, ką parašė Janas Dlugošas, kad Tanenbergo mūšyje lietuviai bėgo iš mūšio lauko?“",
+                "Karaimų saloje iš kelionmaišio išsitraukiate knygą iš ateities – lenkų kronikininko Jano Dlugošo kroniką. Jūs paklausiate senolio: „Ar tiesa, ką parašė Janas Dlugošas, kad Tanenbergo mūšyje lietuviai bėgo iš mūšio lauko?“",
                 "Senolis supyksta: „Bėgo? Aš ten buvau! Ką dar tas kronikininkas apie mus prirašė?“"
             ],
             "images": [
