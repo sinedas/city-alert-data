@@ -590,11 +590,10 @@
                 "– Lenkų didžiūnai... – tyliai sumurma senolis.",
                 "– Kas jūs tokie? Kas tas senolis? Ką jis veža savo vežime? – ima klausinėti didžiūnai.",
                 "– Na, parodykite, ką ten slepiate! – sušunka vienas jų ir griebia už vežimo uždangalo.",
-                "Jums užstojus kelią, didžiūnai išsitraukia kalavijus.",
-                "– Prie ginklų! – sušunka senolis."
+                "Jums užstojus kelią, didžiūnai išsitraukia kalavijus."
             ],
             "images": [
-                "lenkai.webp"
+                "lenkai3.webp"
             ]
         },
         "type": "photoValidation",
@@ -604,8 +603,10 @@
             "transformationPrompt": "Transform the photo into a non-photorealistic semi-cartoon illustration with warm earthy colors, muted greens, simplified shapes, flat shading, subtle watercolor texture and dark outlines. Redraw every person as an early 15th-century warrior of the Grand Duchy of Lithuania, preserving recognizable faces, age, body proportions, poses and positions. Equip each with steel armor, chainmail, leather belts, armored gloves, medieval boots and open-faced helmets. Place a straight medieval sword in each person's right hand and a wooden shield with metal edging in their left, adapting to their gestures. Decorate some shields with white Columns of Gediminas on red. Preserve Trakai Island Castle, the lake and surrounding landscape, removing modern objects. Create a heroic, adventurous atmosphere suitable for children. No blood, injuries or enemies. Maintain a consistent semi-cartoon watercolor style."
         },
         "text": [
-            "Tarp jūsų palydos ir lenkų riterių užverda kova!",
-            "Jūs apginate senolį ir jo paslaptingąjį krovinį.",
+            "Jūsų palydos kariai išsitraukia kalavijus ir užstoja vežimą.",
+            "Pamatę, kad esate pasirengę gintis, lenkų didžiūnai atsitraukia.",
+            "Senolis ir jo paslaptingasis krovinys saugūs!",
+            "",
             "Nusifotografuokite visa komanda Trakų salos pilies fone, vaizduodami karius, rankose laikančius kalavijus ir skydus."
         ],
         "points": 4,
@@ -623,7 +624,7 @@
                 "Senolis supyksta: „Bėgo? Aš ten buvau! Ką dar tas kronikininkas apie mus prirašė?“"
             ],
             "images": [
-                "dlugosas.webp"
+                "dlugosas2.webp"
             ]
         },
         "type": "truefalse",
@@ -662,7 +663,7 @@
                 "Dlugošas gimė 1415 metais ir Žalgirio mūšio nematė – kroniką pradėjo rašyti tik 1455 metais. Ji yra vienas svarbiausių Lietuvos istorijos šaltinių, bet joje yra tendencingų, lietuvius menkinančių vertinimų."
             ],
             "images": [
-                "dlugosas.webp"
+                "dlugosas2.webp"
             ]
         }
     },
@@ -720,7 +721,7 @@
                 "Užduočiai atlikti turite 7 minutes."
             ],
             "images": [
-                "dlugosas.webp"
+                "dlugosas2.webp"
             ]
         },
         "type": "photoValidation",
@@ -742,7 +743,7 @@
                 "Kaip būtų pakrypusi Lietuvos istorija, jei jam būtų pavykę? Apie tai pakalbėkite su mokytoju."
             ],
             "images": [
-                "dlugosas.webp"
+                "dlugosas2.webp"
             ]
         }
     },
@@ -797,6 +798,9 @@
                 "3. NE. Vytautui skirta karūna Lietuvos nepasiekė. Pasak legendos, ją pagrobė lenkai, tačiau patikimų istorinių įrodymų, patvirtinančių šią versiją, nėra.",
                 "4. TAIP. Jogaila iš pradžių pritarė Vytauto karūnavimui, tačiau vėliau, spaudžiamas Lenkijos didikų, pakeitė savo poziciją. 1430 m. spalį pusbroliai susitaikė, o spalio 16 d. Jogaila laiške Vokiečių ordino didžiajam magistrui patvirtino pritariantis Vytauto karūnavimui ir laukiantis savo tarybos pritarimo.",
                 "Deja, vos po vienuolikos dienų, 1430 m. spalio 27 d., Vytautas Didysis mirė Trakuose. Lietuvos karaliumi jis taip ir netapo."
+            ],
+            "images": [
+                "faktai.webp"
             ]
         }
     }
