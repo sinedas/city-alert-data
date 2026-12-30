@@ -32,7 +32,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -80,7 +81,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -128,7 +130,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -176,7 +179,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -224,7 +228,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -272,7 +277,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -320,7 +326,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -368,7 +375,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -416,7 +424,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -464,7 +473,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -512,7 +522,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -560,7 +571,8 @@
                 "galva.webp",
                 "kepykla.webp",
                 "gaisrine.webp",
-                "stiklines.webp"
+                "stiklines.webp",
+                "aukstai.webp"
             ],
             "displayCount": 10
         },
@@ -573,6 +585,55 @@
         "reward": {
             "text": "",
             "image": "deglai.webp"
+        }
+    },
+    {
+        "id": "113",
+        "name": "Fotoalbumas",
+        "lat": 54.643447136853645,
+        "lng": 24.93352462479348,
+        "startType": "carousel",
+        "startCarousel": {
+            "text": [
+                "Vežime senolis užsnūdo.",
+                "Per miegus jis ėmė pasakoti apie keistus regėjimus – Trakus, kokie jie bus po daugelio šimtmečių..."
+            ],
+            "images": [
+                "sapnai.webp"
+            ]
+        },
+        "type": "matchmaker",
+        "iconType": "book",
+        "text": "Prieš jus – vaizdai iš senolio sapno. Atidžiai apsidairykite ir pasirinkite nuotrauką, padarytą šioje vietoje.",
+        "matchmaker": {
+            "images": [
+                "paulius.webp",
+                "namukas.webp",
+                "vytautoveidas.webp",
+                "akis.webp",
+                "knyga.webp",
+                "klebonija.webp",
+                "mama.webp",
+                "deglai.webp",
+                "kibinlar.webp",
+                "galve.webp",
+                "galva.webp",
+                "kepykla.webp",
+                "gaisrine.webp",
+                "stiklines.webp",
+                "aukstai.webp"
+            ],
+            "displayCount": 10
+        },
+        "answer": [
+            "aukstai.webp"
+        ],
+        "points": 2,
+        "attempts": 1,
+        "time": 5,
+        "reward": {
+            "text": "",
+            "image": "aukstai.webp"
         }
     }
 ]
