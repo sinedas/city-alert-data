@@ -53,6 +53,7 @@
         "name": "Persirengimas",
         "lat": 54.64307152816677,
         "lng": 24.93274694976127,
+        "startType": "carousel",
         "startCarousel": {
             "text": [
                 "Senolis nužvelgia jus nuo galvos iki kojų ir suraukia antakius.",
@@ -579,6 +580,7 @@
         "name": "Lenkų didžiūnai",
         "lat": 54.64961400550682,
         "lng": 24.931172665334575,
+        "startType": "carousel",
         "startCarousel": {
             "text": [
                 "Tolumoje jau matyti Trakų salos pilies bokštai. Atrodo, kelionės tikslas visai čia pat.",
