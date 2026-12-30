@@ -152,9 +152,7 @@
                 "Paklausiate senolio, ką jis veža.",
                 "Senolis paslaptingai šypteli, praskleidžia vežimo uždangalą ir parodo didžiulę medinę skrynią su devyniais užraktais. Šalia kiekvieno jų išraižyta raidė ir metai.",
                 "Senolis ištiesia jums keturis raktus.",
-                "– Jei pavyks ją atrakinti, sužinosite, ką vežu.",
-                "",
-                "Užduočiai atlikti turite 7 minutes."
+                "– Jei pavyks ją atrakinti, sužinosite, ką vežu."
             ],
             "images": [
                 "skrynia.webp"
@@ -164,10 +162,10 @@
         "text": [
             "Skrynia atsivers tik tuomet, jei atrakinsite keturis iš devynių užraktų tam tikra tvarka.",
             "Senolis sufleruoja, kad išsirinkti tinkamus užraktus ir nustatyti jų atrakinimo tvarką padės šių istorinių įvykių datos:",
-            "Vorsklos mūšis",
-            "Torunės taika",
-            "Lietuvos krikštas",
-            "Krėvos sutartis",
+            "1. Vorsklos mūšis",
+            "2. Torunės taika",
+            "3. Lietuvos krikštas",
+            "4. Krėvos sutartis",
             "Įrašykite keturias užraktų raides reikiama tvarka."
         ],
         "answer": [
@@ -500,9 +498,7 @@
                 "Pažaiskime wordle. Spėkite žodį. Atspėta raidė savo vietoje bus žalia. Atspėta, bet ne savo vietoje – gelsva. Neatspėta – pilka.",
                 "Pvz.: žodis LATVIJA, o jūs parašėte LIETUVA:",
                 "[img source=\"lietuva.jpg\" width=\"300\" height=\"50\"/]",
-                "Turite 7 bandymų (7 taškų). Kiekvienas bandymas – minus 1 taškas.",
-                "",
-                "Užduočiai atlikti turite 5 minutes."
+                "Turite 7 bandymų (7 taškų). Kiekvienas bandymas – minus 1 taškas."
             ],
             "images": [
                 "3langai.webp"
@@ -675,9 +671,7 @@
         "startType": "carousel",
         "startCarousel": {
             "text": [
-                "Pagaliau pasiekiate Salos pilį. Prie vartų jūsų laukia dėlionė.",
-                "",
-                "Užduočiai atlikti turite 5 minutes."
+                "Pagaliau pasiekiate Salos pilį. Prie vartų jūsų laukia dėlionė."
             ],
             "images": [
                 "kryziazodis.webp"
@@ -716,9 +710,7 @@
         "startCarousel": {
             "text": [
                 "Karūnacija, kurios istorijoje taip ir nebuvo, gali įvykti dabar.",
-                "Suraskite suoliuką prie pilies ir surežisuokite karūnacijos sceną.",
-                "",
-                "Užduočiai atlikti turite 7 minutes."
+                "Suraskite suoliuką prie pilies ir surežisuokite karūnacijos sceną."
             ],
             "images": [
                 "dlugosas2.webp"
@@ -756,9 +748,7 @@
         "startCarousel": {
             "text": [
                 "Karūną pristatėte. Tačiau ar tikrai taip viskas vyko prieš beveik šešis šimtus metų?",
-                "Metas išsiaiškinti, kur baigiasi mūsų istorija ir prasideda tikrieji istoriniai įvykiai.",
-                "",
-                "Užduočiai atlikti turite 5 minutes."
+                "Metas išsiaiškinti, kur baigiasi mūsų istorija ir prasideda tikrieji istoriniai įvykiai."
             ],
             "images": [
                 "faktai.webp"
