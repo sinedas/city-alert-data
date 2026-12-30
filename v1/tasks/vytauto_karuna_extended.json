@@ -21,7 +21,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -69,7 +69,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -117,7 +117,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -165,7 +165,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -213,7 +213,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -261,7 +261,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -309,7 +309,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -357,7 +357,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -373,14 +373,14 @@
             "displayCount": 10
         },
         "answer": [
-            "vytautas.webp"
+            "vytautoveidas.webp"
         ],
         "points": 2,
         "attempts": 1,
         "time": 5,
         "reward": {
             "text": "",
-            "image": "vytautas.webp"
+            "image": "vytautoveidas.webp"
         }
     },
     {
@@ -405,7 +405,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -453,7 +453,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -501,7 +501,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",
@@ -549,7 +549,7 @@
             "images": [
                 "paulius.webp",
                 "namukas.webp",
-                "vytautas.webp",
+                "vytautoveidas.webp",
                 "akis.webp",
                 "knyga.webp",
                 "klebonija.webp",

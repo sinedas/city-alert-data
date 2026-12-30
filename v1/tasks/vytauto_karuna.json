@@ -237,7 +237,7 @@
             {
                 "name": "Vytautas",
                 "order": 4,
-                "image": "vytautas.webp"
+                "image": "vytautozalgiris.webp"
             }
         ],
         "points": 6,
@@ -548,6 +548,7 @@
         },
         "type": "audio",
         "audio": "jogaila.wav",
+        "morse": "JOGAILA",
         "image": "telegrafas.webp",
         "text": [
             "Iššifruokite laiko telegrafo žinutę. Kas jus stebi?",
