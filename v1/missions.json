@@ -1933,7 +1933,7 @@
         "active": true,
         "level": "Lengvas",
         "circleMode": "fixed",
-        "locked": false,
+        "locked": true,
         "circle": false,
         "description": "Biržų burtininko lagaminas ir burtų lazdelė.",
         "longDescription": [
@@ -1942,8 +1942,8 @@
             "Maršrutas.",
             "- Evangelikų reformatų bažnyčia",
             "- Širvėnos ežeras",
-            "- J. Janonio aikštė",
             "- Biržų pilis",
+            "- J. Janonio aikštė",
             "- Meko skveras"
         ],
         "city": "Biržai",
