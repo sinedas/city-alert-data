@@ -1192,13 +1192,14 @@
             "image": "atidaryta.webp"
         },
         "endPage": {
-            "title": "Žaidimo pabaiga",
+            "title": "Sugrįžimas",
             "text": [
-                "Jūsų magiškas nuotykis pasibaigė.",
-                "Tačiau šalia paskutinės užduoties vietos, jūs radote paslaptingą lagaminą.",
-                "O jei norite sužinoti, kas jame slypi, žaiskite misiją \"Bernardinų burtininkas\""
+                "Jūsų kelionė į viduramžius baigėsi.",
+                "Atsisveikinate su senoliu ir jo palyda.",
+                "Ryškus šviesos blyksnis. Jūs vėl mokslininko Izaoko Goldšteino laboratorijoje.",
+                "Tačiau ant stalo pastebite kažką pažįstamo – senolio šachmatų bokštą..."
             ],
-            "image": "lagaminas.webp"
+            "image": "grizimas.webp"
         },
         "mapColor": "violet"
     },
@@ -2417,6 +2418,18 @@
         "locked": true,
         "circle": false,
         "description": "Padėkite nugabenti Vytauto karūną į Trakų salos pilį.",
+        "longDescription": [
+            "Dalyvaudami mokslininko Izaoko Goldšteino eksperimente, laiko mašina nusikeliate į viduramžių Trakus. Čia sutinkate paslaptingą senolį ir jo ginkluotą palydą. Senolio vežime – skrynia su devyniais užraktais. Kas joje slypi?",
+            "Atskleiskite skrynios paslaptį ir padėkite senoliui saugiai nugabenti brangų krovinį į Trakų salos pilį. Spręsdami galvosūkius ir įveikdami išbandymus, pažinsite Vytauto laikų Lietuvą, jos žmones ir svarbiausius istorinius įvykius.",
+            "Maršrutas.",
+            "- Trakų Švč. Mergelės Marijos Apsilankymo bazilika",
+            "- Šv. Jono Nepomuko koplytstulpis",
+            "- Trakų pusiasalio pilis",
+            "- Karaimų gatvė",
+            "- Trakų kenesa",
+            "- Karaimų sala",
+            "- Trakų salos pilis"
+        ],
         "city": "Trakai",
         "start": "Vytauto g. 33",
         "finish": "Trakų salos pilis",
@@ -2456,7 +2469,7 @@
                 "Netoli nuo bažnyčios sutinkate senolį, važiuojantį vežimu. Jį lydi keli ginkluoti vyrai.",
                 "Senolis klausia, kas jūs tokie. Atsakote, kad esate keliautojai iš ateities.",
                 "Senolis persižegnoja. Jis pasakoja neseniai susapnavęs pranašingą sapną, kuriame regėjo keliautojus iš tolimų laikų.",
-                "„Junkitės prie manęs!“"
+                "– Keliaukime drauge!"
             ],
             "image": "senolio_sutikimas.webp"
         },
