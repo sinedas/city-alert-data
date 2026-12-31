@@ -530,6 +530,7 @@
         ],
         "points": 10,
         "attempts": 10,
+        "minusPointsOnAttempt": 1,
         "time": 5,
         "rewardType": "carousel",
         "rewardCarousel": {
@@ -665,8 +666,8 @@
                 "answer": false
             }
         ],
-        "points": 6,
-        "attempts": 6,
+        "points": 7,
+        "attempts": 7,
         "minusPointsOnAttempt": 1,
         "time": 5,
         "rewardType": "carousel",
