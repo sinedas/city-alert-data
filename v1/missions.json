@@ -1192,14 +1192,13 @@
             "image": "atidaryta.webp"
         },
         "endPage": {
-            "title": "Sugrįžimas",
+            "title": "Žaidimo pabaiga",
             "text": [
-                "Jūsų kelionė į viduramžius baigėsi.",
-                "Atsisveikinate su senoliu ir jo palyda.",
-                "Ryškus šviesos blyksnis. Jūs vėl mokslininko Izaoko Goldšteino laboratorijoje.",
-                "Tačiau ant stalo pastebite kažką pažįstamo – senolio šachmatų bokštą..."
+                "Jūsų magiškas nuotykis pasibaigė.",
+                "Tačiau šalia paskutinės užduoties vietos, jūs radote paslaptingą lagaminą.",
+                "O jei norite sužinoti, kas jame slypi, žaiskite misiją \"Bernardinų burtininkas\""
             ],
-            "image": "grizimas.webp"
+            "image": "lagaminas.webp"
         },
         "mapColor": "violet"
     },
@@ -2473,7 +2472,15 @@
             ],
             "image": "senolio_sutikimas.webp"
         },
-        "inDevelop": true,
-        "notes": true
+        "endPage": {
+            "title": "Sugrįžimas",
+            "text": [
+                "Jūsų kelionė į viduramžius baigėsi.",
+                "Atsisveikinate su senoliu ir jo palyda.",
+                "Ryškus šviesos blyksnis. Jūs vėl mokslininko Izaoko Goldšteino laboratorijoje.",
+                "Tačiau ant stalo pastebite kažką pažįstamo – senolio šachmatų bokštą..."
+            ],
+            "image": "grizimas.webp"
+        }
     }
 ]
